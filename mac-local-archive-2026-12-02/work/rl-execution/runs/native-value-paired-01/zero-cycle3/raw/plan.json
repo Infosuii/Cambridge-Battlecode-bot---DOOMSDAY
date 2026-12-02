@@ -1,0 +1,91 @@
+{
+  "schema": "jd-native-upper-command-v3",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 110604,
+  "candidate_wasm_sha256": "5a5d9822e894c3dd2cbc1d7e95654ee2fbad308a8f4a0acfb4c9b574e2aa4fd8",
+  "native_header_sha256": "d515ea03c38cbc3243eeea8bc1c4df319676dead05481fdf3cb5004bc0a5cb0f",
+  "source_tree_sha256": "350ea612cdc6fce67f635790cae962575d5d4473de4b6c0ce95f3a899b049192",
+  "opponents": {
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "native": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-a2-seed-e3/.cambc/build-release/bot-injected.wasm",
+      "sha256": "a48fe4423cb6a3f0f469266595d08038465288f82fbc67cbd68120a99db6b177"
+    }
+  },
+  "maps": [
+    {
+      "file": "00pilgrimage.map26a",
+      "sha256": "7d7ddb9c37c77cd8b3721423e155400d936eaa76fa3c62fe24b308d0fd5eb673",
+      "bytes": 10274,
+      "family": "pilgrimage",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "03fan.map26a",
+      "sha256": "6a6162795278f6eff403d0707957a051b6a8884f341b256d3b7d5b00d0c3fefa",
+      "bytes": 3813,
+      "family": "fan",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00stampede.map26a",
+      "sha256": "49807e4756ec1b2030ed2ca7ebdd8a07f1a6ed7f2d2bd751e6941f5c0c877cdc",
+      "bytes": 6805,
+      "family": "stampede",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00packs.map26a",
+      "sha256": "60ee7a86ee377a04a77d11008b78aaed9e2c1cfcfc4302055974195e078c675a",
+      "bytes": 306,
+      "family": "packs",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02harvest.map26a",
+      "sha256": "f8b2814ded9e65bb8c0623e7b715259f56e33b63f363561280916a3a4181511f",
+      "bytes": 81004,
+      "family": "harvest",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02stalactites.map26a",
+      "sha256": "30b6943d5d93b0bc4b6e28ef1e4f32fe581e7050332030e30cd7453d61fa8ba6",
+      "bytes": 1093,
+      "family": "stalactites",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "01islands.map26a",
+      "sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "bytes": 22234,
+      "family": "islands",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00happy-halloween.map26a",
+      "sha256": "a97f4ab5707d15729c2858ce0598d62e5473ff95b38809f88cb9497f882ff6dd",
+      "bytes": 24689,
+      "family": "happy-halloween",
+      "previously_exposed": false,
+      "split": "training"
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "seed_note": "One actual compiled policy RNG seed per batch; no independent-seed claim for every game"
+}

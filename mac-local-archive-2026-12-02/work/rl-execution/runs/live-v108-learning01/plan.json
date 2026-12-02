@@ -1,0 +1,78 @@
+{
+  "objective": "One live bot line: train exact live108 source/runtime/weights for broad tournament strength",
+  "engine_hash": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "starting_checkpoint": null,
+  "starting_header": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/bots/submission/src/nn_weights.h",
+  "starting_header_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+  "training_games": 1024,
+  "cycles": 32,
+  "games_per_cycle": 32,
+  "policy_seeds": [
+    131001,
+    131002,
+    131003,
+    131004,
+    131005,
+    131006,
+    131007,
+    131008,
+    131009,
+    131010,
+    131011,
+    131012,
+    131013,
+    131014,
+    131015,
+    131016,
+    131017,
+    131018,
+    131019,
+    131020,
+    131021,
+    131022,
+    131023,
+    131024,
+    131025,
+    131026,
+    131027,
+    131028,
+    131029,
+    131030,
+    131031,
+    131032
+  ],
+  "families": 40,
+  "map_files": 50,
+  "opponents": [
+    "v92",
+    "native",
+    "nnfinal",
+    "live108",
+    "decrest",
+    "khiri",
+    "wardens"
+  ],
+  "opponent_plan": "Existing audited batch 0 uses historical upper5 slots. Batches 1\u201331 replace those slots with the supplied nnfinal snapshot. Other opponents, map families, and seeds retain the frozen schedule.",
+  "training": "Start exact live108 weights, fresh Adam; same gamma1 terminal reward, fixed zero baseline,5200params, two QAT PPO steps per batch.",
+  "checkpoint_policy": "Retain every completed checkpoint. No intermediate development feedback or best-checkpoint selection. Evaluate fixed final endpoint after1024; incomplete/failed batch stops for diagnosis, never silently drops games.",
+  "limitations": [
+    "Not end-to-end RL: combat/shop/draft/executor frozen.",
+    "Frozen opponent pool has limited strategic diversity; no top-ladder claim.",
+    "Additional games and changed fixed opponent mixture are one experiment, not a pure sample-size comparison.",
+    "One continuation seed schedule; no guarantee of substantial improvement."
+  ],
+  "storage": "Preserve all audited datasets and checkpoints; retain raw logs pending accounting review, stop with actionable status if disk has less than8GiB free.",
+  "identity_gate": "User identified source ZIP matches all 45 local base files. Local release hash is checked separately from platform WASM.",
+  "one_active_line": "Current live source+runtime+weights, pending exact identity; historical frozen opponents are benchmarks, not release candidates.",
+  "collection_modes": {
+    "release": {
+      "JD_NATIVE_LOG": 0,
+      "JD_NATIVE_DET": 1
+    },
+    "local_on_policy_collector": {
+      "JD_NATIVE_LOG": 1,
+      "JD_NATIVE_DET": 0,
+      "purpose": "Record genuinely sampled actions, consumed state, validity and old likelihood under the same source/runtime; not ordinary release replays."
+    }
+  }
+}

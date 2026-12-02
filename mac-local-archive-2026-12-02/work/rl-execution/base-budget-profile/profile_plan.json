@@ -1,0 +1,18 @@
+{
+  "source": "isolated copy of 8cccf446 cached review, CLNA defines removed; native NN flags retained",
+  "sections": [
+    "play_turn",
+    "score_groups_full",
+    "nn_lazy_score",
+    "nn_decide",
+    "nn_turn_end",
+    "farm"
+  ],
+  "limitations": [
+    "Instrumentation changes fuel timing; not a strength evaluation.",
+    "Nested inclusive scopes cannot be added as disjoint costs.",
+    "Interrupted calls counted separately and omitted from fuel totals, so completed-call estimates have survivor bias.",
+    "Periodic reports have fuel guard and may omit late counts; no total-game coverage claim.",
+    "Raw engine fuel used, not virtual fuel+nn_spent accounting."
+  ]
+}

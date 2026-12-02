@@ -1,0 +1,147 @@
+{
+  "schema": "jd-native-upper-command-v3",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 131032,
+  "candidate_wasm_sha256": "5b963e2b7a9cc8c8d5c7269889c208e8addb586c56028ce18473d0cfdfc1075e",
+  "native_header_sha256": "99a1f21d498c336aa597efd4054d049f6b74518f21541ca730d0a79b31d4a312",
+  "source_tree_sha256": "c8ccac73b44864488320f605fa872aa453debf321383e43f5b847fc6db5eb87e",
+  "opponents": {
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "native": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-a2-seed-e3/.cambc/build-release/bot-injected.wasm",
+      "sha256": "a48fe4423cb6a3f0f469266595d08038465288f82fbc67cbd68120a99db6b177"
+    },
+    "upper5": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/native_pointer_reference/upper5_greedy_deploy.wasm",
+      "sha256": "0b4a30f84e4a80bc73f099ed801ed79bd9cdd8ecdaa5af41d50bed6bfb0d389d"
+    },
+    "decrest": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-decrest-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b502e467f12c4d7200ea597eb6bd094ccb6594a5bb70ef5805a9b4ae1df54a92"
+    },
+    "khiri": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-khiri-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "0b42527c2e6b2dc7ccc1933d01f3436415b85f166dfe276f43f2986a069eb84b"
+    },
+    "wardens": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-wardens-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "3b034efc1afe426d4cac9d9e700e873224026631987b87976dd12b59d8fc2bba"
+    },
+    "nnfinal": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/nnfinal/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "live108": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/active_release.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    }
+  },
+  "maps": [
+    {
+      "file": "00quarry.map26a",
+      "sha256": "cc08a95cc527bfab7bab7a8a04ad1cb77ca5f541094c1432d45e889e8e34bc9a",
+      "bytes": 2582,
+      "family": "quarry",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "khiri"
+      ]
+    },
+    {
+      "file": "03twisty.map26a",
+      "sha256": "64d42316247a0c23038d70cfb061095795470d1be61844e3c8ef104b64fa2342",
+      "bytes": 35190,
+      "family": "twisty",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "live108",
+        "wardens"
+      ]
+    },
+    {
+      "file": "03the-front.map26a",
+      "sha256": "1b7cdfe0b493ee2a417d4f2360f0a9995caa2c535b11858c53c87aef15f19d3f",
+      "bytes": 5088,
+      "family": "the-front",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "native"
+      ]
+    },
+    {
+      "file": "00road-of-riches.map26a",
+      "sha256": "8365e18788720a079a906c0430e809317236acecccf888b517a1de409689b049",
+      "bytes": 5165,
+      "family": "road-of-riches",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "native",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "03honeycomb.map26a",
+      "sha256": "d03a580f7ad481987c206a26f6dcdcec1e00554ed6286d9d843473fa7972fe7b",
+      "bytes": 30767,
+      "family": "honeycomb",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "live108"
+      ]
+    },
+    {
+      "file": "00happy-halloween.map26a",
+      "sha256": "a97f4ab5707d15729c2858ce0598d62e5473ff95b38809f88cb9497f882ff6dd",
+      "bytes": 24689,
+      "family": "happy-halloween",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "native",
+        "live108"
+      ]
+    },
+    {
+      "file": "00rushbait-v2.map26a",
+      "sha256": "f4dcc30269aa7d0983e7d244f72c3d2a9a6d7ce918cd00495d465b78b2609157",
+      "bytes": 941,
+      "family": "rushbait",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "live108"
+      ]
+    },
+    {
+      "file": "00split.map26a",
+      "sha256": "1db691b7def9cb585314c7c4139ef1b79df87fcdbfab9d86ef31666c4709a4c4",
+      "bytes": 2742,
+      "family": "split",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "native",
+        "decrest"
+      ]
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "seed_note": "One actual compiled policy RNG seed per batch; no independent-seed claim for every game"
+}

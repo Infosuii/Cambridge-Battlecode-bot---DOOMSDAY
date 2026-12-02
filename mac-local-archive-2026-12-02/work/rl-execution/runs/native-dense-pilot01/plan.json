@@ -1,0 +1,12 @@
+{
+  "scope": "Single32-game on-policy update pilot; same behavior/checkpoint/Adam/data as paired-value sharedcycle0 control. No new games or independent evidence claimed.",
+  "starting_checkpoint": "runs/native-upper-continuation-01/cycle4/update/upper.pt",
+  "data": "runs/native-value-paired-01/shared-cycle0/data",
+  "terminal_baseline": "native_pointer_reference/frozen_prior_value.json",
+  "dense_components": "runs/dense-return-components-audit01/components.npz",
+  "dense_reward": "(future_own_camp_gems - future_enemy_camp_gems)/200 over strictly later150 rounds; add terminal\u00b11, terminal-only frozen baseline; dense baseline0",
+  "evaluation": "Fixed60 matchedcells PER ARM (30 vs v92,30 vs native): dense and terminal-only control require120 fresh eval games total, plus cached upper5 start. No coefficient tuning.",
+  "runtime": "Original reserve1000, greedy executor,18kguard, no contact or support changes",
+  "epochs": 2,
+  "prespecified_dense_scale": 200
+}

@@ -1,0 +1,371 @@
+{
+  "provenance_correction": "The original pursuit build inherited the RL1024 weights from the training worktree. These results replace it with a source ZIP-verified rebuild whose sole change is bot.cpp.",
+  "change": "Prefer a nearby visible camp with a short capture ETA over routine pursuit of a sighting unless the target is a visible carrier with a bag at least as large as the camp's gems.",
+  "scope": "Development only. Both sides on 14 reused maps. Two reference opponent strategies plus one seeded variant, and direct games against v109. Pair only surviving games at each checkpoint.",
+  "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "plan": {
+    "maps": [
+      {
+        "file": "00expanse.map26a",
+        "sha256": "af4236f408f8450f7da871731f08ef80295f07fac86b541f6547639a78dc2205",
+        "bytes": 1358,
+        "family": "expanse",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "00fragment.map26a",
+        "sha256": "46512bf4fe1fc57d1651b15d44c283cac69cfce1914a5000d19fab979f5b8bbb",
+        "bytes": 1071,
+        "family": "fracture",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "00interlock.map26a",
+        "sha256": "140e5bc3ac11c7f74dfc4ed99cc53739a34be8d3f71a7f4d0520dc4a3c197e19",
+        "bytes": 1614,
+        "family": "interlock",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "00lost-world.map26a",
+        "sha256": "566697c98eace1c84152f571e9e1fa0b54ec64e038e4695305c874bd3dc2bc6e",
+        "bytes": 4210,
+        "family": "lost-world",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "01corridors.map26a",
+        "sha256": "794132d979b297de5a534da393af8932cd2d5cc9d831e79d2cefdb4617d4d5e8",
+        "bytes": 69117,
+        "family": "corridors",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "01fracture.map26a",
+        "sha256": "f82a1b99a7a70f8ab21f275dc8e22fbad6a71030f09fdd224d61977fe55dd914",
+        "bytes": 57292,
+        "family": "fracture",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "01shortcut.map26a",
+        "sha256": "f77db387292e66a8aad7e912c179787db0c41b6632ee841a21593dfc279ecb3a",
+        "bytes": 4346,
+        "family": "shortcut",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "01the-farm.map26a",
+        "sha256": "5cca9ed6eaaf6ef15a170a4ea78488237fda7b256e182a2e3360a14b485e09c3",
+        "bytes": 3244,
+        "family": "the-farm",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "02cuts.map26a",
+        "sha256": "b60c732505e53619dbd70697d9dad545525beae940954d5e84ddaf0874d413c0",
+        "bytes": 9877,
+        "family": "cuts",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "02guardians.map26a",
+        "sha256": "b28e0b473ebcdda91780d80477fd1729d66122ff3b82464d10c87d5e9159dc09",
+        "bytes": 13513,
+        "family": "guardians",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "02treasure-box.map26a",
+        "sha256": "c5df4adcd74d20398b403f558f2939a062883563d07dc0205008df1f1d0b8bc5",
+        "bytes": 1118,
+        "family": "treasure-box",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "03membrane.map26a",
+        "sha256": "268c6be6fa79f1e55e05945ed7fd3687b8ebcedbc20a7ff4e74c57afd3fb432c",
+        "bytes": 2684,
+        "family": "membrane",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "03reef.map26a",
+        "sha256": "5229b404c5f9f08c1566dd54f7e77249061e8ce31af52891abc41d528323da6b",
+        "bytes": 59602,
+        "family": "reef",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      },
+      {
+        "file": "03riverbed.map26a",
+        "sha256": "66b7dcc7ff2b90f13458f282739d5c68da5e3a879b6dbaa57d2cfdf0f6793ba1",
+        "bytes": 8719,
+        "family": "riverbed",
+        "previously_exposed": false,
+        "split": "confirmation_reserved"
+      }
+    ],
+    "pairs": [
+      [
+        "candidate",
+        "nnfinal"
+      ],
+      [
+        "candidate",
+        "nnfinal-seed7"
+      ],
+      [
+        "candidate",
+        "v92"
+      ],
+      [
+        "candidate",
+        "live-v109"
+      ]
+    ],
+    "fuel": 100000,
+    "rounds": 2000,
+    "provisional_reserved": true,
+    "panel": "provisional reserved",
+    "baseline_reference": null,
+    "artifacts": {
+      "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+      "candidate": "9d03ccfc3608717f91605965324986595dc499d9f2ae15c61fe9d8f76aa75792",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "nnfinal-seed7": "d6425f64cd3225d0358a3905375aa92efa5bd18aea5267049fe1bee231791da9",
+      "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+      "live-v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    "custom_opponents": true,
+    "territory_metrics": false,
+    "economy_metrics": true
+  },
+  "matchups": {
+    "live-v109": {
+      "games_per_bot": 28,
+      "candidate_wins": 12,
+      "candidate_draws": 0,
+      "candidate_faults": 0
+    },
+    "nnfinal": {
+      "games_per_bot": 28,
+      "candidate_wins": 16,
+      "candidate_draws": 0,
+      "candidate_faults": 0,
+      "v109_wins": 13,
+      "v109_draws": 0,
+      "phase_changes": {
+        "100": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 0.5,
+            "kill_gems": 0.14285714285714285,
+            "banked_gems": 2.2142857142857144,
+            "lost_gems": -0.14285714285714285,
+            "gems": -1.4285714285714286,
+            "earnedGold": -2.5714285714285716,
+            "deaths": 0.03571428571428571
+          }
+        },
+        "300": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 4.892857142857143,
+            "kill_gems": 0.2857142857142857,
+            "banked_gems": -4.535714285714286,
+            "lost_gems": -0.2857142857142857,
+            "gems": 10.0,
+            "earnedGold": 6.928571428571429,
+            "deaths": -0.03571428571428571
+          }
+        },
+        "500": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": -7.107142857142857,
+            "kill_gems": 4.178571428571429,
+            "banked_gems": 13.785714285714286,
+            "lost_gems": -4.178571428571429,
+            "gems": -12.535714285714286,
+            "earnedGold": 2.25,
+            "deaths": -0.14285714285714285
+          }
+        },
+        "800": {
+          "pairs_still_running": 25,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 20.16,
+            "kill_gems": -2.24,
+            "banked_gems": 13.2,
+            "lost_gems": 3.52,
+            "gems": 1.2,
+            "earnedGold": 96.72,
+            "deaths": -0.44
+          }
+        }
+      }
+    },
+    "nnfinal-seed7": {
+      "games_per_bot": 28,
+      "candidate_wins": 15,
+      "candidate_draws": 0,
+      "candidate_faults": 0,
+      "v109_wins": 17,
+      "v109_draws": 0,
+      "phase_changes": {
+        "100": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 0,
+            "kill_gems": 0,
+            "banked_gems": 0,
+            "lost_gems": 0,
+            "gems": 0.0,
+            "earnedGold": 0.0,
+            "deaths": 0.0
+          }
+        },
+        "300": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 0,
+            "kill_gems": 0,
+            "banked_gems": 0,
+            "lost_gems": 0,
+            "gems": 0.0,
+            "earnedGold": -3.5714285714285716,
+            "deaths": 0.03571428571428571
+          }
+        },
+        "500": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": -7.892857142857143,
+            "kill_gems": 0.8214285714285714,
+            "banked_gems": -2.9285714285714284,
+            "lost_gems": 0.7142857142857143,
+            "gems": -4.857142857142857,
+            "earnedGold": -8.392857142857142,
+            "deaths": -0.07142857142857142
+          }
+        },
+        "800": {
+          "pairs_still_running": 25,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": -29.16,
+            "kill_gems": -5.24,
+            "banked_gems": -31.96,
+            "lost_gems": 6.96,
+            "gems": -9.4,
+            "earnedGold": -107.4,
+            "deaths": 0.68
+          }
+        }
+      }
+    },
+    "v92": {
+      "games_per_bot": 28,
+      "candidate_wins": 16,
+      "candidate_draws": 0,
+      "candidate_faults": 0,
+      "v109_wins": 18,
+      "v109_draws": 0,
+      "phase_changes": {
+        "100": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 2.1785714285714284,
+            "kill_gems": 0.5,
+            "banked_gems": 0.35714285714285715,
+            "lost_gems": -0.5,
+            "gems": 2.8214285714285716,
+            "earnedGold": 23.75,
+            "deaths": -0.14285714285714285
+          }
+        },
+        "300": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": 1.8214285714285714,
+            "kill_gems": 0.39285714285714285,
+            "banked_gems": 8.464285714285714,
+            "lost_gems": -2.0714285714285716,
+            "gems": -4.178571428571429,
+            "earnedGold": 17.785714285714285,
+            "deaths": -0.25
+          }
+        },
+        "500": {
+          "pairs_still_running": 28,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": -0.8571428571428571,
+            "kill_gems": -1.7857142857142858,
+            "banked_gems": -5.321428571428571,
+            "lost_gems": 0.25,
+            "gems": 2.4285714285714284,
+            "earnedGold": 17.25,
+            "deaths": -0.03571428571428571
+          }
+        },
+        "800": {
+          "pairs_still_running": 25,
+          "mean_delta_in_relative_metrics": {
+            "camp_gems": -12.6,
+            "kill_gems": -9.12,
+            "banked_gems": -23.6,
+            "lost_gems": 7.4,
+            "gems": -5.52,
+            "earnedGold": -19.12,
+            "deaths": 0.24
+          }
+        }
+      }
+    }
+  },
+  "opponent_pool_family_bootstrap": {
+    "families": 13,
+    "mean_delta": -0.01282051282051282,
+    "central_95": [
+      -0.05692109407970865,
+      0.029205310557928132
+    ],
+    "probability_positive": 0.2578
+  },
+  "replay_proxy_scope": "Pre-death observations approximate bags at risk. Adding them back is descriptive arithmetic, not a simulated intervention or a direct measurement of camp and kill acquisition. Exact submission versions and opponent identities are unverified.",
+  "replay_losses": {
+    "300": {
+      "games": 16,
+      "behind_in_banked_plus_held": 11,
+      "behind_after_adding_observed_predeath_bags": 11,
+      "median_banked_plus_held_gap": -34.5,
+      "median_gap_after_adding_observed_predeath_bags": -34.5
+    },
+    "500": {
+      "games": 16,
+      "behind_in_banked_plus_held": 13,
+      "behind_after_adding_observed_predeath_bags": 13,
+      "median_banked_plus_held_gap": -89.0,
+      "median_gap_after_adding_observed_predeath_bags": -88.5
+    },
+    "800": {
+      "games": 14,
+      "behind_in_banked_plus_held": 13,
+      "behind_after_adding_observed_predeath_bags": 13,
+      "median_banked_plus_held_gap": -262.5,
+      "median_gap_after_adding_observed_predeath_bags": -221.0
+    }
+  }
+}

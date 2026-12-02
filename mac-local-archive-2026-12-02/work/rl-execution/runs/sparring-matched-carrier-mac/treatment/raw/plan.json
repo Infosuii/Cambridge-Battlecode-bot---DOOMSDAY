@@ -1,0 +1,140 @@
+{
+  "schema": "jd-native-upper-command-v3",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 150901,
+  "candidate_wasm_sha256": "e6b42c620da398ea404ce75118c0730d4f1aa51358786ed151d8d3749fc85141",
+  "native_header_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+  "source_tree_sha256": "117f2f16c7d845f07677a2ed751ce1c1944c3d4c84ec7d6fc567a1f92b0e0286",
+  "opponents": {
+    "carrier": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/runs/sparring-matched-carrier-mac/treatment/raw/opponents/carrier.wasm",
+      "sha256": "852ba80e91e96fbb85bf1c3703e2b5d31d3da62135947712bd1e7c1860932cf8"
+    },
+    "economy": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/runs/sparring-matched-carrier-mac/treatment/raw/opponents/economy.wasm",
+      "sha256": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+    },
+    "nnfinal": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/runs/sparring-matched-carrier-mac/treatment/raw/opponents/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "rl160-history": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/runs/sparring-matched-carrier-mac/treatment/raw/opponents/rl160-history.wasm",
+      "sha256": "0ebe6c3693b56ebac2d20d0741794345172db9f71b3111213cbdb7bfc8f8fcfc"
+    },
+    "v109": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/runs/sparring-matched-carrier-mac/treatment/raw/opponents/v109.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/runs/sparring-matched-carrier-mac/treatment/raw/opponents/v92.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    }
+  },
+  "maps": [
+    {
+      "file": "01islands.map26a",
+      "sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "bytes": 22234,
+      "family": "islands",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v109",
+        "rl160-history"
+      ]
+    },
+    {
+      "file": "02uncharted-lands.map26a",
+      "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "bytes": 14451,
+      "family": "uncharted-lands",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "carrier",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "00eight.map26a",
+      "sha256": "76b5ce0895130f5f423f3ac6a630c5cf8e1202d4150e6ad4e287c75d21794765",
+      "bytes": 1185,
+      "family": "eight",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "economy"
+      ]
+    },
+    {
+      "file": "02fields.map26a",
+      "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "bytes": 36985,
+      "family": "fields",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v109",
+        "rl160-history"
+      ]
+    },
+    {
+      "file": "02arena.map26a",
+      "sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "bytes": 2856,
+      "family": "arenas",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "v92"
+      ]
+    },
+    {
+      "file": "02gift-wrapping.map26a",
+      "sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "bytes": 1605,
+      "family": "gift-wrapping",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "economy",
+        "carrier"
+      ]
+    },
+    {
+      "file": "02crossing.map26a",
+      "sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "bytes": 8109,
+      "family": "crossing",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "rl160-history",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "03ultrastarvation.map26a",
+      "sha256": "36f02410ca37decf42f7c7d5a23b4cb9cd872ed29ecddc1bca08e90a9474871a",
+      "bytes": 1408,
+      "family": "scarcity",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "economy"
+      ]
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "seed_note": "One actual compiled policy RNG seed per batch; no independent-seed claim for every game",
+  "league_sha256": "f3cd7a0be3575c842d24a567e916138ffa1973e15bbfaebe1c5045fbb2f3da7e"
+}

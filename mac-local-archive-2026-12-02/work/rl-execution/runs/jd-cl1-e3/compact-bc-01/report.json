@@ -1,0 +1,139 @@
+{
+  "kind": "BC_WARMSTART_SMOKE_NOT_RL",
+  "epoch": 2,
+  "session": "johndoe-rl-learner-e2-20261104-1418",
+  "preprocess": "jd-cl1-af91-v1",
+  "encoder_source": "af91bd50a3e655de37ce27f4962e76b7d252965b",
+  "parameters": 2482,
+  "architecture": {
+    "enc_width": 4,
+    "context_width": 16,
+    "memory_width": 8,
+    "pointer_width": 8
+  },
+  "map_splits": {
+    "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea": "dev",
+    "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d": "train"
+  },
+  "provenance": [
+    {
+      "path": "mac-project/runs/rl_env_1104/jd-mac-cl1-smoke-01/shard_00000/shard.json",
+      "sha256": "ebc712fb0a56d2ffb8b3699998e3374896de1742a1a6e80645f9d7e097df8fed",
+      "policy": {
+        "name": "v92-teacher(clrl_rec)",
+        "wasm_sha256": "8dcfe863bddc5e77af0a265b6a54f5168a31aed49007231ed58462f897ae4a6b",
+        "build": "debug",
+        "flags": [
+          "CLRL_REC=1"
+        ],
+        "source_commit": "af91bd50a3e655de37ce27f4962e76b7d252965b"
+      },
+      "engine": {
+        "cambc": "4.0.0",
+        "engine": "2.0.0"
+      }
+    }
+  ],
+  "initial_dev": {
+    "rows": 10193,
+    "correct": 991,
+    "changed_rows": 2683,
+    "changed_correct": 271,
+    "nll": 26103.543974637985,
+    "nearest_correct": 4255,
+    "accuracy": 0.09722358481310703,
+    "changed_accuracy": 0.10100633619083116,
+    "nearest_accuracy": 0.41744334347100953,
+    "mean_nll": 2.5609284778414585
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train": {
+        "rows": 8718,
+        "correct": 1162,
+        "changed_rows": 1877,
+        "changed_correct": 265,
+        "nll": 20329.36916422844,
+        "nearest_correct": 4191,
+        "accuracy": 0.13328745125028676,
+        "changed_accuracy": 0.14118273841236015,
+        "nearest_accuracy": 0.4807295251204405,
+        "mean_nll": 2.3318845106937873
+      },
+      "dev": {
+        "rows": 10193,
+        "correct": 3585,
+        "changed_rows": 2683,
+        "changed_correct": 730,
+        "nll": 26386.73357105255,
+        "nearest_correct": 4255,
+        "accuracy": 0.35171195918767784,
+        "changed_accuracy": 0.2720834886321282,
+        "nearest_accuracy": 0.41744334347100953,
+        "mean_nll": 2.58871123035932
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "rows": 8718,
+        "correct": 2328,
+        "changed_rows": 1877,
+        "changed_correct": 397,
+        "nll": 20140.54381918907,
+        "nearest_correct": 4191,
+        "accuracy": 0.26703372333103925,
+        "changed_accuracy": 0.21150772509323387,
+        "nearest_accuracy": 0.4807295251204405,
+        "mean_nll": 2.3102252602878037
+      },
+      "dev": {
+        "rows": 10193,
+        "correct": 4453,
+        "changed_rows": 2683,
+        "changed_correct": 891,
+        "nll": 26318.57433271408,
+        "nearest_correct": 4255,
+        "accuracy": 0.43686843912488965,
+        "changed_accuracy": 0.33209094297428254,
+        "nearest_accuracy": 0.41744334347100953,
+        "mean_nll": 2.5820243630642676
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "rows": 8718,
+        "correct": 2837,
+        "changed_rows": 1877,
+        "changed_correct": 487,
+        "nll": 19810.85063290596,
+        "nearest_correct": 4191,
+        "accuracy": 0.32541867400779995,
+        "changed_accuracy": 0.25945657964837504,
+        "nearest_accuracy": 0.4807295251204405,
+        "mean_nll": 2.2724077349054785
+      },
+      "dev": {
+        "rows": 10193,
+        "correct": 4624,
+        "changed_rows": 2683,
+        "changed_correct": 937,
+        "nll": 25540.339197158813,
+        "nearest_correct": 4255,
+        "accuracy": 0.4536446580986952,
+        "changed_accuracy": 0.34923592992918373,
+        "nearest_accuracy": 0.41744334347100953,
+        "mean_nll": 2.505674403724008
+      }
+    }
+  ],
+  "limits": [
+    "Only 2 maps / 4 games: interface diagnostic, not generalization evidence.",
+    "Teacher macro labels only; no PPO, learned primitives or win-rate claim.",
+    "af91 collector predates malformed-row/provenance fixes; recollect before RL.",
+    "Target12 conflates none/outside; CL1 field visibility audit pending."
+  ],
+  "wall_seconds": 13.535476916935295
+}

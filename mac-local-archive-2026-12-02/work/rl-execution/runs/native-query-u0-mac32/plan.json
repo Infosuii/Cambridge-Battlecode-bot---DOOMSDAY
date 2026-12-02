@@ -1,0 +1,93 @@
+{
+  "schema": "jd-native-query-command-v2",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 110401,
+  "candidate_wasm_sha256": "2b093f822da706f1b82985e7945d44711d2ecb5d2a165b41eb8df2d8792da302",
+  "native_header_sha256": "82d9dedb5d57561bf2a1616daf10437024c587a04f6a65b19b70c4441e5d757f",
+  "source_tree_sha256": "58a9e70e0d536570816b32a051ca97251e654bf1beaa0b60e2b5697909ddce6d",
+  "opponents": {
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "native": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-a2-seed-e3/.cambc/build-release/bot-injected.wasm",
+      "sha256": "a48fe4423cb6a3f0f469266595d08038465288f82fbc67cbd68120a99db6b177"
+    }
+  },
+  "maps": [
+    {
+      "file": "00reverse-spiral.map26a",
+      "sha256": "f57669ffc98b76a5c2e4eccba41690dc193efc29f067ee960605617b2cfb48e5",
+      "bytes": 1556,
+      "family": "reverse-spiral",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02fields.map26a",
+      "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "bytes": 36985,
+      "family": "fields",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02uncharted-lands.map26a",
+      "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "bytes": 14451,
+      "family": "uncharted-lands",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00galaxy.map26a",
+      "sha256": "2d80c4fd704de4a4450027b97349bac8587f3fe46e90c0d2595e415e657b41c6",
+      "bytes": 15594,
+      "family": "galaxy",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00rushbait-v2.map26a",
+      "sha256": "f4dcc30269aa7d0983e7d244f72c3d2a9a6d7ce918cd00495d465b78b2609157",
+      "bytes": 941,
+      "family": "rushbait",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02tangle.map26a",
+      "sha256": "6b340bd80e0cc5fc93794ff0d8661f13087cdc8840324b0aa7f85baa076acd3e",
+      "bytes": 42910,
+      "family": "tangle",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00breadcrumbs.map26a",
+      "sha256": "fea9c8e766be4011b8194ad13fa773c823a510b35d93c68b942132f9933763a0",
+      "bytes": 8126,
+      "family": "breadcrumbs",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00stampede.map26a",
+      "sha256": "49807e4756ec1b2030ed2ca7ebdd8a07f1a6ed7f2d2bd751e6941f5c0c877cdc",
+      "bytes": 6805,
+      "family": "stampede",
+      "previously_exposed": false,
+      "split": "training"
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "source_base": "0ea31bc with JOHNDOE native query/consumed-h1 overlay",
+  "host": "Mac M2; SDK4 engine2; 2 concurrent games",
+  "seed_note": "One actual compiled policy RNG seed. No claim of32 independent RNG streams; both sides/opponents/maps differ."
+}

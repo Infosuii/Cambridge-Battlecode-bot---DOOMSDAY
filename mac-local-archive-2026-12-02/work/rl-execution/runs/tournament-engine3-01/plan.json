@@ -1,0 +1,30 @@
+{
+  "objective": "Broad tournament/Elo strength; Agent2 one frozen benchmark among six bootstrap policies",
+  "engine": "3.0.0",
+  "engine_hash": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "cli": "5.0.0",
+  "sdk": "5.0.0",
+  "starting_header_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+  "trainable_parameters": 5200,
+  "reward": "gamma1 terminal team outcome; zero baseline, fresh Adam on new balance, resume own Adam between cycles",
+  "training_games": 160,
+  "cycles": 5,
+  "games_per_cycle": 32,
+  "families": 40,
+  "selection": "Outcome-independent SHA ordering of existing training families; all map hashes still in current published pool",
+  "opponents": [
+    "v92",
+    "native",
+    "upper5",
+    "decrest",
+    "khiri",
+    "wardens"
+  ],
+  "limitations": [
+    "Related self/native policies and older public policies are a bootstrap pool, not proof against current top ladder teams.",
+    "Existing target-command interface and lower encoders stay frozen; not a fully learned combat/draft bot.",
+    "No old-engine critic calibration borrowed.",
+    "No development feedback/checkpoint selection inside the five-cycle block."
+  ],
+  "evaluation": "After training, new-engine matched development comparisons and current-meta live validation before promotion. Fuel-outs must not worsen against matched baseline; do not optimize zero at strength cost."
+}

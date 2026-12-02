@@ -1,0 +1,131 @@
+{
+  "schema": "jd-native-upper-command-v3",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 150904,
+  "candidate_wasm_sha256": "ebe2bf01f9e70f8b2cf174023d4b4fd7f504af3da6dfe26d76e580a5fae813aa",
+  "native_header_sha256": "c7376958fa64a6ee0cf7146432f6e05f1d7723ee78595210a05af3816e01d23a",
+  "source_tree_sha256": "ba29fd7f072b883472bb2fdcf4b9b4c4fbeb396406887d036e927cedff3da28f",
+  "opponents": {
+    "live108": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/active_release.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    "nnfinal": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/nnfinal/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "x3-economy": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/x3-economy-reference/x3.wasm",
+      "sha256": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+    }
+  },
+  "maps": [
+    {
+      "file": "00ribs.map26a",
+      "sha256": "ac8b03e975303908d08c098cc41f998a0bcfaf90bbcbcc2fda3f22a92c0c9d6f",
+      "bytes": 8790,
+      "family": "ribs",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "x3-economy",
+        "v92"
+      ]
+    },
+    {
+      "file": "01concentrated-wealth.map26a",
+      "sha256": "dc09c386d5e9dec3cec8bc4575c19d43233e08790e138ccd02be4644f2808c65",
+      "bytes": 10236,
+      "family": "concentrated-wealth",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "live108"
+      ]
+    },
+    {
+      "file": "00galaxy.map26a",
+      "sha256": "2d80c4fd704de4a4450027b97349bac8587f3fe46e90c0d2595e415e657b41c6",
+      "bytes": 15594,
+      "family": "galaxy",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "x3-economy",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "02the-pack.map26a",
+      "sha256": "0ef770de4babebf37a6425a8adeb3fac6dec286d0d24b47268ed39f7a4fa4a5e",
+      "bytes": 3841,
+      "family": "the-pack",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "live108"
+      ]
+    },
+    {
+      "file": "00gem-fields.map26a",
+      "sha256": "80af89f07723d23d822ddc858616a0156ae60f9d41ffd8bd9105f924379677b5",
+      "bytes": 8014,
+      "family": "gem-fields",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "x3-economy",
+        "live108"
+      ]
+    },
+    {
+      "file": "03honeycomb.map26a",
+      "sha256": "d03a580f7ad481987c206a26f6dcdcec1e00554ed6286d9d843473fa7972fe7b",
+      "bytes": 30767,
+      "family": "honeycomb",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "02fields.map26a",
+      "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "bytes": 36985,
+      "family": "fields",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "x3-economy",
+        "v92"
+      ]
+    },
+    {
+      "file": "adgato-gemcombat5.map26a",
+      "sha256": "b45e01d8e49ef092563983d20306d877fd8a951852c4f4569da79c78db6f6022",
+      "bytes": 61721,
+      "family": "adgato-gemcombat",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "live108"
+      ]
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "seed_note": "One actual compiled policy RNG seed per batch; no independent-seed claim for every game"
+}

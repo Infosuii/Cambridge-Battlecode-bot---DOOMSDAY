@@ -1,0 +1,270 @@
+{
+ "layout": 10,
+ "action_schema": "target13-cl1",
+ "sampling": "teacher",
+ "stale_block": false,
+ "hidden_size": 0,
+ "prim_labels": true,
+ "reward_spec": "cl1-gems-v0: own team submitted-gems gain / 100 over the decision interval; +1 / -1 / 0 at game end",
+ "run_ns": "jd-mac-cl1-smoke-01",
+ "log_limit": 67108864,
+ "fuel_quantum": null,
+ "policy": {
+  "name": "v92-teacher(clrl_rec)",
+  "wasm_sha256": "8dcfe863bddc5e77af0a265b6a54f5168a31aed49007231ed58462f897ae4a6b",
+  "build": "debug",
+  "flags": [
+   "CLRL_REC=1"
+  ],
+  "source_commit": "af91bd50a3e655de37ce27f4962e76b7d252965b"
+ },
+ "engine": {
+  "cambc": "4.0.0",
+  "engine": "2.0.0"
+ },
+ "contract_version": "rlenv-2",
+ "rows": 18911,
+ "episodes": [
+  {
+   "key": "00corners.map26a|bots/v92|A",
+   "map_file": "maps/00corners.map26a",
+   "map_file_sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+   "opponent": {
+    "name": "bots/v92",
+    "wasm_sha256": null
+   },
+   "side": "A",
+   "map_hash": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+   "seed": "14185859257870086076",
+   "rounds_completed": 1095,
+   "outcome": "teamB",
+   "reward_complete": true,
+   "status": "terminated",
+   "our_team": "teamA",
+   "split": "dev",
+   "rows": 4755,
+   "ppo_eligible": false
+  },
+  {
+   "key": "00corners.map26a|bots/v92|B",
+   "map_file": "maps/00corners.map26a",
+   "map_file_sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+   "opponent": {
+    "name": "bots/v92",
+    "wasm_sha256": null
+   },
+   "side": "B",
+   "map_hash": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+   "seed": "14185859257870086076",
+   "rounds_completed": 1132,
+   "outcome": "teamB",
+   "reward_complete": true,
+   "status": "terminated",
+   "our_team": "teamB",
+   "split": "dev",
+   "rows": 5438,
+   "ppo_eligible": false
+  },
+  {
+   "key": "00oasis.map26a|bots/v92|A",
+   "map_file": "maps/00oasis.map26a",
+   "map_file_sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+   "opponent": {
+    "name": "bots/v92",
+    "wasm_sha256": null
+   },
+   "side": "A",
+   "map_hash": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+   "seed": "11962245115393419346",
+   "rounds_completed": 1471,
+   "outcome": "teamB",
+   "reward_complete": true,
+   "status": "terminated",
+   "our_team": "teamA",
+   "split": "train",
+   "rows": 4227,
+   "ppo_eligible": false
+  },
+  {
+   "key": "00oasis.map26a|bots/v92|B",
+   "map_file": "maps/00oasis.map26a",
+   "map_file_sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+   "opponent": {
+    "name": "bots/v92",
+    "wasm_sha256": null
+   },
+   "side": "B",
+   "map_hash": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+   "seed": "11962245115393419346",
+   "rounds_completed": 1471,
+   "outcome": "teamB",
+   "reward_complete": true,
+   "status": "terminated",
+   "our_team": "teamB",
+   "split": "train",
+   "rows": 4491,
+   "ppo_eligible": false
+  }
+ ],
+ "columns": {
+  "x_fresh": {
+   "dtype": "int16",
+   "shape": [
+    18911,
+    448
+   ]
+  },
+  "has_stale": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "feat_round": {
+   "dtype": "int32",
+   "shape": [
+    18911
+   ]
+  },
+  "stale_round": {
+   "dtype": "int32",
+   "shape": [
+    18911
+   ]
+  },
+  "act_round": {
+   "dtype": "int32",
+   "shape": [
+    18911
+   ]
+  },
+  "episode": {
+   "dtype": "uint32",
+   "shape": [
+    18911
+   ]
+  },
+  "body_id": {
+   "dtype": "int32",
+   "shape": [
+    18911
+   ]
+  },
+  "slot": {
+   "dtype": "int8",
+   "shape": [
+    18911
+   ]
+  },
+  "mask": {
+   "dtype": "uint8",
+   "shape": [
+    18911,
+    13
+   ]
+  },
+  "action": {
+   "dtype": "int16",
+   "shape": [
+    18911
+   ]
+  },
+  "teacher_action": {
+   "dtype": "int16",
+   "shape": [
+    18911
+   ]
+  },
+  "executed": {
+   "dtype": "int16",
+   "shape": [
+    18911
+   ]
+  },
+  "logp": {
+   "dtype": "float32",
+   "shape": [
+    18911
+   ]
+  },
+  "has_logp": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "weight": {
+   "dtype": "float32",
+   "shape": [
+    18911
+   ]
+  },
+  "changed": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "reset": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "reward": {
+   "dtype": "float32",
+   "shape": [
+    18911
+   ]
+  },
+  "dt_rounds": {
+   "dtype": "int32",
+   "shape": [
+    18911
+   ]
+  },
+  "terminated": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "truncated": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "boundary": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "bootstrap_valid": {
+   "dtype": "uint8",
+   "shape": [
+    18911
+   ]
+  },
+  "prim": {
+   "dtype": "uint16",
+   "shape": [
+    18911
+   ]
+  },
+  "move_dx": {
+   "dtype": "int8",
+   "shape": [
+    18911
+   ]
+  },
+  "move_dy": {
+   "dtype": "int8",
+   "shape": [
+    18911
+   ]
+  }
+ },
+ "created_utc": "2026-11-04T14:11:55Z"
+}

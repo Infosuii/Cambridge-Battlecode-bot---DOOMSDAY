@@ -1,0 +1,8832 @@
+{
+  "scope": "User-provided live replays decoded OFFLINE through official bundled engine; descriptive only",
+  "expected_version": "v111-mac",
+  "opponent": "CPG",
+  "identity_source": "User-provided labels; replay files do not encode platform submission version or team name",
+  "engine_wasm_sha256": "a994b10dc50b79e0421cde5a172c309b47bf8707646f8759778554eeb524e046",
+  "snapshot_abi": 42840,
+  "matches": [
+    {
+      "archive": "mono-b.zip",
+      "archive_sha256": "68421aaba4bec0971352d9bb5fde345f0c97a651b787f7fb1143a82ec18d93c8",
+      "replay_sha256": "b640109f83e40a302ed284248c3d78aac1014135139d710c582d27548b8dec0d",
+      "our_side": "B",
+      "map_exact_matches": [
+        "00monolith.map26a"
+      ],
+      "timeline_inputs": 29422,
+      "decoded_steps": 227564,
+      "final": {
+        "round": 1168,
+        "outcome": 1,
+        "scores": [
+          1011,
+          909
+        ],
+        "champions": [
+          {
+            "id": 0,
+            "team": 0,
+            "type": 2,
+            "x": 14,
+            "y": 37,
+            "alive": true,
+            "gold": 25,
+            "gems": 0,
+            "kills": 2
+          },
+          {
+            "id": 1,
+            "team": 0,
+            "type": 10,
+            "x": 5,
+            "y": 9,
+            "alive": true,
+            "gold": 132,
+            "gems": 0,
+            "kills": 0
+          },
+          {
+            "id": 2,
+            "team": 0,
+            "type": 3,
+            "x": 29,
+            "y": 30,
+            "alive": true,
+            "gold": 5,
+            "gems": 0,
+            "kills": 0
+          },
+          {
+            "id": 3,
+            "team": 0,
+            "type": 4,
+            "x": 9,
+            "y": 23,
+            "alive": true,
+            "gold": 15,
+            "gems": 0,
+            "kills": 2
+          },
+          {
+            "id": 4,
+            "team": 0,
+            "type": 7,
+            "x": 17,
+            "y": 35,
+            "alive": true,
+            "gold": 56,
+            "gems": 0,
+            "kills": 0
+          },
+          {
+            "id": 5,
+            "team": 0,
+            "type": 12,
+            "x": 12,
+            "y": 38,
+            "alive": true,
+            "gold": 15,
+            "gems": 0,
+            "kills": 0
+          },
+          {
+            "id": 6,
+            "team": 1,
+            "type": 2,
+            "x": 20,
+            "y": 2,
+            "alive": true,
+            "gold": 220,
+            "gems": 414,
+            "kills": 1
+          },
+          {
+            "id": 7,
+            "team": 1,
+            "type": 10,
+            "x": 41,
+            "y": 25,
+            "alive": true,
+            "gold": 236,
+            "gems": 16,
+            "kills": 0
+          },
+          {
+            "id": 8,
+            "team": 1,
+            "type": 3,
+            "x": 20,
+            "y": 18,
+            "alive": true,
+            "gold": 3,
+            "gems": 16,
+            "kills": 0
+          },
+          {
+            "id": 9,
+            "team": 1,
+            "type": 4,
+            "x": 46,
+            "y": 9,
+            "alive": true,
+            "gold": 26,
+            "gems": 7,
+            "kills": 0
+          },
+          {
+            "id": 10,
+            "team": 1,
+            "type": 7,
+            "x": 48,
+            "y": 18,
+            "alive": true,
+            "gold": 3,
+            "gems": 0,
+            "kills": 1
+          },
+          {
+            "id": 11,
+            "team": 1,
+            "type": 12,
+            "x": 34,
+            "y": 23,
+            "alive": true,
+            "gold": 23,
+            "gems": 12,
+            "kills": 0
+          }
+        ]
+      },
+      "our_win": false,
+      "own_fuel_records": 7010,
+      "own_fuel_consumed_quantiles": {
+        "0": 9,
+        "0.5": 83294,
+        "0.9": 92876,
+        "0.99": 96549,
+        "1": 171913
+      },
+      "fuel_limits": [
+        [
+          10000000,
+          100000,
+          200000,
+          100000
+        ],
+        [
+          10000000,
+          100000,
+          200000,
+          100000
+        ]
+      ],
+      "own_records_over_100k": 6,
+      "fuel_rollover_steps_by_team": {
+        "1": 12
+      },
+      "bot_error_steps_by_team": {},
+      "deaths_by_team": [
+        3,
+        6
+      ],
+      "last_predeath_carried_gems_by_team": [
+        0,
+        92
+      ],
+      "deaths": [
+        {
+          "round": 140,
+          "id": 5,
+          "team": 0,
+          "type": 12,
+          "x": 29,
+          "y": 29,
+          "alive": true,
+          "gold": 0,
+          "gems": 0,
+          "kills": 0,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 149,
+          "id": 6,
+          "team": 1,
+          "type": 2,
+          "x": 34,
+          "y": 26,
+          "alive": true,
+          "gold": 110,
+          "gems": 17,
+          "kills": 1,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 531,
+          "id": 2,
+          "team": 0,
+          "type": 3,
+          "x": 9,
+          "y": 44,
+          "alive": true,
+          "gold": 0,
+          "gems": 0,
+          "kills": 0,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 531,
+          "id": 3,
+          "team": 0,
+          "type": 4,
+          "x": 15,
+          "y": 42,
+          "alive": true,
+          "gold": 70,
+          "gems": 0,
+          "kills": 1,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 640,
+          "id": 8,
+          "team": 1,
+          "type": 3,
+          "x": 32,
+          "y": 13,
+          "alive": true,
+          "gold": 24,
+          "gems": 0,
+          "kills": 0,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 640,
+          "id": 9,
+          "team": 1,
+          "type": 4,
+          "x": 48,
+          "y": 11,
+          "alive": true,
+          "gold": 18,
+          "gems": 22,
+          "kills": 0,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 885,
+          "id": 8,
+          "team": 1,
+          "type": 3,
+          "x": 37,
+          "y": 7,
+          "alive": true,
+          "gold": 178,
+          "gems": 18,
+          "kills": 0,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 885,
+          "id": 9,
+          "team": 1,
+          "type": 4,
+          "x": 40,
+          "y": 17,
+          "alive": true,
+          "gold": 124,
+          "gems": 35,
+          "kills": 0,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        },
+        {
+          "round": 958,
+          "id": 6,
+          "team": 1,
+          "type": 2,
+          "x": 43,
+          "y": 35,
+          "alive": true,
+          "gold": 28,
+          "gems": 0,
+          "kills": 1,
+          "observation": "last recorded carried gems immediately before alive-to-dead transition"
+        }
+      ],
+      "submissions": [
+        {
+          "round": 77,
+          "team": 0,
+          "amount": 22
+        },
+        {
+          "round": 98,
+          "team": 0,
+          "amount": 15
+        },
+        {
+          "round": 127,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 128,
+          "team": 0,
+          "amount": 15
+        },
+        {
+          "round": 155,
+          "team": 0,
+          "amount": 17
+        },
+        {
+          "round": 239,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 299,
+          "team": 0,
+          "amount": 37
+        },
+        {
+          "round": 332,
+          "team": 1,
+          "amount": 37
+        },
+        {
+          "round": 342,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 369,
+          "team": 1,
+          "amount": 48
+        },
+        {
+          "round": 382,
+          "team": 1,
+          "amount": 47
+        },
+        {
+          "round": 400,
+          "team": 0,
+          "amount": 35
+        },
+        {
+          "round": 402,
+          "team": 0,
+          "amount": 15
+        },
+        {
+          "round": 440,
+          "team": 0,
+          "amount": 87
+        },
+        {
+          "round": 458,
+          "team": 1,
+          "amount": 39
+        },
+        {
+          "round": 483,
+          "team": 0,
+          "amount": 20
+        },
+        {
+          "round": 492,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 518,
+          "team": 1,
+          "amount": 46
+        },
+        {
+          "round": 570,
+          "team": 1,
+          "amount": 45
+        },
+        {
+          "round": 587,
+          "team": 1,
+          "amount": 59
+        },
+        {
+          "round": 613,
+          "team": 1,
+          "amount": 38
+        },
+        {
+          "round": 620,
+          "team": 1,
+          "amount": 28
+        },
+        {
+          "round": 626,
+          "team": 0,
+          "amount": 18
+        },
+        {
+          "round": 650,
+          "team": 0,
+          "amount": 28
+        },
+        {
+          "round": 658,
+          "team": 0,
+          "amount": 91
+        },
+        {
+          "round": 742,
+          "team": 1,
+          "amount": 30
+        },
+        {
+          "round": 751,
+          "team": 1,
+          "amount": 48
+        },
+        {
+          "round": 765,
+          "team": 0,
+          "amount": 85
+        },
+        {
+          "round": 774,
+          "team": 0,
+          "amount": 12
+        },
+        {
+          "round": 803,
+          "team": 0,
+          "amount": 16
+        },
+        {
+          "round": 803,
+          "team": 1,
+          "amount": 98
+        },
+        {
+          "round": 828,
+          "team": 1,
+          "amount": 8
+        },
+        {
+          "round": 828,
+          "team": 1,
+          "amount": 18
+        },
+        {
+          "round": 862,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 915,
+          "team": 0,
+          "amount": 135
+        },
+        {
+          "round": 923,
+          "team": 1,
+          "amount": 35
+        },
+        {
+          "round": 928,
+          "team": 1,
+          "amount": 45
+        },
+        {
+          "round": 951,
+          "team": 0,
+          "amount": 28
+        },
+        {
+          "round": 951,
+          "team": 0,
+          "amount": 59
+        },
+        {
+          "round": 973,
+          "team": 0,
+          "amount": 43
+        },
+        {
+          "round": 1003,
+          "team": 0,
+          "amount": 31
+        },
+        {
+          "round": 1018,
+          "team": 0,
+          "amount": 43
+        },
+        {
+          "round": 1019,
+          "team": 1,
+          "amount": 12
+        },
+        {
+          "round": 1030,
+          "team": 1,
+          "amount": 23
+        },
+        {
+          "round": 1038,
+          "team": 0,
+          "amount": 16
+        },
+        {
+          "round": 1051,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 1073,
+          "team": 1,
+          "amount": 23
+        },
+        {
+          "round": 1091,
+          "team": 0,
+          "amount": 16
+        },
+        {
+          "round": 1096,
+          "team": 1,
+          "amount": 8
+        },
+        {
+          "round": 1110,
+          "team": 1,
+          "amount": 16
+        },
+        {
+          "round": 1118,
+          "team": 0,
+          "amount": 16
+        },
+        {
+          "round": 1127,
+          "team": 0,
+          "amount": 16
+        },
+        {
+          "round": 1134,
+          "team": 1,
+          "amount": 23
+        },
+        {
+          "round": 1140,
+          "team": 0,
+          "amount": 23
+        },
+        {
+          "round": 1148,
+          "team": 1,
+          "amount": 135
+        },
+        {
+          "round": 1149,
+          "team": 0,
+          "amount": 8
+        },
+        {
+          "round": 1168,
+          "team": 0,
+          "amount": 16
+        }
+      ],
+      "score_curve": [
+        {
+          "round": 0,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 1,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 2,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 3,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 4,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 0,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 1,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 2,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 3,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 4,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 5,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 6,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 7,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 8,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 9,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 10,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 11,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 12,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 13,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 14,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 15,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 16,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 17,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 18,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 19,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 20,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 21,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 22,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 23,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 24,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 25,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 26,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 27,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 28,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 29,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 30,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 31,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 32,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 33,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 34,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 35,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 36,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 37,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 38,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 39,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 40,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 41,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 42,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 43,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 44,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 45,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 46,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 47,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 48,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 49,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 50,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 51,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 52,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 53,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 54,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 55,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 56,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 57,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 58,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 59,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 60,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 61,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 62,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 63,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 64,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 65,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 66,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 67,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 68,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 69,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 70,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 71,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 72,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 73,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 74,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 75,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 76,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 77,
+          "scores": [
+            0,
+            0
+          ]
+        },
+        {
+          "round": 78,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 79,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 80,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 81,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 82,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 83,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 84,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 85,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 86,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 87,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 88,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 89,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 90,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 91,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 92,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 93,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 94,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 95,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 96,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 97,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 98,
+          "scores": [
+            22,
+            0
+          ]
+        },
+        {
+          "round": 99,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 100,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 101,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 102,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 103,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 104,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 105,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 106,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 107,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 108,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 109,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 110,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 111,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 112,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 113,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 114,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 115,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 116,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 117,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 118,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 119,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 120,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 121,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 122,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 123,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 124,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 125,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 126,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 127,
+          "scores": [
+            37,
+            0
+          ]
+        },
+        {
+          "round": 128,
+          "scores": [
+            45,
+            0
+          ]
+        },
+        {
+          "round": 129,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 130,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 131,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 132,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 133,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 134,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 135,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 136,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 137,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 138,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 139,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 140,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 141,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 142,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 143,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 144,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 145,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 146,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 147,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 148,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 149,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 150,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 151,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 152,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 153,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 154,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 155,
+          "scores": [
+            60,
+            0
+          ]
+        },
+        {
+          "round": 156,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 157,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 158,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 159,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 160,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 161,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 162,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 163,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 164,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 165,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 166,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 167,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 168,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 169,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 170,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 171,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 172,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 173,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 174,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 175,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 176,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 177,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 178,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 179,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 180,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 181,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 182,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 183,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 184,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 185,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 186,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 187,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 188,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 189,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 190,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 191,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 192,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 193,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 194,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 195,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 196,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 197,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 198,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 199,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 200,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 201,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 202,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 203,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 204,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 205,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 206,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 207,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 208,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 209,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 210,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 211,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 212,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 213,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 214,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 215,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 216,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 217,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 218,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 219,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 220,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 221,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 222,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 223,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 224,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 225,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 226,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 227,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 228,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 229,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 230,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 231,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 232,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 233,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 234,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 235,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 236,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 237,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 238,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 239,
+          "scores": [
+            77,
+            0
+          ]
+        },
+        {
+          "round": 240,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 241,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 242,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 243,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 244,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 245,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 246,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 247,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 248,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 249,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 250,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 251,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 252,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 253,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 254,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 255,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 256,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 257,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 258,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 259,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 260,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 261,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 262,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 263,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 264,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 265,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 266,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 267,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 268,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 269,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 270,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 271,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 272,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 273,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 274,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 275,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 276,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 277,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 278,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 279,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 280,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 281,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 282,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 283,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 284,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 285,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 286,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 287,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 288,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 289,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 290,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 291,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 292,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 293,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 294,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 295,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 296,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 297,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 298,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 299,
+          "scores": [
+            85,
+            0
+          ]
+        },
+        {
+          "round": 300,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 301,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 302,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 303,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 304,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 305,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 306,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 307,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 308,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 309,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 310,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 311,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 312,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 313,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 314,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 315,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 316,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 317,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 318,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 319,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 320,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 321,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 322,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 323,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 324,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 325,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 326,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 327,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 328,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 329,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 330,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 331,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 332,
+          "scores": [
+            122,
+            0
+          ]
+        },
+        {
+          "round": 333,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 334,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 335,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 336,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 337,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 338,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 339,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 340,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 341,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 342,
+          "scores": [
+            122,
+            37
+          ]
+        },
+        {
+          "round": 343,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 344,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 345,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 346,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 347,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 348,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 349,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 350,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 351,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 352,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 353,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 354,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 355,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 356,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 357,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 358,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 359,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 360,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 361,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 362,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 363,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 364,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 365,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 366,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 367,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 368,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 369,
+          "scores": [
+            130,
+            37
+          ]
+        },
+        {
+          "round": 370,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 371,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 372,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 373,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 374,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 375,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 376,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 377,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 378,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 379,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 380,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 381,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 382,
+          "scores": [
+            130,
+            85
+          ]
+        },
+        {
+          "round": 383,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 384,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 385,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 386,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 387,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 388,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 389,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 390,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 391,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 392,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 393,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 394,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 395,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 396,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 397,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 398,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 399,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 400,
+          "scores": [
+            130,
+            132
+          ]
+        },
+        {
+          "round": 401,
+          "scores": [
+            165,
+            132
+          ]
+        },
+        {
+          "round": 402,
+          "scores": [
+            165,
+            132
+          ]
+        },
+        {
+          "round": 403,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 404,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 405,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 406,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 407,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 408,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 409,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 410,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 411,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 412,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 413,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 414,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 415,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 416,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 417,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 418,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 419,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 420,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 421,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 422,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 423,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 424,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 425,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 426,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 427,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 428,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 429,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 430,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 431,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 432,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 433,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 434,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 435,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 436,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 437,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 438,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 439,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 440,
+          "scores": [
+            180,
+            132
+          ]
+        },
+        {
+          "round": 441,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 442,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 443,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 444,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 445,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 446,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 447,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 448,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 449,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 450,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 451,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 452,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 453,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 454,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 455,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 456,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 457,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 458,
+          "scores": [
+            267,
+            132
+          ]
+        },
+        {
+          "round": 459,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 460,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 461,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 462,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 463,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 464,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 465,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 466,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 467,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 468,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 469,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 470,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 471,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 472,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 473,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 474,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 475,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 476,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 477,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 478,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 479,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 480,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 481,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 482,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 483,
+          "scores": [
+            267,
+            171
+          ]
+        },
+        {
+          "round": 484,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 485,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 486,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 487,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 488,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 489,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 490,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 491,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 492,
+          "scores": [
+            287,
+            171
+          ]
+        },
+        {
+          "round": 493,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 494,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 495,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 496,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 497,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 498,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 499,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 500,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 501,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 502,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 503,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 504,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 505,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 506,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 507,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 508,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 509,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 510,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 511,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 512,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 513,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 514,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 515,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 516,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 517,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 518,
+          "scores": [
+            295,
+            171
+          ]
+        },
+        {
+          "round": 519,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 520,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 521,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 522,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 523,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 524,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 525,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 526,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 527,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 528,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 529,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 530,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 531,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 532,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 533,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 534,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 535,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 536,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 537,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 538,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 539,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 540,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 541,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 542,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 543,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 544,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 545,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 546,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 547,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 548,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 549,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 550,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 551,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 552,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 553,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 554,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 555,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 556,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 557,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 558,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 559,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 560,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 561,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 562,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 563,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 564,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 565,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 566,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 567,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 568,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 569,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 570,
+          "scores": [
+            295,
+            217
+          ]
+        },
+        {
+          "round": 571,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 572,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 573,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 574,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 575,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 576,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 577,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 578,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 579,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 580,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 581,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 582,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 583,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 584,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 585,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 586,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 587,
+          "scores": [
+            295,
+            262
+          ]
+        },
+        {
+          "round": 588,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 589,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 590,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 591,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 592,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 593,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 594,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 595,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 596,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 597,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 598,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 599,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 600,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 601,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 602,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 603,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 604,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 605,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 606,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 607,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 608,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 609,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 610,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 611,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 612,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 613,
+          "scores": [
+            295,
+            321
+          ]
+        },
+        {
+          "round": 614,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 615,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 616,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 617,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 618,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 619,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 620,
+          "scores": [
+            295,
+            359
+          ]
+        },
+        {
+          "round": 621,
+          "scores": [
+            295,
+            387
+          ]
+        },
+        {
+          "round": 622,
+          "scores": [
+            295,
+            387
+          ]
+        },
+        {
+          "round": 623,
+          "scores": [
+            295,
+            387
+          ]
+        },
+        {
+          "round": 624,
+          "scores": [
+            295,
+            387
+          ]
+        },
+        {
+          "round": 625,
+          "scores": [
+            295,
+            387
+          ]
+        },
+        {
+          "round": 626,
+          "scores": [
+            295,
+            387
+          ]
+        },
+        {
+          "round": 627,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 628,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 629,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 630,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 631,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 632,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 633,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 634,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 635,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 636,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 637,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 638,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 639,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 640,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 641,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 642,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 643,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 644,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 645,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 646,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 647,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 648,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 649,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 650,
+          "scores": [
+            313,
+            387
+          ]
+        },
+        {
+          "round": 651,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 652,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 653,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 654,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 655,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 656,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 657,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 658,
+          "scores": [
+            341,
+            387
+          ]
+        },
+        {
+          "round": 659,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 660,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 661,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 662,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 663,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 664,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 665,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 666,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 667,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 668,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 669,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 670,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 671,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 672,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 673,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 674,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 675,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 676,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 677,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 678,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 679,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 680,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 681,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 682,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 683,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 684,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 685,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 686,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 687,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 688,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 689,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 690,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 691,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 692,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 693,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 694,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 695,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 696,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 697,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 698,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 699,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 700,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 701,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 702,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 703,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 704,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 705,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 706,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 707,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 708,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 709,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 710,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 711,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 712,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 713,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 714,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 715,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 716,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 717,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 718,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 719,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 720,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 721,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 722,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 723,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 724,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 725,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 726,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 727,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 728,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 729,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 730,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 731,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 732,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 733,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 734,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 735,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 736,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 737,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 738,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 739,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 740,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 741,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 742,
+          "scores": [
+            432,
+            387
+          ]
+        },
+        {
+          "round": 743,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 744,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 745,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 746,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 747,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 748,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 749,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 750,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 751,
+          "scores": [
+            432,
+            417
+          ]
+        },
+        {
+          "round": 752,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 753,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 754,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 755,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 756,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 757,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 758,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 759,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 760,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 761,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 762,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 763,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 764,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 765,
+          "scores": [
+            432,
+            465
+          ]
+        },
+        {
+          "round": 766,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 767,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 768,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 769,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 770,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 771,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 772,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 773,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 774,
+          "scores": [
+            517,
+            465
+          ]
+        },
+        {
+          "round": 775,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 776,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 777,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 778,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 779,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 780,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 781,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 782,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 783,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 784,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 785,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 786,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 787,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 788,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 789,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 790,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 791,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 792,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 793,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 794,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 795,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 796,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 797,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 798,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 799,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 800,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 801,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 802,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 803,
+          "scores": [
+            529,
+            465
+          ]
+        },
+        {
+          "round": 804,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 805,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 806,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 807,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 808,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 809,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 810,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 811,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 812,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 813,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 814,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 815,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 816,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 817,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 818,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 819,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 820,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 821,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 822,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 823,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 824,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 825,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 826,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 827,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 828,
+          "scores": [
+            545,
+            563
+          ]
+        },
+        {
+          "round": 829,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 830,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 831,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 832,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 833,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 834,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 835,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 836,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 837,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 838,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 839,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 840,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 841,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 842,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 843,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 844,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 845,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 846,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 847,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 848,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 849,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 850,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 851,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 852,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 853,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 854,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 855,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 856,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 857,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 858,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 859,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 860,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 861,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 862,
+          "scores": [
+            545,
+            589
+          ]
+        },
+        {
+          "round": 863,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 864,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 865,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 866,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 867,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 868,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 869,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 870,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 871,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 872,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 873,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 874,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 875,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 876,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 877,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 878,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 879,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 880,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 881,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 882,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 883,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 884,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 885,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 886,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 887,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 888,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 889,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 890,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 891,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 892,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 893,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 894,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 895,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 896,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 897,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 898,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 899,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 900,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 901,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 902,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 903,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 904,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 905,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 906,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 907,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 908,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 909,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 910,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 911,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 912,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 913,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 914,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 915,
+          "scores": [
+            553,
+            589
+          ]
+        },
+        {
+          "round": 916,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 917,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 918,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 919,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 920,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 921,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 922,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 923,
+          "scores": [
+            688,
+            589
+          ]
+        },
+        {
+          "round": 924,
+          "scores": [
+            688,
+            624
+          ]
+        },
+        {
+          "round": 925,
+          "scores": [
+            688,
+            624
+          ]
+        },
+        {
+          "round": 926,
+          "scores": [
+            688,
+            624
+          ]
+        },
+        {
+          "round": 927,
+          "scores": [
+            688,
+            624
+          ]
+        },
+        {
+          "round": 928,
+          "scores": [
+            688,
+            624
+          ]
+        },
+        {
+          "round": 929,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 930,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 931,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 932,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 933,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 934,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 935,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 936,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 937,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 938,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 939,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 940,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 941,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 942,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 943,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 944,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 945,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 946,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 947,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 948,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 949,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 950,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 951,
+          "scores": [
+            688,
+            669
+          ]
+        },
+        {
+          "round": 952,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 953,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 954,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 955,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 956,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 957,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 958,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 959,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 960,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 961,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 962,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 963,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 964,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 965,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 966,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 967,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 968,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 969,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 970,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 971,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 972,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 973,
+          "scores": [
+            775,
+            669
+          ]
+        },
+        {
+          "round": 974,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 975,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 976,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 977,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 978,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 979,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 980,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 981,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 982,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 983,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 984,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 985,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 986,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 987,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 988,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 989,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 990,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 991,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 992,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 993,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 994,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 995,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 996,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 997,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 998,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 999,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 1000,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 1001,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 1002,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 1003,
+          "scores": [
+            818,
+            669
+          ]
+        },
+        {
+          "round": 1004,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1005,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1006,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1007,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1008,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1009,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1010,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1011,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1012,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1013,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1014,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1015,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1016,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1017,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1018,
+          "scores": [
+            849,
+            669
+          ]
+        },
+        {
+          "round": 1019,
+          "scores": [
+            892,
+            669
+          ]
+        },
+        {
+          "round": 1020,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1021,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1022,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1023,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1024,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1025,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1026,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1027,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1028,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1029,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1030,
+          "scores": [
+            892,
+            681
+          ]
+        },
+        {
+          "round": 1031,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1032,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1033,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1034,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1035,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1036,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1037,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1038,
+          "scores": [
+            892,
+            704
+          ]
+        },
+        {
+          "round": 1039,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1040,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1041,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1042,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1043,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1044,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1045,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1046,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1047,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1048,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1049,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1050,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1051,
+          "scores": [
+            908,
+            704
+          ]
+        },
+        {
+          "round": 1052,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1053,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1054,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1055,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1056,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1057,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1058,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1059,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1060,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1061,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1062,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1063,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1064,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1065,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1066,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1067,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1068,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1069,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1070,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1071,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1072,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1073,
+          "scores": [
+            916,
+            704
+          ]
+        },
+        {
+          "round": 1074,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1075,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1076,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1077,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1078,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1079,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1080,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1081,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1082,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1083,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1084,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1085,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1086,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1087,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1088,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1089,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1090,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1091,
+          "scores": [
+            916,
+            727
+          ]
+        },
+        {
+          "round": 1092,
+          "scores": [
+            932,
+            727
+          ]
+        },
+        {
+          "round": 1093,
+          "scores": [
+            932,
+            727
+          ]
+        },
+        {
+          "round": 1094,
+          "scores": [
+            932,
+            727
+          ]
+        },
+        {
+          "round": 1095,
+          "scores": [
+            932,
+            727
+          ]
+        },
+        {
+          "round": 1096,
+          "scores": [
+            932,
+            727
+          ]
+        },
+        {
+          "round": 1097,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1098,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1099,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1100,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1101,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1102,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1103,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1104,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1105,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1106,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1107,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1108,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1109,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1110,
+          "scores": [
+            932,
+            735
+          ]
+        },
+        {
+          "round": 1111,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1112,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1113,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1114,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1115,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1116,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1117,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1118,
+          "scores": [
+            932,
+            751
+          ]
+        },
+        {
+          "round": 1119,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1120,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1121,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1122,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1123,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1124,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1125,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1126,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1127,
+          "scores": [
+            948,
+            751
+          ]
+        },
+        {
+          "round": 1128,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1129,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1130,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1131,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1132,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1133,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1134,
+          "scores": [
+            964,
+            751
+          ]
+        },
+        {
+          "round": 1135,
+          "scores": [
+            964,
+            774
+          ]
+        },
+        {
+          "round": 1136,
+          "scores": [
+            964,
+            774
+          ]
+        },
+        {
+          "round": 1137,
+          "scores": [
+            964,
+            774
+          ]
+        },
+        {
+          "round": 1138,
+          "scores": [
+            964,
+            774
+          ]
+        },
+        {
+          "round": 1139,
+          "scores": [
+            964,
+            774
+          ]
+        },
+        {
+          "round": 1140,
+          "scores": [
+            964,
+            774
+          ]
+        },
+        {
+          "round": 1141,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1142,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1143,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1144,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1145,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1146,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1147,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1148,
+          "scores": [
+            987,
+            774
+          ]
+        },
+        {
+          "round": 1149,
+          "scores": [
+            987,
+            909
+          ]
+        },
+        {
+          "round": 1150,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1151,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1152,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1153,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1154,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1155,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1156,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1157,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1158,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1159,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1160,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1161,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1162,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1163,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1164,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1165,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1166,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1167,
+          "scores": [
+            995,
+            909
+          ]
+        },
+        {
+          "round": 1168,
+          "scores": [
+            995,
+            909
+          ]
+        }
+      ]
+    }
+  ],
+  "wall_seconds": 20.277034415863454,
+  "limitations": [
+    "Replay-derived last-predeath carry is observational; not proof that changing a retreat rule improves outcome.",
+    "Fuel records above100k include draft/first-turn budgets; use explicit rollover steps for exhaustion counts.",
+    "Opponent team name/build not present in these replay files; do not label as Agent2 or a specific team without group metadata.",
+    "Deduplicated user batch, opponent labels pending; no broad ladder win-rate inference."
+  ]
+}

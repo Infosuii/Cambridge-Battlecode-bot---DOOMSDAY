@@ -1,0 +1,147 @@
+{
+  "schema": "jd-native-upper-command-v3",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 131022,
+  "candidate_wasm_sha256": "fa24686dc9e8ae80b9364ca14391429a0f339b798ce8a9a65875d24c0054a260",
+  "native_header_sha256": "a2fca8397a32d51af823be3aef6bfefea60d76aec4d9d691f10952334031cfb0",
+  "source_tree_sha256": "a0a6f3600654d634506da8ab5a4e3873cf18744266ce8d339319cd2fe7187b20",
+  "opponents": {
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "native": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-a2-seed-e3/.cambc/build-release/bot-injected.wasm",
+      "sha256": "a48fe4423cb6a3f0f469266595d08038465288f82fbc67cbd68120a99db6b177"
+    },
+    "upper5": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/native_pointer_reference/upper5_greedy_deploy.wasm",
+      "sha256": "0b4a30f84e4a80bc73f099ed801ed79bd9cdd8ecdaa5af41d50bed6bfb0d389d"
+    },
+    "decrest": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-decrest-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b502e467f12c4d7200ea597eb6bd094ccb6594a5bb70ef5805a9b4ae1df54a92"
+    },
+    "khiri": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-khiri-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "0b42527c2e6b2dc7ccc1933d01f3436415b85f166dfe276f43f2986a069eb84b"
+    },
+    "wardens": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-wardens-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "3b034efc1afe426d4cac9d9e700e873224026631987b87976dd12b59d8fc2bba"
+    },
+    "nnfinal": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/nnfinal/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "live108": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/active_release.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    }
+  },
+  "maps": [
+    {
+      "file": "adgato-gemcombat4.map26a",
+      "sha256": "cea78b0dd915a9f98156ac2acb002057397f5f165e279bf5bbbf007ad54695e0",
+      "bytes": 2705,
+      "family": "adgato-gemcombat",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "live108"
+      ]
+    },
+    {
+      "file": "00quarry.map26a",
+      "sha256": "cc08a95cc527bfab7bab7a8a04ad1cb77ca5f541094c1432d45e889e8e34bc9a",
+      "bytes": 2582,
+      "family": "quarry",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "native",
+        "decrest"
+      ]
+    },
+    {
+      "file": "03honeycomb.map26a",
+      "sha256": "d03a580f7ad481987c206a26f6dcdcec1e00554ed6286d9d843473fa7972fe7b",
+      "bytes": 30767,
+      "family": "honeycomb",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "khiri"
+      ]
+    },
+    {
+      "file": "02crossing.map26a",
+      "sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "bytes": 8109,
+      "family": "crossing",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "live108",
+        "wardens"
+      ]
+    },
+    {
+      "file": "00gem-fields.map26a",
+      "sha256": "80af89f07723d23d822ddc858616a0156ae60f9d41ffd8bd9105f924379677b5",
+      "bytes": 8014,
+      "family": "gem-fields",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "native"
+      ]
+    },
+    {
+      "file": "00packs.map26a",
+      "sha256": "60ee7a86ee377a04a77d11008b78aaed9e2c1cfcfc4302055974195e078c675a",
+      "bytes": 306,
+      "family": "packs",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "native",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "01big-world.map26a",
+      "sha256": "f1ecb726472858efb1d75d00b0d7668be18d83a010b2abf9a1f8c38aab456aa5",
+      "bytes": 20381,
+      "family": "big-world",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "live108"
+      ]
+    },
+    {
+      "file": "00gemfight.map26a",
+      "sha256": "1dfe5669ebcdf39e7769b5abf933c707804ee4a216881f89178e75e3dbc27239",
+      "bytes": 533,
+      "family": "gemfight",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "native",
+        "live108"
+      ]
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "seed_note": "One actual compiled policy RNG seed per batch; no independent-seed claim for every game"
+}

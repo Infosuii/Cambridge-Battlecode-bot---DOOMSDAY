@@ -1,0 +1,589 @@
+{
+  "status": "PASS_VERIFIED_ARCHIVED_CORPUS",
+  "scope": "32 batches of v109-derived exploratory engine-3 training, not live ladder action labels.",
+  "checks": [
+    "File hashes match all manifests",
+    "Unique episode identity",
+    "Map hashes on training allowlist and absent from both evaluation manifests",
+    "All episodes terminated and command producers complete",
+    "Native logits replay bit-exact at collection",
+    "Sampled log probabilities matched replay at collection"
+  ],
+  "total": {
+    "games": 1024,
+    "decision_rows": 2510168,
+    "losses": 447,
+    "wins": 577
+  },
+  "max_archived_log_probability_replay_error": 1.7763568394002505e-15,
+  "unique_setup_cells_ignoring_training_policy": 486,
+  "setup_repetition_histogram": {
+    "1": 196,
+    "2": 136,
+    "3": 80,
+    "4": 54,
+    "5": 20
+  },
+  "explanation_of_repetition": "Same map, side and opponent binary can recur with a different training policy or policy RNG seed. Such episodes are different draws but not independent map/opponent coverage.",
+  "opponents": {
+    "v92": {
+      "games": 192,
+      "decision_rows": 469375,
+      "losses": 100,
+      "wins": 92
+    },
+    "native": {
+      "games": 256,
+      "decision_rows": 611157,
+      "wins": 129,
+      "losses": 127
+    },
+    "upper5": {
+      "games": 4,
+      "decision_rows": 19450,
+      "wins": 3,
+      "losses": 1
+    },
+    "live108": {
+      "games": 256,
+      "decision_rows": 616243,
+      "losses": 143,
+      "wins": 113
+    },
+    "decrest": {
+      "games": 64,
+      "decision_rows": 170262,
+      "wins": 64
+    },
+    "khiri": {
+      "games": 64,
+      "decision_rows": 178742,
+      "wins": 64
+    },
+    "wardens": {
+      "games": 64,
+      "decision_rows": 151885,
+      "wins": 64
+    },
+    "nnfinal": {
+      "games": 124,
+      "decision_rows": 293054,
+      "losses": 76,
+      "wins": 48
+    }
+  },
+  "map_families": {
+    "honeycomb": {
+      "games": 28,
+      "decision_rows": 26234,
+      "losses": 15,
+      "wins": 13
+    },
+    "the-pack": {
+      "games": 24,
+      "decision_rows": 33589,
+      "losses": 6,
+      "wins": 18
+    },
+    "tangle": {
+      "games": 24,
+      "decision_rows": 74050,
+      "losses": 11,
+      "wins": 13
+    },
+    "quarry": {
+      "games": 28,
+      "decision_rows": 51896,
+      "wins": 17,
+      "losses": 11
+    },
+    "twisty": {
+      "games": 28,
+      "decision_rows": 166383,
+      "losses": 11,
+      "wins": 17
+    },
+    "boss-battle": {
+      "games": 24,
+      "decision_rows": 64649,
+      "wins": 15,
+      "losses": 9
+    },
+    "fan": {
+      "games": 24,
+      "decision_rows": 19645,
+      "losses": 13,
+      "wins": 11
+    },
+    "rows": {
+      "games": 24,
+      "decision_rows": 125246,
+      "wins": 13,
+      "losses": 11
+    },
+    "arenas": {
+      "games": 28,
+      "decision_rows": 46674,
+      "losses": 14,
+      "wins": 14
+    },
+    "fields": {
+      "games": 24,
+      "decision_rows": 85279,
+      "wins": 10,
+      "losses": 14
+    },
+    "adgato-gemcombat": {
+      "games": 28,
+      "decision_rows": 35805,
+      "losses": 15,
+      "wins": 13
+    },
+    "crossing": {
+      "games": 24,
+      "decision_rows": 44975,
+      "losses": 8,
+      "wins": 16
+    },
+    "split": {
+      "games": 28,
+      "decision_rows": 44706,
+      "losses": 12,
+      "wins": 16
+    },
+    "happy-halloween": {
+      "games": 28,
+      "decision_rows": 69847,
+      "losses": 10,
+      "wins": 18
+    },
+    "gift-wrapping": {
+      "games": 24,
+      "decision_rows": 38251,
+      "losses": 11,
+      "wins": 13
+    },
+    "anvil": {
+      "games": 24,
+      "decision_rows": 56251,
+      "losses": 11,
+      "wins": 13
+    },
+    "big-world": {
+      "games": 28,
+      "decision_rows": 82621,
+      "losses": 13,
+      "wins": 15
+    },
+    "breadcrumbs": {
+      "games": 24,
+      "decision_rows": 31726,
+      "wins": 10,
+      "losses": 14
+    },
+    "concentrated-wealth": {
+      "games": 24,
+      "decision_rows": 76329,
+      "losses": 15,
+      "wins": 9
+    },
+    "the-pond": {
+      "games": 24,
+      "decision_rows": 37100,
+      "wins": 19,
+      "losses": 5
+    },
+    "islands": {
+      "games": 24,
+      "decision_rows": 56389,
+      "wins": 18,
+      "losses": 6
+    },
+    "harvest": {
+      "games": 24,
+      "decision_rows": 70471,
+      "losses": 8,
+      "wins": 16
+    },
+    "stalactites": {
+      "games": 24,
+      "decision_rows": 20161,
+      "losses": 12,
+      "wins": 12
+    },
+    "gemfight": {
+      "games": 24,
+      "decision_rows": 33293,
+      "losses": 9,
+      "wins": 15
+    },
+    "the-front": {
+      "games": 28,
+      "decision_rows": 12645,
+      "wins": 17,
+      "losses": 11
+    },
+    "contours": {
+      "games": 28,
+      "decision_rows": 46588,
+      "wins": 15,
+      "losses": 13
+    },
+    "reverse-spiral": {
+      "games": 24,
+      "decision_rows": 71809,
+      "wins": 14,
+      "losses": 10
+    },
+    "quadrants": {
+      "games": 24,
+      "decision_rows": 34523,
+      "wins": 11,
+      "losses": 13
+    },
+    "stampede": {
+      "games": 24,
+      "decision_rows": 159323,
+      "losses": 8,
+      "wins": 16
+    },
+    "eight": {
+      "games": 24,
+      "decision_rows": 63890,
+      "losses": 11,
+      "wins": 13
+    },
+    "scarcity": {
+      "games": 24,
+      "decision_rows": 98347,
+      "losses": 10,
+      "wins": 14
+    },
+    "gem-fields": {
+      "games": 28,
+      "decision_rows": 56241,
+      "wins": 21,
+      "losses": 7
+    },
+    "ribs": {
+      "games": 28,
+      "decision_rows": 116042,
+      "wins": 19,
+      "losses": 9
+    },
+    "collision": {
+      "games": 24,
+      "decision_rows": 38777,
+      "wins": 16,
+      "losses": 8
+    },
+    "packs": {
+      "games": 24,
+      "decision_rows": 36396,
+      "losses": 13,
+      "wins": 11
+    },
+    "uncharted-lands": {
+      "games": 24,
+      "decision_rows": 71268,
+      "losses": 11,
+      "wins": 13
+    },
+    "pilgrimage": {
+      "games": 28,
+      "decision_rows": 106335,
+      "losses": 12,
+      "wins": 16
+    },
+    "rushbait": {
+      "games": 28,
+      "decision_rows": 78432,
+      "losses": 15,
+      "wins": 13
+    },
+    "road-of-riches": {
+      "games": 28,
+      "decision_rows": 54668,
+      "losses": 16,
+      "wins": 12
+    },
+    "galaxy": {
+      "games": 28,
+      "decision_rows": 73314,
+      "losses": 16,
+      "wins": 12
+    }
+  },
+  "sides": {
+    "A": {
+      "games": 512,
+      "decision_rows": 1257637,
+      "losses": 215,
+      "wins": 297
+    },
+    "B": {
+      "games": 512,
+      "decision_rows": 1252531,
+      "losses": 232,
+      "wins": 280
+    }
+  },
+  "batches": [
+    {
+      "cycle": 0,
+      "games": 32,
+      "decisions": 91078,
+      "policy_seed": 131001,
+      "policy_wasm_sha256": "8adffeaa6c168b801e2dd8327948f987cd3bb1b261873abae3513676ac4cc402",
+      "data_sha256": "c3ebed83a9c849a309aebfdf119c1e452d63a37e3837a28f181fd1e2956a1d55"
+    },
+    {
+      "cycle": 1,
+      "games": 32,
+      "decisions": 67640,
+      "policy_seed": 131002,
+      "policy_wasm_sha256": "aafa139674532f34e72e1fd5c40808e0c60ab7b1db6146144143b69cfd2c86fd",
+      "data_sha256": "cb68cbf7f8381b6f120ef2104e81684adab47c1d0ca2d17b85c6e5c89ab6d8c3"
+    },
+    {
+      "cycle": 2,
+      "games": 32,
+      "decisions": 66085,
+      "policy_seed": 131003,
+      "policy_wasm_sha256": "e1ca0355bd7a63962f7fc01c37ae4091605f9427de4361c60173a6bc40709d6e",
+      "data_sha256": "65976661989fd5e069f1dfdcc5f67f18130157d0706f08d352cceb451cada718"
+    },
+    {
+      "cycle": 3,
+      "games": 32,
+      "decisions": 87286,
+      "policy_seed": 131004,
+      "policy_wasm_sha256": "8cb3950431e72bd77cd54049cb212fc3140ded669eda898089a4a18963364ae7",
+      "data_sha256": "e4d0681c57e2ecd0fe60afe62fb9decc4c1cc97f0fd675a58a380a571010b779"
+    },
+    {
+      "cycle": 4,
+      "games": 32,
+      "decisions": 87891,
+      "policy_seed": 131005,
+      "policy_wasm_sha256": "de0d43159cda705e1419b1174891a54457ee8c4a3141bffbb58c92eb5d08b4f0",
+      "data_sha256": "bc13c43f0a28a533ad29f83da8e8e0e55367936bd7e22da0bcffa8fdb1531922"
+    },
+    {
+      "cycle": 5,
+      "games": 32,
+      "decisions": 80214,
+      "policy_seed": 131006,
+      "policy_wasm_sha256": "4734e9d93f2a2cd956ce245d8f8956e3f14fc04ce001b067af2d20de2bf96ebe",
+      "data_sha256": "4fa5b793be6482521a82ced126e5032edae22bd3264e4cb1f586d29061b5fd72"
+    },
+    {
+      "cycle": 6,
+      "games": 32,
+      "decisions": 72013,
+      "policy_seed": 131007,
+      "policy_wasm_sha256": "bbe6824abf64f669a4fbe6246ce0917b5e4a094034e6daecdfbbd05c6c0e51cf",
+      "data_sha256": "9dd4e06e0a2ae0bbe70205a15d9dda0a57d6207ac6311b29def1d8391390ae02"
+    },
+    {
+      "cycle": 7,
+      "games": 32,
+      "decisions": 70290,
+      "policy_seed": 131008,
+      "policy_wasm_sha256": "84a4089e42320cc6cc1370c1f56a7bb470702994320be35c5ac8cb5e19d7045b",
+      "data_sha256": "94844222dd5e40c6d3319f4db9237b9cea4f02c5bdacd22a6363913375565ead"
+    },
+    {
+      "cycle": 8,
+      "games": 32,
+      "decisions": 99304,
+      "policy_seed": 131009,
+      "policy_wasm_sha256": "fc65dcd7a6d0b3645a84585d8cbc9e491cabe16d1d0096f9654d2c2f90eb286b",
+      "data_sha256": "5d72e2b9908dc9330ec603c3bb3371750b9f217986f107ba097f431618b435f6"
+    },
+    {
+      "cycle": 9,
+      "games": 32,
+      "decisions": 72346,
+      "policy_seed": 131010,
+      "policy_wasm_sha256": "591bf8a4d88327fc41380ea52f830b8681f2ef0dcfb01e7be3a8ebedfd58b7a7",
+      "data_sha256": "5995b900c2094a6fbd1426c6852673fc8278cc360525249ade4d5bb0a15b5507"
+    },
+    {
+      "cycle": 10,
+      "games": 32,
+      "decisions": 64882,
+      "policy_seed": 131011,
+      "policy_wasm_sha256": "6b21da6571ed7cb0f8838d7be16dd944b3ce3d0b8abc7f673fa720b3f7fdfeae",
+      "data_sha256": "f3c74596336dfcb3fc41fa9258d2d4768bf87f4fe95417f03bf6d0785344ddca"
+    },
+    {
+      "cycle": 11,
+      "games": 32,
+      "decisions": 76719,
+      "policy_seed": 131012,
+      "policy_wasm_sha256": "e222d1134ac8f6259a9157788b6b3e7648e76c6d49860ed0fccc88137e2dc91a",
+      "data_sha256": "44be74f5e457bfea03c0af2eb4086168d1c48dcb3db4770896745ca2c2c5f616"
+    },
+    {
+      "cycle": 12,
+      "games": 32,
+      "decisions": 66314,
+      "policy_seed": 131013,
+      "policy_wasm_sha256": "4198e48b844fb425aea491d692ab7f7a89433fa90af83e3957eebaeb599dc753",
+      "data_sha256": "c3b27c9e994c55e9a69e7a38063905e9d10288a792779ebd273ff3b7247b48e1"
+    },
+    {
+      "cycle": 13,
+      "games": 32,
+      "decisions": 77462,
+      "policy_seed": 131014,
+      "policy_wasm_sha256": "fe671d719a1d6cbf0a29c3c5f382c18e95e65b46e7b31b0c8815432844c80c8d",
+      "data_sha256": "aeefa5ba50df4d189fc7354fc87470db4341f7a8678280c29b903eb5795c1b45"
+    },
+    {
+      "cycle": 14,
+      "games": 32,
+      "decisions": 93622,
+      "policy_seed": 131015,
+      "policy_wasm_sha256": "62aea1c9e4e18dc13c4d6a34f4cf5f1d3df2129bc35e67308bbc4e48780f4cee",
+      "data_sha256": "f7b50dfc202bd17b15661cec45a64b5f46f9a7a8643c5b10d4980f14c1b5451d"
+    },
+    {
+      "cycle": 15,
+      "games": 32,
+      "decisions": 77695,
+      "policy_seed": 131016,
+      "policy_wasm_sha256": "238d7f5fbfeebaf7a64fe30780e62f180b186a762b5e18e9f361a23cfc4f8bc4",
+      "data_sha256": "25c8d92ea84f8473ce058e6a5c0727a08dff33e0030327c117c45ce91dd281c9"
+    },
+    {
+      "cycle": 16,
+      "games": 32,
+      "decisions": 81543,
+      "policy_seed": 131017,
+      "policy_wasm_sha256": "f66539a23fd0081620cdbe8b1340696a808c1c33475bc62d1ee64cd8f3b09435",
+      "data_sha256": "f3a55ac693091bbb76209b6bcdc8028bff52427aaaf34d7be2f02ad8c56267a0"
+    },
+    {
+      "cycle": 17,
+      "games": 32,
+      "decisions": 100576,
+      "policy_seed": 131018,
+      "policy_wasm_sha256": "6916fe572a0802cc55fb4875128ba41a4f62b5b5ec066bdff1f35038686bd756",
+      "data_sha256": "2b3cc6115be38082c2f95f6cca7359ced562bfcf04a9562f5124645d3afee82d"
+    },
+    {
+      "cycle": 18,
+      "games": 32,
+      "decisions": 56735,
+      "policy_seed": 131019,
+      "policy_wasm_sha256": "0abfb75ddccba8f6dbe25d9e2f376be9901024b60fa61504a8cae25b8a91b67d",
+      "data_sha256": "a225f32c350a8ad94081e5b970d744e7b5208126e161eb3ec10923ea87059cdd"
+    },
+    {
+      "cycle": 19,
+      "games": 32,
+      "decisions": 80286,
+      "policy_seed": 131020,
+      "policy_wasm_sha256": "acb385d5e73373288f201311bd602ed8f61c4f8935bb6e806de945d6f747e0f0",
+      "data_sha256": "d698eec0d4510e41db4bbc7116af7626bba5d717e7d6463abe1468fe18230e23"
+    },
+    {
+      "cycle": 20,
+      "games": 32,
+      "decisions": 101568,
+      "policy_seed": 131021,
+      "policy_wasm_sha256": "3bb35db6bbb7ba6485f9bf954758e52db85b4a600968c8ad8d1c8425eeb355f8",
+      "data_sha256": "6e31f60f44abec1fcb9cb597c33e86aa04d37de58ff41328ed7f183ec61cba9a"
+    },
+    {
+      "cycle": 21,
+      "games": 32,
+      "decisions": 57075,
+      "policy_seed": 131022,
+      "policy_wasm_sha256": "fa24686dc9e8ae80b9364ca14391429a0f339b798ce8a9a65875d24c0054a260",
+      "data_sha256": "285969e19f33d3da32dd4aef02b5f35ba6c37ca3ee4360cce9fad4acd2cbb906"
+    },
+    {
+      "cycle": 22,
+      "games": 32,
+      "decisions": 59748,
+      "policy_seed": 131023,
+      "policy_wasm_sha256": "92d13129174e2475563458e1f74de2e3b734219feedca2c3278a6ec792a74679",
+      "data_sha256": "485a5970bcc6043a2adbb6f8fc5a1912b5c2c12b0c72badd11f3faf27b1f5b25"
+    },
+    {
+      "cycle": 23,
+      "games": 32,
+      "decisions": 74090,
+      "policy_seed": 131024,
+      "policy_wasm_sha256": "9c1f5e51ffad3d899e7835529676baacf7743e4ad218d770d5feb0f507b517d4",
+      "data_sha256": "46ac3d169f10c763e96813ee2f6baaaf5df35adf5af2ff954eb2cd460a9d313f"
+    },
+    {
+      "cycle": 24,
+      "games": 32,
+      "decisions": 102405,
+      "policy_seed": 131025,
+      "policy_wasm_sha256": "45987632e716a9e682304298d1da5447d25bc4fc4a3f60bc6d6ba8b8677e8c19",
+      "data_sha256": "973498661631207ca2623a7777a5945e67ac0609a65531ac823c974711e5e4e9"
+    },
+    {
+      "cycle": 25,
+      "games": 32,
+      "decisions": 55905,
+      "policy_seed": 131026,
+      "policy_wasm_sha256": "f8c9e8a6f193da4c73d1f8af9697c44c08332eea4713d8445809696222217eae",
+      "data_sha256": "d6d34964e6d6b6fd676f910d6fd55ac189bb464d442f4ce1dc9f587f9f0d7868"
+    },
+    {
+      "cycle": 26,
+      "games": 32,
+      "decisions": 110195,
+      "policy_seed": 131027,
+      "policy_wasm_sha256": "f5d77a398d2710111c093cc95720dac4fac01d86f62144f4ac1cbe680826501e",
+      "data_sha256": "d834b7392f3f890d1ab99532e23594b8654ffe64d139cce2f6c89d419637a267"
+    },
+    {
+      "cycle": 27,
+      "games": 32,
+      "decisions": 75537,
+      "policy_seed": 131028,
+      "policy_wasm_sha256": "1598629ead084c28024edfff2c663c496d5bd2c271997624a328e9c87671b808",
+      "data_sha256": "50a69a486d6c2b39f07f87067c7787951a5e19da999fde474e32af33b9d70bd3"
+    },
+    {
+      "cycle": 28,
+      "games": 32,
+      "decisions": 86844,
+      "policy_seed": 131029,
+      "policy_wasm_sha256": "8c8a32a8896c9262b4041393b48b628acadead28c5bcee46b60540de94a9a9e8",
+      "data_sha256": "0e00bea737c60909c493692e658ad0ef1779e267be3d777c79d7450ea2b4ef23"
+    },
+    {
+      "cycle": 29,
+      "games": 32,
+      "decisions": 64045,
+      "policy_seed": 131030,
+      "policy_wasm_sha256": "b006fbcb225a9405e2eff8d57d3a104c49ba3ac36a2281585aa2de667f0cc7e9",
+      "data_sha256": "32812eb8835dfa9149c02c0997f599233832765b71786a4e01252ffa314ec8e8"
+    },
+    {
+      "cycle": 30,
+      "games": 32,
+      "decisions": 79778,
+      "policy_seed": 131031,
+      "policy_wasm_sha256": "bee5eea4c49d66200bba4302a3ca947938e81e123f86f2b6e44563297474a049",
+      "data_sha256": "2590604402bb8ea680dd21c2557a521eb0f8ef32d79797c97e99e5f1b5cbd4b3"
+    },
+    {
+      "cycle": 31,
+      "games": 32,
+      "decisions": 72997,
+      "policy_seed": 131032,
+      "policy_wasm_sha256": "5b963e2b7a9cc8c8d5c7269889c208e8addb586c56028ce18473d0cfdfc1075e",
+      "data_sha256": "0f4d3c948acc01b01b96357d2ef6d3e80510ffd40e7a7e1c27b9008323cc248c"
+    }
+  ]
+}

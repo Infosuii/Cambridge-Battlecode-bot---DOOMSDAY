@@ -1,0 +1,1536 @@
+{
+  "scope": "32 historical local engine games from the matched pilot's control batch.",
+  "definition": "Both same-team twin actors have a death event on the same engine input and round. Count gem loss on those actor/input identities.",
+  "limits": "Synchronized events are a linked-death proxy. The audit does not identify the initiating attack, the visibility available to either twin, or which losses earlier banking could prevent.",
+  "games": 32,
+  "totals": {
+    "learner": {
+      "death_gems": 3411,
+      "paired_death_events": 57,
+      "paired_death_gems": 625,
+      "paired_death_events_30plus": 3,
+      "drafted_twins_games": 24,
+      "games_with_30plus_twin_loss": 3
+    },
+    "opponent": {
+      "death_gems": 2479,
+      "paired_death_events": 42,
+      "paired_death_gems": 381,
+      "paired_death_events_30plus": 4,
+      "drafted_twins_games": 22,
+      "games_with_30plus_twin_loss": 3
+    }
+  },
+  "matches": [
+    {
+      "map": "01islands.map26a",
+      "opponent": "v109",
+      "side": "A",
+      "seed": "2465940060715065943",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 23,
+        "paired_death_events": 1,
+        "paired_death_gems": 23,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 0,
+        "paired_death_events": 1,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 866,
+          "input": 17486,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 23
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1021,
+          "input": 20599,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "01islands.map26a",
+      "opponent": "v109",
+      "side": "B",
+      "seed": "2465940060715065943",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 32,
+        "paired_death_events": 1,
+        "paired_death_gems": 32,
+        "paired_death_events_30plus": 1
+      },
+      "opponent_metrics": {
+        "death_gems": 0,
+        "paired_death_events": 1,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 1046,
+          "input": 21339,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 990,
+          "input": 20241,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 32
+          }
+        }
+      ]
+    },
+    {
+      "map": "01islands.map26a",
+      "opponent": "rl160-history",
+      "side": "A",
+      "seed": "2465940060715065943",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {},
+      "opponent_metrics": {},
+      "episodes": []
+    },
+    {
+      "map": "01islands.map26a",
+      "opponent": "rl160-history",
+      "side": "B",
+      "seed": "2465940060715065943",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 38
+      },
+      "opponent_metrics": {
+        "death_gems": 19,
+        "paired_death_events": 3,
+        "paired_death_gems": 19,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 670,
+          "input": 13499,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 15
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 882,
+          "input": 17835,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1038,
+          "input": 21145,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 4
+          }
+        }
+      ]
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "opponent": "v109",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 17,
+        "paired_death_events": 3,
+        "paired_death_gems": 17,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 95,
+        "paired_death_events": 3,
+        "paired_death_gems": 5,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 510,
+          "input": 13036,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 17
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 716,
+          "input": 18045,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 820,
+          "input": 20663,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 405,
+          "input": 10310,
+          "gems_by_body": {
+            "Cassi": 5,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 519,
+          "input": 13274,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 681,
+          "input": 17149,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "opponent": "v109",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 63,
+        "paired_death_events": 4,
+        "paired_death_gems": 37,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 35,
+        "paired_death_events": 2,
+        "paired_death_gems": 18,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 150,
+          "input": 3896,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 9
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 714,
+          "input": 18046,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 9
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 185,
+          "input": 4671,
+          "gems_by_body": {
+            "Cassi": 18,
+            "Issac": 7
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 464,
+          "input": 11781,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 680,
+          "input": 17201,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 860,
+          "input": 21878,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 12
+          }
+        }
+      ]
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 14,
+        "paired_death_events": 1,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 43,
+        "paired_death_events": 1,
+        "paired_death_gems": 15,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 814,
+          "input": 20938,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 439,
+          "input": 11340,
+          "gems_by_body": {
+            "Cassi": 15,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 78,
+        "paired_death_events": 2,
+        "paired_death_gems": 66,
+        "paired_death_events_30plus": 1
+      },
+      "opponent_metrics": {
+        "death_gems": 14
+      },
+      "episodes": [
+        {
+          "team": "teamB",
+          "round": 515,
+          "input": 13628,
+          "gems_by_body": {
+            "Cassi": 37,
+            "Issac": 17
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 685,
+          "input": 17770,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 12
+          }
+        }
+      ]
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "4688072832035281268",
+      "outcome": "teamB",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 341
+      },
+      "opponent_metrics": {
+        "death_gems": 203
+      },
+      "episodes": []
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "4688072832035281268",
+      "outcome": "teamA",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 1479
+      },
+      "opponent_metrics": {
+        "death_gems": 956
+      },
+      "episodes": []
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "economy",
+      "side": "A",
+      "seed": "4688072832035281268",
+      "outcome": "teamA",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 35
+      },
+      "opponent_metrics": {
+        "death_gems": 52
+      },
+      "episodes": []
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "economy",
+      "side": "B",
+      "seed": "4688072832035281268",
+      "outcome": "teamB",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 24
+      },
+      "opponent_metrics": {
+        "death_gems": 80
+      },
+      "episodes": []
+    },
+    {
+      "map": "02fields.map26a",
+      "opponent": "v109",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 0
+      },
+      "opponent_metrics": {},
+      "episodes": []
+    },
+    {
+      "map": "02fields.map26a",
+      "opponent": "v109",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 2
+      },
+      "opponent_metrics": {
+        "death_gems": 19,
+        "paired_death_events": 2,
+        "paired_death_gems": 8,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 79,
+          "input": 2024,
+          "gems_by_body": {
+            "Cassi": 2,
+            "Issac": 2
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 347,
+          "input": 8655,
+          "gems_by_body": {
+            "Cassi": 4,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02fields.map26a",
+      "opponent": "rl160-history",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 0
+      },
+      "opponent_metrics": {},
+      "episodes": []
+    },
+    {
+      "map": "02fields.map26a",
+      "opponent": "rl160-history",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {},
+      "opponent_metrics": {
+        "death_gems": 15,
+        "paired_death_events": 1,
+        "paired_death_gems": 4,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 79,
+          "input": 2024,
+          "gems_by_body": {
+            "Cassi": 2,
+            "Issac": 2
+          }
+        }
+      ]
+    },
+    {
+      "map": "02arena.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "10572376261260108262",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 70,
+        "paired_death_events": 6,
+        "paired_death_gems": 52,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 181,
+        "paired_death_events": 11,
+        "paired_death_gems": 130,
+        "paired_death_events_30plus": 2
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 219,
+          "input": 3885,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 15
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 396,
+          "input": 6710,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 12
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 542,
+          "input": 9127,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 943,
+          "input": 15887,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 8
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1172,
+          "input": 19527,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 15
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1335,
+          "input": 22008,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 2
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 105,
+          "input": 1916,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 345,
+          "input": 5962,
+          "gems_by_body": {
+            "Cassi": 20,
+            "Issac": 17
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 509,
+          "input": 8582,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 590,
+          "input": 9825,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 691,
+          "input": 11580,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 783,
+          "input": 12947,
+          "gems_by_body": {
+            "Cassi": 4,
+            "Issac": 8
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1037,
+          "input": 17302,
+          "gems_by_body": {
+            "Cassi": 34,
+            "Issac": 29
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1151,
+          "input": 19158,
+          "gems_by_body": {
+            "Cassi": 2,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1282,
+          "input": 21177,
+          "gems_by_body": {
+            "Cassi": 2,
+            "Issac": 2
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1382,
+          "input": 22659,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 12
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1469,
+          "input": 23929,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02arena.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "10572376261260108262",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 133,
+        "paired_death_events": 11,
+        "paired_death_gems": 87,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 54,
+        "paired_death_events": 2,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 158,
+          "input": 2808,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1039,
+          "input": 18113,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 100,
+          "input": 1891,
+          "gems_by_body": {
+            "Cassi": 13,
+            "Issac": 5
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 249,
+          "input": 4386,
+          "gems_by_body": {
+            "Cassi": 14,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 394,
+          "input": 6834,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 15
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 601,
+          "input": 10514,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 20
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 769,
+          "input": 13406,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 855,
+          "input": 14911,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 941,
+          "input": 16456,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1008,
+          "input": 17605,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1105,
+          "input": 19056,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 8
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1199,
+          "input": 20534,
+          "gems_by_body": {
+            "Cassi": 12,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1267,
+          "input": 21513,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02arena.map26a",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "10572376261260108262",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 231,
+        "paired_death_events": 13,
+        "paired_death_gems": 104,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 213,
+        "paired_death_events": 6,
+        "paired_death_gems": 111,
+        "paired_death_events_30plus": 1
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 417,
+          "input": 7693,
+          "gems_by_body": {
+            "Cassi": 11,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 554,
+          "input": 10013,
+          "gems_by_body": {
+            "Cassi": 4,
+            "Issac": 12
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 695,
+          "input": 12250,
+          "gems_by_body": {
+            "Cassi": 2,
+            "Issac": 2
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 791,
+          "input": 13884,
+          "gems_by_body": {
+            "Cassi": 4,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 872,
+          "input": 15127,
+          "gems_by_body": {
+            "Cassi": 8,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1036,
+          "input": 18023,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 29
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1114,
+          "input": 19142,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1212,
+          "input": 20720,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 4
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1299,
+          "input": 22222,
+          "gems_by_body": {
+            "Cassi": 8,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1386,
+          "input": 23625,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1463,
+          "input": 24712,
+          "gems_by_body": {
+            "Cassi": 8,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1531,
+          "input": 25689,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 1614,
+          "input": 26863,
+          "gems_by_body": {
+            "Cassi": 8,
+            "Issac": 4
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 440,
+          "input": 8086,
+          "gems_by_body": {
+            "Cassi": 4,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 939,
+          "input": 16259,
+          "gems_by_body": {
+            "Cassi": 8,
+            "Issac": 15
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1143,
+          "input": 19654,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 48
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1389,
+          "input": 23682,
+          "gems_by_body": {
+            "Cassi": 16,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1514,
+          "input": 25463,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1626,
+          "input": 27102,
+          "gems_by_body": {
+            "Cassi": 12,
+            "Issac": 8
+          }
+        }
+      ]
+    },
+    {
+      "map": "02arena.map26a",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "10572376261260108262",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 144,
+        "paired_death_events": 7,
+        "paired_death_gems": 75,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 64,
+        "paired_death_events": 1,
+        "paired_death_gems": 47,
+        "paired_death_events_30plus": 1
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 462,
+          "input": 8580,
+          "gems_by_body": {
+            "Cassi": 24,
+            "Issac": 23
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 378,
+          "input": 7229,
+          "gems_by_body": {
+            "Cassi": 23,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 727,
+          "input": 13371,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 24
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 900,
+          "input": 16537,
+          "gems_by_body": {
+            "Cassi": 12,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 991,
+          "input": 18050,
+          "gems_by_body": {
+            "Cassi": 8,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1077,
+          "input": 19527,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1301,
+          "input": 23601,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 1448,
+          "input": 26028,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 8
+          }
+        }
+      ]
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "economy",
+      "side": "A",
+      "seed": "999864079912394861",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 0,
+        "paired_death_events": 1,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {},
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 408,
+          "input": 9922,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "economy",
+      "side": "B",
+      "seed": "999864079912394861",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 0
+      },
+      "episodes": []
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "v109",
+      "side": "A",
+      "seed": "999864079912394861",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 76,
+        "paired_death_events": 1,
+        "paired_death_gems": 76,
+        "paired_death_events_30plus": 1
+      },
+      "opponent_metrics": {
+        "death_gems": 52,
+        "paired_death_events": 2,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 514,
+          "input": 13717,
+          "gems_by_body": {
+            "Cassi": 76,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 391,
+          "input": 10525,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 514,
+          "input": 13720,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "v109",
+      "side": "B",
+      "seed": "999864079912394861",
+      "outcome": "teamB",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 0,
+        "paired_death_events": 2,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 434,
+          "input": 11609,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 522,
+          "input": 13836,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02crossing.map26a",
+      "opponent": "rl160-history",
+      "side": "A",
+      "seed": "126599103671875893",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 56,
+        "paired_death_events": 2,
+        "paired_death_gems": 15,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 64,
+        "paired_death_events": 1,
+        "paired_death_gems": 12,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 439,
+          "input": 12128,
+          "gems_by_body": {
+            "Cassi": 9,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamA",
+          "round": 569,
+          "input": 15455,
+          "gems_by_body": {
+            "Cassi": 6,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 460,
+          "input": 12771,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 12
+          }
+        }
+      ]
+    },
+    {
+      "map": "02crossing.map26a",
+      "opponent": "rl160-history",
+      "side": "B",
+      "seed": "126599103671875893",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 47,
+        "paired_death_events": 1,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 11,
+        "paired_death_events": 1,
+        "paired_death_gems": 0,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 756,
+          "input": 20172,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 411,
+          "input": 11193,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 0
+          }
+        }
+      ]
+    },
+    {
+      "map": "02crossing.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "126599103671875893",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 58
+      },
+      "opponent_metrics": {
+        "death_gems": 65,
+        "paired_death_events": 1,
+        "paired_death_gems": 7,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamB",
+          "round": 221,
+          "input": 6238,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 7
+          }
+        }
+      ]
+    },
+    {
+      "map": "02crossing.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "126599103671875893",
+      "outcome": "teamA",
+      "learner_drafted_twins": true,
+      "opponent_drafted_twins": true,
+      "learner": {
+        "death_gems": 111,
+        "paired_death_events": 3,
+        "paired_death_gems": 41,
+        "paired_death_events_30plus": 0
+      },
+      "opponent_metrics": {
+        "death_gems": 20,
+        "paired_death_events": 1,
+        "paired_death_gems": 5,
+        "paired_death_events_30plus": 0
+      },
+      "episodes": [
+        {
+          "team": "teamA",
+          "round": 107,
+          "input": 2983,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 5
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 262,
+          "input": 7140,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 2
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 473,
+          "input": 12761,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 18
+          }
+        },
+        {
+          "team": "teamB",
+          "round": 808,
+          "input": 21706,
+          "gems_by_body": {
+            "Cassi": 0,
+            "Issac": 21
+          }
+        }
+      ]
+    },
+    {
+      "map": "03ultrastarvation.map26a",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "11407217852090522937",
+      "outcome": "teamA",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 77
+      },
+      "opponent_metrics": {
+        "death_gems": 75
+      },
+      "episodes": []
+    },
+    {
+      "map": "03ultrastarvation.map26a",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "11407217852090522937",
+      "outcome": "teamA",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 93
+      },
+      "opponent_metrics": {
+        "death_gems": 4
+      },
+      "episodes": []
+    },
+    {
+      "map": "03ultrastarvation.map26a",
+      "opponent": "economy",
+      "side": "A",
+      "seed": "11407217852090522937",
+      "outcome": "teamA",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 67
+      },
+      "opponent_metrics": {
+        "death_gems": 77
+      },
+      "episodes": []
+    },
+    {
+      "map": "03ultrastarvation.map26a",
+      "opponent": "economy",
+      "side": "B",
+      "seed": "11407217852090522937",
+      "outcome": "teamA",
+      "learner_drafted_twins": false,
+      "opponent_drafted_twins": false,
+      "learner": {
+        "death_gems": 102
+      },
+      "opponent_metrics": {
+        "death_gems": 68
+      },
+      "episodes": []
+    }
+  ]
+}

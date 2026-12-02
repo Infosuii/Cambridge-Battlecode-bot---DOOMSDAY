@@ -1,0 +1,1260 @@
+{
+  "engine": "3.0.0",
+  "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "budget": 100000,
+  "rounds": 2000,
+  "maps": [
+    {
+      "file": "00expanse.map26a",
+      "sha256": "af4236f408f8450f7da871731f08ef80295f07fac86b541f6547639a78dc2205",
+      "bytes": 1358,
+      "family": "expanse",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "00fragment.map26a",
+      "sha256": "46512bf4fe1fc57d1651b15d44c283cac69cfce1914a5000d19fab979f5b8bbb",
+      "bytes": 1071,
+      "family": "fracture",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "00interlock.map26a",
+      "sha256": "140e5bc3ac11c7f74dfc4ed99cc53739a34be8d3f71a7f4d0520dc4a3c197e19",
+      "bytes": 1614,
+      "family": "interlock",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "00lost-world.map26a",
+      "sha256": "566697c98eace1c84152f571e9e1fa0b54ec64e038e4695305c874bd3dc2bc6e",
+      "bytes": 4210,
+      "family": "lost-world",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "01corridors.map26a",
+      "sha256": "794132d979b297de5a534da393af8932cd2d5cc9d831e79d2cefdb4617d4d5e8",
+      "bytes": 69117,
+      "family": "corridors",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "01fracture.map26a",
+      "sha256": "f82a1b99a7a70f8ab21f275dc8e22fbad6a71030f09fdd224d61977fe55dd914",
+      "bytes": 57292,
+      "family": "fracture",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "01shortcut.map26a",
+      "sha256": "f77db387292e66a8aad7e912c179787db0c41b6632ee841a21593dfc279ecb3a",
+      "bytes": 4346,
+      "family": "shortcut",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "01the-farm.map26a",
+      "sha256": "5cca9ed6eaaf6ef15a170a4ea78488237fda7b256e182a2e3360a14b485e09c3",
+      "bytes": 3244,
+      "family": "the-farm",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "02cuts.map26a",
+      "sha256": "b60c732505e53619dbd70697d9dad545525beae940954d5e84ddaf0874d413c0",
+      "bytes": 9877,
+      "family": "cuts",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "02guardians.map26a",
+      "sha256": "b28e0b473ebcdda91780d80477fd1729d66122ff3b82464d10c87d5e9159dc09",
+      "bytes": 13513,
+      "family": "guardians",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "02treasure-box.map26a",
+      "sha256": "c5df4adcd74d20398b403f558f2939a062883563d07dc0205008df1f1d0b8bc5",
+      "bytes": 1118,
+      "family": "treasure-box",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "03membrane.map26a",
+      "sha256": "268c6be6fa79f1e55e05945ed7fd3687b8ebcedbc20a7ff4e74c57afd3fb432c",
+      "bytes": 2684,
+      "family": "membrane",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "03reef.map26a",
+      "sha256": "5229b404c5f9f08c1566dd54f7e77249061e8ce31af52891abc41d528323da6b",
+      "bytes": 59602,
+      "family": "reef",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    },
+    {
+      "file": "03riverbed.map26a",
+      "sha256": "66b7dcc7ff2b90f13458f282739d5c68da5e3a879b6dbaa57d2cfdf0f6793ba1",
+      "bytes": 8719,
+      "family": "riverbed",
+      "previously_exposed": false,
+      "split": "confirmation_reserved"
+    }
+  ],
+  "games_per_bot": 112,
+  "scope": "Previously exercised 14-map panel, both sides. Two opponent strategies and their farming-seed variants. This measures local robustness, not ladder Elo or a held-out confirmation.",
+  "capture_race_change": "Discount finished camp rewards using the visible enemy capture countdown and path distances to the camp.",
+  "opponent_variants": {
+    "nnfinal-seed7": "NOVA_SEED 1 to 7",
+    "v92-seed19": "NOVA_SEED 1 to 19"
+  },
+  "wasm_sha256": {
+    "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+    "candidate": "a26db7299836b7cd207a6e22ea41dfb02087fb984189e5f623c2b97376b0f167",
+    "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+    "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+    "nnfinal-seed7": "d6425f64cd3225d0358a3905375aa92efa5bd18aea5267049fe1bee231791da9",
+    "v92-seed19": "8cde17e570b1b0b224e14a5284c34941c57299a2e398e04a1214b9bd814c9cf9",
+    "CPG": "714d6f8d738c134fe8a79b832669484f0a232b7999690d365279b9fa528a3fb2"
+  },
+  "matchups": {
+    "nnfinal": {
+      "v109": {
+        "wins": 13,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG": {
+        "wins": 13,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG capture race": {
+        "wins": 8,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      }
+    },
+    "nnfinal-seed7": {
+      "v109": {
+        "wins": 17,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG": {
+        "wins": 12,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG capture race": {
+        "wins": 11,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      }
+    },
+    "v92": {
+      "v109": {
+        "wins": 18,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG": {
+        "wins": 14,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG capture race": {
+        "wins": 14,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      }
+    },
+    "v92-seed19": {
+      "v109": {
+        "wins": 16,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG": {
+        "wins": 14,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      },
+      "CPG capture race": {
+        "wins": 19,
+        "draws": 0,
+        "games": 28,
+        "faults": 0
+      }
+    }
+  },
+  "direct_vs_v109": {
+    "CPG": {
+      "games": 28,
+      "wins": 13,
+      "draws": 0
+    },
+    "CPG capture race": {
+      "games": 28,
+      "wins": 12,
+      "draws": 0
+    }
+  },
+  "capture_race_vs_reference_map_family_bootstrap": {
+    "v109": {
+      "families": 13,
+      "mean_family_delta": -0.10576923076923077,
+      "central_95": [
+        -0.2343785794869363,
+        0.03544578058689954
+      ],
+      "probability_positive": 0.0689
+    },
+    "CPG": {
+      "families": 13,
+      "mean_family_delta": 0.004807692307692308,
+      "central_95": [
+        -0.12828448884243818,
+        0.14295190936887575
+      ],
+      "probability_positive": 0.52155
+    }
+  },
+  "paired_scores": [
+    {
+      "opponent": "nnfinal",
+      "map": "00expanse.map26a",
+      "side": "A",
+      "match_seed": "10043721595175768472",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00expanse.map26a",
+      "side": "B",
+      "match_seed": "10043721595175768472",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00fragment.map26a",
+      "side": "A",
+      "match_seed": "4591273649087306031",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00fragment.map26a",
+      "side": "B",
+      "match_seed": "4591273649087306031",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00interlock.map26a",
+      "side": "A",
+      "match_seed": "18344066406048988568",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00interlock.map26a",
+      "side": "B",
+      "match_seed": "18344066406048988568",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00lost-world.map26a",
+      "side": "A",
+      "match_seed": "15558477096086514448",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00lost-world.map26a",
+      "side": "B",
+      "match_seed": "15558477096086514448",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01corridors.map26a",
+      "side": "A",
+      "match_seed": "2827948941545917667",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01corridors.map26a",
+      "side": "B",
+      "match_seed": "2827948941545917667",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01fracture.map26a",
+      "side": "A",
+      "match_seed": "2382417794428096208",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01fracture.map26a",
+      "side": "B",
+      "match_seed": "2382417794428096208",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01shortcut.map26a",
+      "side": "A",
+      "match_seed": "12202201637951557443",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01shortcut.map26a",
+      "side": "B",
+      "match_seed": "12202201637951557443",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01the-farm.map26a",
+      "side": "A",
+      "match_seed": "5842258440651264179",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "01the-farm.map26a",
+      "side": "B",
+      "match_seed": "5842258440651264179",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "02cuts.map26a",
+      "side": "A",
+      "match_seed": "4023312077500404274",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "02cuts.map26a",
+      "side": "B",
+      "match_seed": "4023312077500404274",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "02guardians.map26a",
+      "side": "A",
+      "match_seed": "18109356720521877809",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "02guardians.map26a",
+      "side": "B",
+      "match_seed": "18109356720521877809",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "02treasure-box.map26a",
+      "side": "A",
+      "match_seed": "16211476942375440414",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "02treasure-box.map26a",
+      "side": "B",
+      "match_seed": "16211476942375440414",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "03membrane.map26a",
+      "side": "A",
+      "match_seed": "15092176415984114799",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "03membrane.map26a",
+      "side": "B",
+      "match_seed": "15092176415984114799",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "03reef.map26a",
+      "side": "A",
+      "match_seed": "15724712597747431289",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "03reef.map26a",
+      "side": "B",
+      "match_seed": "15724712597747431289",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "03riverbed.map26a",
+      "side": "A",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "03riverbed.map26a",
+      "side": "B",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00expanse.map26a",
+      "side": "A",
+      "match_seed": "10043721595175768472",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00expanse.map26a",
+      "side": "B",
+      "match_seed": "10043721595175768472",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00fragment.map26a",
+      "side": "A",
+      "match_seed": "4591273649087306031",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00fragment.map26a",
+      "side": "B",
+      "match_seed": "4591273649087306031",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00interlock.map26a",
+      "side": "A",
+      "match_seed": "18344066406048988568",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00interlock.map26a",
+      "side": "B",
+      "match_seed": "18344066406048988568",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00lost-world.map26a",
+      "side": "A",
+      "match_seed": "15558477096086514448",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "00lost-world.map26a",
+      "side": "B",
+      "match_seed": "15558477096086514448",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01corridors.map26a",
+      "side": "A",
+      "match_seed": "2827948941545917667",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01corridors.map26a",
+      "side": "B",
+      "match_seed": "2827948941545917667",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01fracture.map26a",
+      "side": "A",
+      "match_seed": "2382417794428096208",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01fracture.map26a",
+      "side": "B",
+      "match_seed": "2382417794428096208",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01shortcut.map26a",
+      "side": "A",
+      "match_seed": "12202201637951557443",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01shortcut.map26a",
+      "side": "B",
+      "match_seed": "12202201637951557443",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01the-farm.map26a",
+      "side": "A",
+      "match_seed": "5842258440651264179",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "01the-farm.map26a",
+      "side": "B",
+      "match_seed": "5842258440651264179",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "02cuts.map26a",
+      "side": "A",
+      "match_seed": "4023312077500404274",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "02cuts.map26a",
+      "side": "B",
+      "match_seed": "4023312077500404274",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "02guardians.map26a",
+      "side": "A",
+      "match_seed": "18109356720521877809",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "02guardians.map26a",
+      "side": "B",
+      "match_seed": "18109356720521877809",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "02treasure-box.map26a",
+      "side": "A",
+      "match_seed": "16211476942375440414",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "02treasure-box.map26a",
+      "side": "B",
+      "match_seed": "16211476942375440414",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "03membrane.map26a",
+      "side": "A",
+      "match_seed": "15092176415984114799",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "03membrane.map26a",
+      "side": "B",
+      "match_seed": "15092176415984114799",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "03reef.map26a",
+      "side": "A",
+      "match_seed": "15724712597747431289",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "03reef.map26a",
+      "side": "B",
+      "match_seed": "15724712597747431289",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "03riverbed.map26a",
+      "side": "A",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "nnfinal-seed7",
+      "map": "03riverbed.map26a",
+      "side": "B",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "00expanse.map26a",
+      "side": "A",
+      "match_seed": "10043721595175768472",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "00expanse.map26a",
+      "side": "B",
+      "match_seed": "10043721595175768472",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "00fragment.map26a",
+      "side": "A",
+      "match_seed": "4591273649087306031",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "00fragment.map26a",
+      "side": "B",
+      "match_seed": "4591273649087306031",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "00interlock.map26a",
+      "side": "A",
+      "match_seed": "18344066406048988568",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "00interlock.map26a",
+      "side": "B",
+      "match_seed": "18344066406048988568",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "00lost-world.map26a",
+      "side": "A",
+      "match_seed": "15558477096086514448",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "00lost-world.map26a",
+      "side": "B",
+      "match_seed": "15558477096086514448",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "01corridors.map26a",
+      "side": "A",
+      "match_seed": "2827948941545917667",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "01corridors.map26a",
+      "side": "B",
+      "match_seed": "2827948941545917667",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "01fracture.map26a",
+      "side": "A",
+      "match_seed": "2382417794428096208",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "01fracture.map26a",
+      "side": "B",
+      "match_seed": "2382417794428096208",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "01shortcut.map26a",
+      "side": "A",
+      "match_seed": "12202201637951557443",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "01shortcut.map26a",
+      "side": "B",
+      "match_seed": "12202201637951557443",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "01the-farm.map26a",
+      "side": "A",
+      "match_seed": "5842258440651264179",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "01the-farm.map26a",
+      "side": "B",
+      "match_seed": "5842258440651264179",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "02cuts.map26a",
+      "side": "A",
+      "match_seed": "4023312077500404274",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "02cuts.map26a",
+      "side": "B",
+      "match_seed": "4023312077500404274",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "02guardians.map26a",
+      "side": "A",
+      "match_seed": "18109356720521877809",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "02guardians.map26a",
+      "side": "B",
+      "match_seed": "18109356720521877809",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "02treasure-box.map26a",
+      "side": "A",
+      "match_seed": "16211476942375440414",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "02treasure-box.map26a",
+      "side": "B",
+      "match_seed": "16211476942375440414",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "03membrane.map26a",
+      "side": "A",
+      "match_seed": "15092176415984114799",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "03membrane.map26a",
+      "side": "B",
+      "match_seed": "15092176415984114799",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "03reef.map26a",
+      "side": "A",
+      "match_seed": "15724712597747431289",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "03reef.map26a",
+      "side": "B",
+      "match_seed": "15724712597747431289",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92",
+      "map": "03riverbed.map26a",
+      "side": "A",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92",
+      "map": "03riverbed.map26a",
+      "side": "B",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00expanse.map26a",
+      "side": "A",
+      "match_seed": "10043721595175768472",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00expanse.map26a",
+      "side": "B",
+      "match_seed": "10043721595175768472",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00fragment.map26a",
+      "side": "A",
+      "match_seed": "4591273649087306031",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00fragment.map26a",
+      "side": "B",
+      "match_seed": "4591273649087306031",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00interlock.map26a",
+      "side": "A",
+      "match_seed": "18344066406048988568",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00interlock.map26a",
+      "side": "B",
+      "match_seed": "18344066406048988568",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00lost-world.map26a",
+      "side": "A",
+      "match_seed": "15558477096086514448",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "00lost-world.map26a",
+      "side": "B",
+      "match_seed": "15558477096086514448",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01corridors.map26a",
+      "side": "A",
+      "match_seed": "2827948941545917667",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01corridors.map26a",
+      "side": "B",
+      "match_seed": "2827948941545917667",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01fracture.map26a",
+      "side": "A",
+      "match_seed": "2382417794428096208",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01fracture.map26a",
+      "side": "B",
+      "match_seed": "2382417794428096208",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01shortcut.map26a",
+      "side": "A",
+      "match_seed": "12202201637951557443",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01shortcut.map26a",
+      "side": "B",
+      "match_seed": "12202201637951557443",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01the-farm.map26a",
+      "side": "A",
+      "match_seed": "5842258440651264179",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "01the-farm.map26a",
+      "side": "B",
+      "match_seed": "5842258440651264179",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "02cuts.map26a",
+      "side": "A",
+      "match_seed": "4023312077500404274",
+      "v109": 0,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "02cuts.map26a",
+      "side": "B",
+      "match_seed": "4023312077500404274",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "02guardians.map26a",
+      "side": "A",
+      "match_seed": "18109356720521877809",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "02guardians.map26a",
+      "side": "B",
+      "match_seed": "18109356720521877809",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "02treasure-box.map26a",
+      "side": "A",
+      "match_seed": "16211476942375440414",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "02treasure-box.map26a",
+      "side": "B",
+      "match_seed": "16211476942375440414",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "03membrane.map26a",
+      "side": "A",
+      "match_seed": "15092176415984114799",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "03membrane.map26a",
+      "side": "B",
+      "match_seed": "15092176415984114799",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "03reef.map26a",
+      "side": "A",
+      "match_seed": "15724712597747431289",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 0
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "03reef.map26a",
+      "side": "B",
+      "match_seed": "15724712597747431289",
+      "v109": 1,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "03riverbed.map26a",
+      "side": "A",
+      "match_seed": "18404488435702873060",
+      "v109": 0,
+      "CPG": 1,
+      "CPG capture race": 1
+    },
+    {
+      "opponent": "v92-seed19",
+      "map": "03riverbed.map26a",
+      "side": "B",
+      "match_seed": "18404488435702873060",
+      "v109": 1,
+      "CPG": 0,
+      "CPG capture race": 1
+    }
+  ]
+}

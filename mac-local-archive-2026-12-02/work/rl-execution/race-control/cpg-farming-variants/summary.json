@@ -1,0 +1,73 @@
+{
+  "run": "cpg-farming-variants",
+  "games": 112,
+  "map_panel": "provisional reserved",
+  "bayesian_bootstrap_of_candidate_minus_v108": {
+    "families": 13,
+    "mean_family_delta": -0.1346153846153846,
+    "central_95": [
+      -0.3370752371229583,
+      0.11974008755029678
+    ],
+    "probability_positive": 0.1295
+  },
+  "primary_opponents_bayesian_bootstrap": {
+    "families": 13,
+    "mean_family_delta": -0.1346153846153846,
+    "central_95": [
+      -0.3370752371229583,
+      0.11974008755029678
+    ],
+    "probability_positive": 0.1295
+  },
+  "matchups": [
+    {
+      "arm": "v108",
+      "opponent": "nnfinal-seed7",
+      "games": 28,
+      "wins": 17,
+      "draws": 0,
+      "fuel_outs": 226,
+      "fuel_outs_per_1000_rounds": 6.87682570593963,
+      "faults": 0,
+      "avg_gems_by_100": 18.892857142857142,
+      "avg_gems_by_400": 147.75
+    },
+    {
+      "arm": "v108",
+      "opponent": "v92-seed19",
+      "games": 28,
+      "wins": 16,
+      "draws": 0,
+      "fuel_outs": 204,
+      "fuel_outs_per_1000_rounds": 6.342889123810708,
+      "faults": 0,
+      "avg_gems_by_100": 13.178571428571429,
+      "avg_gems_by_400": 122.71428571428571
+    },
+    {
+      "arm": "candidate",
+      "opponent": "nnfinal-seed7",
+      "games": 28,
+      "wins": 12,
+      "draws": 0,
+      "fuel_outs": 10,
+      "fuel_outs_per_1000_rounds": 0.30160453613222343,
+      "faults": 0,
+      "avg_gems_by_100": 15.607142857142858,
+      "avg_gems_by_400": 125.5
+    },
+    {
+      "arm": "candidate",
+      "opponent": "v92-seed19",
+      "games": 28,
+      "wins": 14,
+      "draws": 0,
+      "fuel_outs": 12,
+      "fuel_outs_per_1000_rounds": 0.37256667391101866,
+      "faults": 0,
+      "avg_gems_by_100": 12.25,
+      "avg_gems_by_400": 124.53571428571429
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "jd-native-upper-command-v3",
+  "mode": "stochastic categorical",
+  "temperature": 0.5,
+  "v92_bonus": 2,
+  "guard": 18000,
+  "policy_seed": 150902,
+  "candidate_wasm_sha256": "0ca4dbd4a0f8324d1aee6c28a48a7c22f61d687f9430cb73066a616b35e8ceca",
+  "native_header_sha256": "ce1e7da28969fd07995a90aacdd1cddb2b017acbcdc33c54068f6c03d4409618",
+  "source_tree_sha256": "e029a9bf18547549d61d14ad91b57e846045a7c4b478ff278ffcc232645dd776",
+  "opponents": {
+    "live108": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/active_release.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    "nnfinal": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/nnfinal/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "x3-economy": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/x3-economy-reference/x3.wasm",
+      "sha256": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+    }
+  },
+  "maps": [
+    {
+      "file": "02gift-wrapping.map26a",
+      "sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "bytes": 1605,
+      "family": "gift-wrapping",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "live108"
+      ]
+    },
+    {
+      "file": "00packs.map26a",
+      "sha256": "60ee7a86ee377a04a77d11008b78aaed9e2c1cfcfc4302055974195e078c675a",
+      "bytes": 306,
+      "family": "packs",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "x3-economy",
+        "v92"
+      ]
+    },
+    {
+      "file": "02arena.map26a",
+      "sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "bytes": 2856,
+      "family": "arenas",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "x3-economy"
+      ]
+    },
+    {
+      "file": "03twisty.map26a",
+      "sha256": "64d42316247a0c23038d70cfb061095795470d1be61844e3c8ef104b64fa2342",
+      "bytes": 35190,
+      "family": "twisty",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "live108",
+        "v92"
+      ]
+    },
+    {
+      "file": "02uncharted-lands.map26a",
+      "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "bytes": 14451,
+      "family": "uncharted-lands",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "v92"
+      ]
+    },
+    {
+      "file": "02stalactites.map26a",
+      "sha256": "30b6943d5d93b0bc4b6e28ef1e4f32fe581e7050332030e30cd7453d61fa8ba6",
+      "bytes": 1093,
+      "family": "stalactites",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "live108",
+        "x3-economy"
+      ]
+    },
+    {
+      "file": "03the-front.map26a",
+      "sha256": "1b7cdfe0b493ee2a417d4f2360f0a9995caa2c535b11858c53c87aef15f19d3f",
+      "bytes": 5088,
+      "family": "the-front",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "live108"
+      ]
+    },
+    {
+      "file": "00quadrants.map26a",
+      "sha256": "261fe6c133f076653bda84e88965dc35c5a59a70e7730082b4c6df9ca892df92",
+      "bytes": 7031,
+      "family": "quadrants",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "x3-economy",
+        "v92"
+      ]
+    }
+  ],
+  "round_cap": 2000,
+  "fuel": 100000,
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "seed_note": "One actual compiled policy RNG seed per batch; no independent-seed claim for every game"
+}

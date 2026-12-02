@@ -1,0 +1,1397 @@
+{
+  "scope": "Exploratory paired test on the first two development families in the stock replay screen. Both sides against four opponents at 100k.",
+  "change": "Enable existing A3_ONE_OWNER on stock v111.",
+  "artifacts": {
+    "maps": [
+      {
+        "file": "00ambush.map26a",
+        "sha256": "81ac8b6689f275d24e57d586f2451a160484c15144f86afd0c4450e02c39e579",
+        "bytes": 23272,
+        "family": "ambush",
+        "previously_exposed": true,
+        "split": "development"
+      },
+      {
+        "file": "00crater.map26a",
+        "sha256": "dc977a695c82870d186f7bb1fe54b3140a559a27dd2bfc6de9f4b1faf611ebf5",
+        "bytes": 5628,
+        "family": "crater",
+        "previously_exposed": true,
+        "split": "development"
+      },
+      {
+        "file": "00oasis.map26a",
+        "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+        "bytes": 1472,
+        "family": "oasis",
+        "previously_exposed": true,
+        "split": "development"
+      },
+      {
+        "file": "01starfish.map26a",
+        "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+        "bytes": 8223,
+        "family": "starfish",
+        "previously_exposed": false,
+        "split": "development"
+      }
+    ],
+    "opponents": {
+      "cpg": "714d6f8d738c134fe8a79b832669484f0a232b7999690d365279b9fa528a3fb2",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "v86h": "1d21ca68da45236f9419de75d23d29867bb96123734f0268a20537b0618fb479",
+      "x3inv": "ea2994a5fc8f31aff371ff2d1a9448df62c2f8bd707cd3929ccf2daed24e30d9"
+    },
+    "stock": "272c25e2bc4db0d1bf353224c3f2866ecedae1f84513e1db539a9a9edfce2b33",
+    "engine": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+    "fuel": 100000,
+    "games": 32,
+    "candidate": "0a5228cf3171e0b37a9c710ef7c10befc4cfcfcc335ccc8fa6ae032ba1d1d4c6"
+  },
+  "summary": {
+    "cpg": {
+      "stock": 3,
+      "variant": 3,
+      "games": 4,
+      "round500_median_change_in_camp_gem_differential": 0.0,
+      "stock_split_payouts": 32,
+      "variant_split_payouts": 21
+    },
+    "nnfinal": {
+      "stock": 1,
+      "variant": 1,
+      "games": 4,
+      "round500_median_change_in_camp_gem_differential": 0.5,
+      "stock_split_payouts": 33,
+      "variant_split_payouts": 19
+    },
+    "v86h": {
+      "stock": 2,
+      "variant": 3,
+      "games": 4,
+      "round500_median_change_in_camp_gem_differential": 12.5,
+      "stock_split_payouts": 41,
+      "variant_split_payouts": 20
+    },
+    "x3inv": {
+      "stock": 2,
+      "variant": 2,
+      "games": 4,
+      "round500_median_change_in_camp_gem_differential": 0.0,
+      "stock_split_payouts": 29,
+      "variant_split_payouts": 12
+    }
+  },
+  "matches": [
+    {
+      "map": "00ambush.map26a",
+      "opponent": "cpg",
+      "side": "A",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1261,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 16,
+              "camp_gems": 108,
+              "payouts": 3,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 16,
+              "camp_gems": 147,
+              "payouts": 4,
+              "split_payouts": 1
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 47,
+              "camp_gems": 965,
+              "payouts": 23,
+              "split_payouts": 14
+            },
+            "opponent": {
+              "clears": 47,
+              "camp_gems": 1110,
+              "payouts": 27,
+              "split_payouts": 2
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1182,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 17,
+              "camp_gems": 141,
+              "payouts": 4,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 186,
+              "payouts": 5,
+              "split_payouts": 1
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 54,
+              "camp_gems": 1010,
+              "payouts": 24,
+              "split_payouts": 5
+            },
+            "opponent": {
+              "clears": 43,
+              "camp_gems": 1058,
+              "payouts": 26,
+              "split_payouts": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "cpg",
+      "side": "B",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1229,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 8,
+              "camp_gems": 73,
+              "payouts": 2,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 20,
+              "camp_gems": 74,
+              "payouts": 2,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 41,
+              "camp_gems": 791,
+              "payouts": 19,
+              "split_payouts": 8
+            },
+            "opponent": {
+              "clears": 49,
+              "camp_gems": 1004,
+              "payouts": 23,
+              "split_payouts": 0
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1409,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 12,
+              "camp_gems": 71,
+              "payouts": 2,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 36,
+              "payouts": 1,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 44,
+              "camp_gems": 1142,
+              "payouts": 27,
+              "split_payouts": 6
+            },
+            "opponent": {
+              "clears": 63,
+              "camp_gems": 999,
+              "payouts": 24,
+              "split_payouts": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1246,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 15,
+              "camp_gems": 108,
+              "payouts": 3,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 144,
+              "payouts": 4,
+              "split_payouts": 2
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 48,
+              "camp_gems": 1086,
+              "payouts": 26,
+              "split_payouts": 10
+            },
+            "opponent": {
+              "clears": 52,
+              "camp_gems": 1062,
+              "payouts": 26,
+              "split_payouts": 10
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1324,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 14,
+              "camp_gems": 71,
+              "payouts": 2,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 14,
+              "camp_gems": 33,
+              "payouts": 1,
+              "split_payouts": 1
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 51,
+              "camp_gems": 1088,
+              "payouts": 26,
+              "split_payouts": 5
+            },
+            "opponent": {
+              "clears": 48,
+              "camp_gems": 858,
+              "payouts": 21,
+              "split_payouts": 9
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1247,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 16,
+              "camp_gems": 145,
+              "payouts": 4,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 12,
+              "camp_gems": 160,
+              "payouts": 4,
+              "split_payouts": 3
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 50,
+              "camp_gems": 1086,
+              "payouts": 26,
+              "split_payouts": 13
+            },
+            "opponent": {
+              "clears": 45,
+              "camp_gems": 1044,
+              "payouts": 25,
+              "split_payouts": 10
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1224,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 14,
+              "camp_gems": 147,
+              "payouts": 4,
+              "split_payouts": 0
+            },
+            "opponent": {
+              "clears": 13,
+              "camp_gems": 161,
+              "payouts": 4,
+              "split_payouts": 2
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 47,
+              "camp_gems": 1054,
+              "payouts": 26,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 48,
+              "camp_gems": 1045,
+              "payouts": 25,
+              "split_payouts": 14
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "v86h",
+      "side": "A",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1168,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 11,
+              "camp_gems": 73,
+              "payouts": 2,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 110,
+              "payouts": 3,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 39,
+              "camp_gems": 768,
+              "payouts": 19,
+              "split_payouts": 12
+            },
+            "opponent": {
+              "clears": 45,
+              "camp_gems": 1002,
+              "payouts": 24,
+              "split_payouts": 0
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1285,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 12,
+              "camp_gems": 110,
+              "payouts": 3,
+              "split_payouts": 0
+            },
+            "opponent": {
+              "clears": 16,
+              "camp_gems": 122,
+              "payouts": 3,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 46,
+              "camp_gems": 1016,
+              "payouts": 24,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 48,
+              "camp_gems": 1088,
+              "payouts": 26,
+              "split_payouts": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "v86h",
+      "side": "B",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1227,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 12,
+              "camp_gems": 66,
+              "payouts": 2,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 103,
+              "payouts": 3,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 44,
+              "camp_gems": 893,
+              "payouts": 22,
+              "split_payouts": 14
+            },
+            "opponent": {
+              "clears": 46,
+              "camp_gems": 1068,
+              "payouts": 26,
+              "split_payouts": 0
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1254,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 14,
+              "camp_gems": 103,
+              "payouts": 3,
+              "split_payouts": 0
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 103,
+              "payouts": 3,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 47,
+              "camp_gems": 1045,
+              "payouts": 25,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 50,
+              "camp_gems": 1068,
+              "payouts": 26,
+              "split_payouts": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "x3inv",
+      "side": "A",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1250,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 17,
+              "camp_gems": 66,
+              "payouts": 2,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 16,
+              "camp_gems": 177,
+              "payouts": 5,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 46,
+              "camp_gems": 785,
+              "payouts": 19,
+              "split_payouts": 10
+            },
+            "opponent": {
+              "clears": 50,
+              "camp_gems": 1103,
+              "payouts": 30,
+              "split_payouts": 0
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 0,
+        "rounds": 1328,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 16,
+              "camp_gems": 67,
+              "payouts": 2,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 15,
+              "camp_gems": 177,
+              "payouts": 5,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 51,
+              "camp_gems": 807,
+              "payouts": 20,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 55,
+              "camp_gems": 1260,
+              "payouts": 37,
+              "split_payouts": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "x3inv",
+      "side": "B",
+      "stock": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1366,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 10,
+              "camp_gems": 107,
+              "payouts": 3,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 17,
+              "camp_gems": 33,
+              "payouts": 1,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 43,
+              "camp_gems": 1065,
+              "payouts": 26,
+              "split_payouts": 9
+            },
+            "opponent": {
+              "clears": 46,
+              "camp_gems": 778,
+              "payouts": 20,
+              "split_payouts": 0
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "17465944590158198232",
+        "score": 1,
+        "rounds": 1352,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 10,
+              "camp_gems": 106,
+              "payouts": 3,
+              "split_payouts": 0
+            },
+            "opponent": {
+              "clears": 18,
+              "camp_gems": 33,
+              "payouts": 1,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 47,
+              "camp_gems": 1035,
+              "payouts": 25,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 48,
+              "camp_gems": 852,
+              "payouts": 23,
+              "split_payouts": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "cpg",
+      "side": "A",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1336,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 7,
+              "camp_gems": 160,
+              "payouts": 7,
+              "split_payouts": 0
+            },
+            "opponent": {
+              "clears": 5,
+              "camp_gems": 108,
+              "payouts": 5,
+              "split_payouts": 1
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 29,
+              "camp_gems": 962,
+              "payouts": 28,
+              "split_payouts": 6
+            },
+            "opponent": {
+              "clears": 13,
+              "camp_gems": 321,
+              "payouts": 14,
+              "split_payouts": 5
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1389,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 7,
+              "camp_gems": 160,
+              "payouts": 7,
+              "split_payouts": 0
+            },
+            "opponent": {
+              "clears": 5,
+              "camp_gems": 108,
+              "payouts": 5,
+              "split_payouts": 1
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 30,
+              "camp_gems": 983,
+              "payouts": 29,
+              "split_payouts": 6
+            },
+            "opponent": {
+              "clears": 14,
+              "camp_gems": 362,
+              "payouts": 15,
+              "split_payouts": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "cpg",
+      "side": "B",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1341,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 9,
+              "camp_gems": 191,
+              "payouts": 9,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 4,
+              "camp_gems": 90,
+              "payouts": 4,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 30,
+              "camp_gems": 911,
+              "payouts": 29,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 13,
+              "camp_gems": 309,
+              "payouts": 14,
+              "split_payouts": 2
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1408,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 9,
+              "camp_gems": 191,
+              "payouts": 9,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 4,
+              "camp_gems": 90,
+              "payouts": 4,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 31,
+              "camp_gems": 953,
+              "payouts": 30,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 15,
+              "camp_gems": 330,
+              "payouts": 15,
+              "split_payouts": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 0,
+        "rounds": 1421,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 5,
+              "camp_gems": 126,
+              "payouts": 6,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 11,
+              "camp_gems": 230,
+              "payouts": 10,
+              "split_payouts": 4
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 20,
+              "camp_gems": 435,
+              "payouts": 19,
+              "split_payouts": 6
+            },
+            "opponent": {
+              "clears": 29,
+              "camp_gems": 868,
+              "payouts": 30,
+              "split_payouts": 13
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 0,
+        "rounds": 1479,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 5,
+              "camp_gems": 126,
+              "payouts": 6,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 11,
+              "camp_gems": 230,
+              "payouts": 10,
+              "split_payouts": 4
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 20,
+              "camp_gems": 434,
+              "payouts": 19,
+              "split_payouts": 7
+            },
+            "opponent": {
+              "clears": 31,
+              "camp_gems": 909,
+              "payouts": 31,
+              "split_payouts": 13
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 0,
+        "rounds": 1310,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 8,
+              "camp_gems": 155,
+              "payouts": 8,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 9,
+              "camp_gems": 226,
+              "payouts": 9,
+              "split_payouts": 2
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 17,
+              "camp_gems": 322,
+              "payouts": 16,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 30,
+              "camp_gems": 1049,
+              "payouts": 31,
+              "split_payouts": 4
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 0,
+        "rounds": 1310,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 8,
+              "camp_gems": 155,
+              "payouts": 8,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 9,
+              "camp_gems": 226,
+              "payouts": 9,
+              "split_payouts": 2
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 17,
+              "camp_gems": 322,
+              "payouts": 16,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 30,
+              "camp_gems": 1049,
+              "payouts": 31,
+              "split_payouts": 4
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "v86h",
+      "side": "A",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1420,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 7,
+              "camp_gems": 202,
+              "payouts": 8,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 6,
+              "camp_gems": 90,
+              "payouts": 5,
+              "split_payouts": 2
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 26,
+              "camp_gems": 973,
+              "payouts": 28,
+              "split_payouts": 7
+            },
+            "opponent": {
+              "clears": 21,
+              "camp_gems": 440,
+              "payouts": 19,
+              "split_payouts": 3
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1374,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 7,
+              "camp_gems": 180,
+              "payouts": 7,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 6,
+              "camp_gems": 108,
+              "payouts": 6,
+              "split_payouts": 2
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 33,
+              "camp_gems": 1026,
+              "payouts": 32,
+              "split_payouts": 4
+            },
+            "opponent": {
+              "clears": 11,
+              "camp_gems": 242,
+              "payouts": 12,
+              "split_payouts": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "v86h",
+      "side": "B",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1529,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 10,
+              "camp_gems": 231,
+              "payouts": 10,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 6,
+              "camp_gems": 119,
+              "payouts": 6,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 34,
+              "camp_gems": 1139,
+              "payouts": 34,
+              "split_payouts": 8
+            },
+            "opponent": {
+              "clears": 18,
+              "camp_gems": 417,
+              "payouts": 18,
+              "split_payouts": 2
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1580,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 10,
+              "camp_gems": 231,
+              "payouts": 10,
+              "split_payouts": 2
+            },
+            "opponent": {
+              "clears": 6,
+              "camp_gems": 119,
+              "payouts": 6,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 30,
+              "camp_gems": 972,
+              "payouts": 30,
+              "split_payouts": 10
+            },
+            "opponent": {
+              "clears": 25,
+              "camp_gems": 639,
+              "payouts": 25,
+              "split_payouts": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "x3inv",
+      "side": "A",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1732,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 6,
+              "camp_gems": 120,
+              "payouts": 5,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 7,
+              "camp_gems": 180,
+              "payouts": 8,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 29,
+              "camp_gems": 977,
+              "payouts": 28,
+              "split_payouts": 5
+            },
+            "opponent": {
+              "clears": 23,
+              "camp_gems": 558,
+              "payouts": 24,
+              "split_payouts": 3
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 1,
+        "rounds": 1887,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 6,
+              "camp_gems": 120,
+              "payouts": 5,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 7,
+              "camp_gems": 180,
+              "payouts": 8,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 32,
+              "camp_gems": 1126,
+              "payouts": 32,
+              "split_payouts": 3
+            },
+            "opponent": {
+              "clears": 28,
+              "camp_gems": 648,
+              "payouts": 28,
+              "split_payouts": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "x3inv",
+      "side": "B",
+      "stock": {
+        "seed": "15304770687258376771",
+        "score": 0,
+        "rounds": 1754,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 6,
+              "camp_gems": 134,
+              "payouts": 7,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 7,
+              "camp_gems": 144,
+              "payouts": 6,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 22,
+              "camp_gems": 807,
+              "payouts": 24,
+              "split_payouts": 5
+            },
+            "opponent": {
+              "clears": 38,
+              "camp_gems": 956,
+              "payouts": 35,
+              "split_payouts": 4
+            }
+          }
+        }
+      },
+      "variant": {
+        "seed": "15304770687258376771",
+        "score": 0,
+        "rounds": 1754,
+        "phases": {
+          "500": {
+            "own": {
+              "clears": 6,
+              "camp_gems": 134,
+              "payouts": 7,
+              "split_payouts": 1
+            },
+            "opponent": {
+              "clears": 7,
+              "camp_gems": 144,
+              "payouts": 6,
+              "split_payouts": 0
+            }
+          },
+          "2000": {
+            "own": {
+              "clears": 22,
+              "camp_gems": 807,
+              "payouts": 24,
+              "split_payouts": 5
+            },
+            "opponent": {
+              "clears": 38,
+              "camp_gems": 956,
+              "payouts": 35,
+              "split_payouts": 4
+            }
+          }
+        }
+      }
+    }
+  ],
+  "stock_production_by_opponent": {
+    "cpg": {
+      "losses": {
+        "games": 1,
+        "clear_deficit": 1,
+        "camp_gem_deficit": 1,
+        "median_clear_gap": -8
+      },
+      "wins": {
+        "games": 3,
+        "clear_deficit": 0,
+        "camp_gem_deficit": 1,
+        "median_clear_gap": 16
+      }
+    },
+    "nnfinal": {
+      "losses": {
+        "games": 3,
+        "clear_deficit": 3,
+        "camp_gem_deficit": 2,
+        "median_clear_gap": -9
+      },
+      "wins": {
+        "games": 1,
+        "clear_deficit": 0,
+        "camp_gem_deficit": 0,
+        "median_clear_gap": 5
+      }
+    },
+    "v86h": {
+      "losses": {
+        "games": 2,
+        "clear_deficit": 2,
+        "camp_gem_deficit": 2,
+        "median_clear_gap": -4.0
+      },
+      "wins": {
+        "games": 2,
+        "clear_deficit": 0,
+        "camp_gem_deficit": 0,
+        "median_clear_gap": 10.5
+      }
+    },
+    "x3inv": {
+      "losses": {
+        "games": 2,
+        "clear_deficit": 2,
+        "camp_gem_deficit": 2,
+        "median_clear_gap": -10.0
+      },
+      "wins": {
+        "games": 2,
+        "clear_deficit": 1,
+        "camp_gem_deficit": 0,
+        "median_clear_gap": 1.5
+      }
+    }
+  },
+  "stock_production_total": {
+    "losses": {
+      "games": 8,
+      "clear_deficit": 8,
+      "camp_gem_deficit": 7,
+      "median_clear_gap": -7.0
+    },
+    "wins": {
+      "games": 8,
+      "clear_deficit": 1,
+      "camp_gem_deficit": 1,
+      "median_clear_gap": 5.5
+    }
+  },
+  "outcome_flips": [
+    {
+      "opponent": "cpg",
+      "map": "00ambush.map26a",
+      "side": "A",
+      "stock": 1,
+      "variant": 0
+    },
+    {
+      "opponent": "cpg",
+      "map": "00ambush.map26a",
+      "side": "B",
+      "stock": 0,
+      "variant": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00ambush.map26a",
+      "side": "A",
+      "stock": 0,
+      "variant": 1
+    },
+    {
+      "opponent": "nnfinal",
+      "map": "00ambush.map26a",
+      "side": "B",
+      "stock": 1,
+      "variant": 0
+    },
+    {
+      "opponent": "v86h",
+      "map": "00ambush.map26a",
+      "side": "B",
+      "stock": 0,
+      "variant": 1
+    }
+  ],
+  "limits": "Two development map families. Observed payout splits proxy co-presence at collection. Fewer splits do not prove time saved or improved win rate. Stock deficits are outcome-conditioned and are not causal estimates."
+}

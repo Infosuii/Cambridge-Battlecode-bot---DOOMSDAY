@@ -1,0 +1,208 @@
+{
+  "at": "2026-11-04T17:03:15.106635+00:00",
+  "task_epoch": 3,
+  "branch": "johndoe/rl-learner-e3-1104",
+  "source_parent": "ccfea3421e0dd379e2929803804e067d2bea3749",
+  "parameters": 2482,
+  "architecture": {
+    "enc_width": 4,
+    "context_width": 16,
+    "memory_width": 8,
+    "pointer_width": 8
+  },
+  "actor_sha256": "9a2f98950137a254cf0d9317b695e4cecc840593f47aa9bc0f2da7a58ba966c6",
+  "pretraining": "Our own four-game teacher BC warm start. Agent2 student_i2m imported and verified separately; its incompatible weights do not initialize this compact actor.",
+  "real_ppo_updates": 2,
+  "real_training_decisions": 819,
+  "training_games": 2,
+  "updates": [
+    {
+      "iteration": 1,
+      "input_actor": "b9161cbbbf85b1eae01494c1f43934ca7a74a01b07bb7f0cd84888a1bb77a44b",
+      "output_actor": "79d7de59c1ac2fbfa1151f12981b3aa3a669fffaa8815b1e30e75516ca7ab62c",
+      "rows": 435,
+      "max_logp_error": 4.76837158203125e-07
+    },
+    {
+      "iteration": 2,
+      "input_actor": "79d7de59c1ac2fbfa1151f12981b3aa3a669fffaa8815b1e30e75516ca7ab62c",
+      "output_actor": "9a2f98950137a254cf0d9317b695e4cecc840593f47aa9bc0f2da7a58ba966c6",
+      "rows": 384,
+      "max_logp_error": 4.76837158203125e-07
+    }
+  ],
+  "regression_checks": [
+    {
+      "map": "00corners",
+      "side": "A",
+      "outcome": "teamB",
+      "scores": {
+        "teamA": "43",
+        "teamB": "1050"
+      },
+      "our_fuel_outs": 0,
+      "our_faults": 0,
+      "decisions": 422,
+      "malformed": 0,
+      "replacements": 0,
+      "gate": true,
+      "max_turn": 90677
+    },
+    {
+      "map": "00corners",
+      "side": "B",
+      "outcome": "teamA",
+      "scores": {
+        "teamA": "1001",
+        "teamB": "47"
+      },
+      "our_fuel_outs": 0,
+      "our_faults": 0,
+      "decisions": 454,
+      "malformed": 0,
+      "replacements": 0,
+      "gate": true,
+      "max_turn": 90314
+    },
+    {
+      "map": "00oasis",
+      "side": "A",
+      "outcome": "teamB",
+      "scores": {
+        "teamA": "59",
+        "teamB": "1006"
+      },
+      "our_fuel_outs": 0,
+      "our_faults": 0,
+      "decisions": 378,
+      "malformed": 0,
+      "replacements": 0,
+      "gate": true,
+      "max_turn": 72756
+    },
+    {
+      "map": "00oasis",
+      "side": "B",
+      "outcome": "teamA",
+      "scores": {
+        "teamA": "1011",
+        "teamB": "108"
+      },
+      "our_fuel_outs": 0,
+      "our_faults": 0,
+      "decisions": 366,
+      "malformed": 0,
+      "replacements": 0,
+      "gate": true,
+      "max_turn": 75071
+    },
+    {
+      "map": "00crater",
+      "side": "A",
+      "outcome": "teamB",
+      "scores": {
+        "teamA": "0",
+        "teamB": "1006"
+      },
+      "our_fuel_outs": 0,
+      "our_faults": 0,
+      "decisions": 599,
+      "malformed": 0,
+      "replacements": 0,
+      "gate": true,
+      "max_turn": 76429
+    },
+    {
+      "map": "00crater",
+      "side": "B",
+      "outcome": "teamA",
+      "scores": {
+        "teamA": "1030",
+        "teamB": "0"
+      },
+      "our_fuel_outs": 0,
+      "our_faults": 0,
+      "decisions": 556,
+      "malformed": 0,
+      "replacements": 0,
+      "gate": true,
+      "max_turn": 74669
+    },
+    {
+      "map": "00ambush",
+      "dimensions": [
+        100,
+        100
+      ],
+      "decisions": 863,
+      "fuel": {
+        "teamA": 0,
+        "teamB": 0
+      },
+      "faults": {
+        "teamA": 0,
+        "teamB": 0
+      },
+      "malformed": 0,
+      "replaced": 0,
+      "gate": true,
+      "cost": {
+        "n": 863,
+        "p50": 39024,
+        "p95": 39864,
+        "max": 40353,
+        "min": 36057
+      },
+      "side": "A",
+      "outcome": "teamB",
+      "scores": {
+        "teamA": "38",
+        "teamB": "1002"
+      }
+    },
+    {
+      "map": "00dunes",
+      "dimensions": [
+        79,
+        79
+      ],
+      "decisions": 363,
+      "fuel": {
+        "teamA": 0,
+        "teamB": 0
+      },
+      "faults": {
+        "teamA": 0,
+        "teamB": 0
+      },
+      "malformed": 0,
+      "replaced": 0,
+      "gate": true,
+      "cost": {
+        "n": 363,
+        "p50": 35359,
+        "p95": 36870,
+        "max": 37674,
+        "min": 33903
+      },
+      "side": "A",
+      "outcome": "teamB",
+      "scores": {
+        "teamA": "104",
+        "teamB": "1013"
+      }
+    }
+  ],
+  "checked_games": 8,
+  "checked_decisions": 4001,
+  "cpu_tests": 28,
+  "kaggle_gpu_training": false,
+  "platform_actions": false,
+  "limits": [
+    "Runtime/learning-loop milestone, not a competitive bot.",
+    "Small, deterministic v92-only suites do not establish generalization.",
+    "No learned full-control, Bayesian beliefs or coordinated team policy yet.",
+    "Agent2-native transfer/distillation remains outstanding."
+  ],
+  "wins_vs_v92": 0
+}

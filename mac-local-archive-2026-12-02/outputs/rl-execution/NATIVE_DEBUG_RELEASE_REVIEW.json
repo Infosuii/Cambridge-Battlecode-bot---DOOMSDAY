@@ -1,0 +1,299 @@
+{
+  "kind": "DEBUG_RELEASE_DIVERGENCE_NOT_TRAINED_GAIN",
+  "source_patches": [
+    "3bdd3ae240811ba38ed4679fcb6a4ffbb99749b6",
+    "dd3685b8"
+  ],
+  "eps": 0.02,
+  "map": "00corners",
+  "side": "A",
+  "opponent": "v92",
+  "scope": "Both candidate AND opponent build mode changed; cause not isolated. One deterministic game each, not strength estimates.",
+  "runs": {
+    "debug": {
+      "match": {
+        "engineBuildHash": "85aa7167b44db7cea97509f55e997750520e33d644e9f4f90d6128c50eba1d21",
+        "engineVersion": "2.0.0",
+        "finalInput": 31281,
+        "finalRoundPartial": true,
+        "finalSubstep": 7,
+        "height": 71,
+        "mapHash": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+        "metricSemanticsVersion": 1,
+        "outcome": "teamA",
+        "roundsCompleted": 1229,
+        "roundsStarted": 1230,
+        "seed": "14185859257870086076",
+        "width": 71
+      },
+      "teams": [
+        {
+          "submittedGems": "1013",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "749",
+          "team": "teamB"
+        }
+      ],
+      "bot_faults": {
+        "teamA": 0,
+        "teamB": 0
+      },
+      "fuel_outs": {
+        "teamA": 40,
+        "teamB": 0
+      }
+    },
+    "release": {
+      "match": {
+        "engineBuildHash": "85aa7167b44db7cea97509f55e997750520e33d644e9f4f90d6128c50eba1d21",
+        "engineVersion": "2.0.0",
+        "finalInput": 27934,
+        "finalRoundPartial": true,
+        "finalSubstep": 7,
+        "height": 71,
+        "mapHash": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+        "metricSemanticsVersion": 1,
+        "outcome": "teamA",
+        "roundsCompleted": 1096,
+        "roundsStarted": 1097,
+        "seed": "14185859257870086076",
+        "width": 71
+      },
+      "teams": [
+        {
+          "submittedGems": "1049",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "545",
+          "team": "teamB"
+        }
+      ],
+      "bot_faults": {
+        "teamA": 0,
+        "teamB": 0
+      },
+      "fuel_outs": {
+        "teamA": 29,
+        "teamB": 0
+      }
+    }
+  },
+  "next": "Isolate remaining logging side effects and compiler/instrumentation differences; no production parity claim.",
+  "fixed_opponent": {
+    "debug": {
+      "scores": [
+        {
+          "submittedGems": "1013",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "749",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1230,
+      "faults": {
+        "teamA": 0,
+        "teamB": 0
+      }
+    },
+    "release": {
+      "scores": [
+        {
+          "submittedGems": "1049",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "545",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1097,
+      "faults": {
+        "teamA": 0,
+        "teamB": 0
+      }
+    },
+    "debug_logp_moved_into_pause": {
+      "scores": [
+        {
+          "submittedGems": "1002",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "594",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1078,
+      "faults": {
+        "teamA": 0,
+        "teamB": 0
+      }
+    }
+  },
+  "finding": "Same fixed opponent binary does not remove candidate build-mode divergence. Moving log-only std::log into debug_block changes the debug trajectory, confirming charged diagnostic computation affects play, but does not restore parity.",
+  "controlled_experiments": {
+    "raw-debug": {
+      "scores": [
+        {
+          "submittedGems": "1013",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "749",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1230,
+      "fuel_outs": {
+        "teamA": 40,
+        "teamB": 0
+      },
+      "sections_equal_to_original_release": {
+        "championTimelines": false,
+        "champions": false,
+        "diagnostics": true,
+        "events": false,
+        "formatVersion": true,
+        "heatmaps": false,
+        "jsonFormatVersion": true,
+        "match": false,
+        "roster": true,
+        "teamTimelines": false,
+        "teams": false
+      },
+      "summary_sha256": "eebb61b5fd7b3015f49a3ce0975f980f00cabca941cf8ca7c066429404365784"
+    },
+    "raw-release": {
+      "scores": [
+        {
+          "submittedGems": "1049",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "545",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1097,
+      "fuel_outs": {
+        "teamA": 29,
+        "teamB": 0
+      },
+      "sections_equal_to_original_release": {
+        "championTimelines": true,
+        "champions": true,
+        "diagnostics": true,
+        "events": true,
+        "formatVersion": true,
+        "heatmaps": true,
+        "jsonFormatVersion": true,
+        "match": true,
+        "roster": true,
+        "teamTimelines": true,
+        "teams": true
+      },
+      "summary_sha256": "7b51076f60bd30c3058f3dea63aa05a07965d3acd88101966804a0acc46c7e95"
+    },
+    "logfix-debug": {
+      "scores": [
+        {
+          "submittedGems": "1002",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "594",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1078,
+      "fuel_outs": {
+        "teamA": 42,
+        "teamB": 0
+      },
+      "sections_equal_to_original_release": {
+        "championTimelines": false,
+        "champions": false,
+        "diagnostics": true,
+        "events": false,
+        "formatVersion": true,
+        "heatmaps": false,
+        "jsonFormatVersion": true,
+        "match": false,
+        "roster": true,
+        "teamTimelines": false,
+        "teams": false
+      },
+      "summary_sha256": "c1b46f829043e5c45a6334ff78a2bc168ea0d4976f6b3a3a6040362e08351807"
+    },
+    "nolog-debug": {
+      "scores": [
+        {
+          "submittedGems": "1049",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "545",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1097,
+      "fuel_outs": {
+        "teamA": 29,
+        "teamB": 0
+      },
+      "sections_equal_to_original_release": {
+        "championTimelines": true,
+        "champions": true,
+        "diagnostics": true,
+        "events": true,
+        "formatVersion": true,
+        "heatmaps": true,
+        "jsonFormatVersion": true,
+        "match": true,
+        "roster": true,
+        "teamTimelines": true,
+        "teams": true
+      },
+      "summary_sha256": "7b51076f60bd30c3058f3dea63aa05a07965d3acd88101966804a0acc46c7e95"
+    },
+    "noalloc-debug": {
+      "scores": [
+        {
+          "submittedGems": "1002",
+          "team": "teamA"
+        },
+        {
+          "submittedGems": "594",
+          "team": "teamB"
+        }
+      ],
+      "rounds": 1078,
+      "fuel_outs": {
+        "teamA": 42,
+        "teamB": 0
+      },
+      "sections_equal_to_original_release": {
+        "championTimelines": false,
+        "champions": false,
+        "diagnostics": true,
+        "events": false,
+        "formatVersion": true,
+        "heatmaps": false,
+        "jsonFormatVersion": true,
+        "match": false,
+        "roster": true,
+        "teamTimelines": false,
+        "teams": false
+      },
+      "summary_sha256": "c1b46f829043e5c45a6334ff78a2bc168ea0d4976f6b3a3a6040362e08351807"
+    }
+  },
+  "fixed_opponent_wasm_sha256": "45508c3fdce1b98783557cf145ca6edaed70a3c2356bde66cf87c0f1203d04d4",
+  "conclusion": "For this one map/seed/opponent, disabling diagnostic blocks in DEBUG yields exact equality with RELEASE across every summary section. Moving logp into the pause changes play but does not restore parity; removing base64 heap allocation changes nothing further. No universal cause or competitive gain established.",
+  "decision": "Use compact charged release logging for both collection and evaluation, as approved in issue5 message69. Existing DEBUG training is a different environment; release results decide deployment strength."
+}

@@ -1,0 +1,164 @@
+{
+  "scope": "Fixed deterministic release builds. Reused 14-map development panel, both sides, with three exact opponent binaries and direct comparison. No held-out or ladder claim.",
+  "gate": {
+    "candidate": "Fixed two-update state-prior endpoint from the first balanced batch. Exact v109 source with only the weights replaced.",
+    "controls": "Exact v109 and the zero-baseline checkpoint from the same 32 games and initial weights.",
+    "gate": "Gain at least five wins on the 84 paired third-party games against both controls, drop no more than two wins per opponent versus v109, win at least 15/28 direct games versus v109, and record zero faults.",
+    "scope": "Reused 14-map development panel only. The prior was fit on earlier training rollouts and excludes the predicted map-family fold. No live strength claim."
+  },
+  "qualifies_for_confirmation": false,
+  "shared_training_data_sha256": "98647eaa08820ef9c84327a3449764f80861bfd9ef053401fa99a813563b37ac",
+  "training_receipts": {
+    "score and resource baseline": {
+      "baseline": "frozen previous-round state value, fit outside the map-family fold",
+      "accepted_updates": 2,
+      "decisions": 89073,
+      "reward": "gamma1 terminal team outcome",
+      "final": {
+        "full_old_to_new_conditional_kl": 0.00020522883838383057,
+        "max_sampled_logp_change": 0.3107612019936039,
+        "support_lost": false
+      }
+    },
+    "zero baseline": {
+      "baseline": "fixed zero",
+      "accepted_updates": 2,
+      "decisions": 89073,
+      "reward": "gamma1 terminal team outcome",
+      "final": {
+        "full_old_to_new_conditional_kl": 0.00016597269030149754,
+        "max_sampled_logp_change": 0.37838729856944653,
+        "support_lost": false
+      }
+    }
+  },
+  "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "artifacts": {
+    "score and resource baseline": {
+      "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+      "candidate": "42c90272a90419e0d85ad2c0c23382f5b15ab7513b8ca2aa65b3769eb4d8e720",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+      "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1",
+      "live-v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    "zero baseline": {
+      "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+      "candidate": "1222c698137d09e20bfb9b09f0d7df1b561234ba689e5846a0273e36c9824a0e",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+      "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1",
+      "live-v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    }
+  },
+  "matchups": {
+    "nnfinal": {
+      "v109": {
+        "games": 28,
+        "wins": 13,
+        "draws": 0,
+        "faults": 0
+      },
+      "score and resource baseline": {
+        "games": 28,
+        "wins": 10,
+        "draws": 0,
+        "faults": 0
+      },
+      "zero baseline": {
+        "games": 28,
+        "wins": 12,
+        "draws": 0,
+        "faults": 0
+      }
+    },
+    "v92": {
+      "v109": {
+        "games": 28,
+        "wins": 18,
+        "draws": 0,
+        "faults": 0
+      },
+      "score and resource baseline": {
+        "games": 28,
+        "wins": 11,
+        "draws": 0,
+        "faults": 0
+      },
+      "zero baseline": {
+        "games": 28,
+        "wins": 17,
+        "draws": 0,
+        "faults": 0
+      }
+    },
+    "x3-economy": {
+      "v109": {
+        "games": 28,
+        "wins": 21,
+        "draws": 0,
+        "faults": 0
+      },
+      "score and resource baseline": {
+        "games": 28,
+        "wins": 22,
+        "draws": 0,
+        "faults": 0
+      },
+      "zero baseline": {
+        "games": 28,
+        "wins": 22,
+        "draws": 0,
+        "faults": 0
+      }
+    },
+    "live-v109": {
+      "score and resource baseline": {
+        "games": 28,
+        "wins": 14,
+        "draws": 0,
+        "faults": 0
+      },
+      "zero baseline": {
+        "games": 28,
+        "wins": 12,
+        "draws": 0,
+        "faults": 0
+      }
+    }
+  },
+  "third_party_wins": {
+    "v109": 52,
+    "score and resource baseline": 43,
+    "zero baseline": 51
+  },
+  "paired_family_effects": {
+    "v109": {
+      "families": 13,
+      "mean_delta": -0.09615384615384615,
+      "central_95": [
+        -0.20349189195404546,
+        0.003772130462862256
+      ],
+      "probability_positive": 0.0305
+    },
+    "zero baseline": {
+      "families": 13,
+      "mean_delta": -0.09615384615384615,
+      "central_95": [
+        -0.19394195052283936,
+        -0.01886461310659982
+      ],
+      "probability_positive": 0.0063
+    }
+  },
+  "greedy_replay": {
+    "states": 16384,
+    "scope": "Frozen states from subsequent training batches, not independent matches.",
+    "flip_rates_vs_v109": {
+      "score and resource baseline": 0.00091552734375,
+      "zero baseline": 0.00103759765625
+    },
+    "disagreement_between_updates": 0.0006103515625
+  }
+}

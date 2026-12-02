@@ -1,0 +1,105 @@
+{
+  "scope": "REAL native upper-trunk/query on-policy QAT PPO update, not a playing-strength result",
+  "games": 32,
+  "decisions": 88723,
+  "trainable_parameters": 5200,
+  "reward": "gamma1 terminal team outcome",
+  "baseline": "fixed zero",
+  "action_semantics": "target command to frozen downstream executor; may be cancelled/reassigned, not an executed-action label",
+  "objective": "sum command decisions per game, mean games; categorical entropy .003",
+  "settings": {
+    "epochs": 2,
+    "weight_lr": 0.0003,
+    "bias_lr": 0.003,
+    "effective_lrs": [
+      0.0003,
+      0.003
+    ],
+    "backtracking": "up to6 training-KL/likelihood-only step halvings, restored model+Adam before retry",
+    "clip": 0.1,
+    "gradient_norm": 0.5,
+    "full_kl_limit": 0.005,
+    "max_sampled_logp_change": 0.5,
+    "chunk": 512,
+    "threads": 2
+  },
+  "initial_replay_max_logp_error": 1.7763568394002505e-15,
+  "accepted_updates": 2,
+  "total_accepted_updates": 6,
+  "optimizer_resumed": true,
+  "epochs": [
+    {
+      "epoch": 0,
+      "loss": -583.4607635561143,
+      "gradient_norm_before_clip": 35.02407376971609,
+      "accepted": true,
+      "attempts": [
+        {
+          "trial": 0,
+          "lrs": [
+            0.0003,
+            0.003
+          ],
+          "accepted": true,
+          "full_old_to_new_conditional_kl": 3.211367681902844e-05,
+          "max_sampled_logp_change": 0.23904516481287463,
+          "support_lost": false
+        }
+      ],
+      "full_old_to_new_conditional_kl": 3.211367681902844e-05,
+      "max_sampled_logp_change": 0.23904516481287463,
+      "support_lost": false
+    },
+    {
+      "epoch": 1,
+      "loss": -583.5232698375189,
+      "gradient_norm_before_clip": 64.87546758032235,
+      "accepted": true,
+      "attempts": [
+        {
+          "trial": 0,
+          "lrs": [
+            0.0003,
+            0.003
+          ],
+          "accepted": true,
+          "full_old_to_new_conditional_kl": 5.6126838953458466e-05,
+          "max_sampled_logp_change": 0.3614468424303583,
+          "support_lost": false
+        }
+      ],
+      "full_old_to_new_conditional_kl": 5.6126838953458466e-05,
+      "max_sampled_logp_change": 0.3614468424303583,
+      "support_lost": false
+    }
+  ],
+  "final": {
+    "full_old_to_new_conditional_kl": 5.6126838953458466e-05,
+    "max_sampled_logp_change": 0.3614468424303583,
+    "support_lost": false
+  },
+  "export": {
+    "noop": false,
+    "source_sha256": "52309d264b8f6a7a80735410afac6a05df0bd414d1ce046e184caea042c4ef12",
+    "export_sha256": "7a7b153f846785c6670b8b8dbf27b7c5e4e5394a114af861e988152211bc2dda",
+    "only_changed_arrays": [
+      "kT_W1",
+      "kT_b1",
+      "kT_W1_T",
+      "kT_W1_TQ",
+      "kT_b1Q",
+      "kP_target_qW",
+      "kP_target_qb",
+      "kP_target_qW_T",
+      "kP_target_qW_TQ",
+      "kP_target_qbQ"
+    ]
+  },
+  "wall_seconds": 22.28538320818916,
+  "limitations": [
+    "Existing5200 upper-trunk/query parameters train; lower trunk/encoders/other heads/key/far frozen.",
+    "STE gradients approximate quantized actor optimization.",
+    "Collector logging changes fuel timing; deployment artifact requires separate runtime/strength evaluation.",
+    "One compiled policy RNG seed and8 map families; decisions are correlated."
+  ]
+}

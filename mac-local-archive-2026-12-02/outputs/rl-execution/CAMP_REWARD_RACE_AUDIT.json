@@ -1,0 +1,71 @@
+{
+  "scope": "32 historical local engine games from the control training batch, both sides combined.",
+  "rule": "Link the first positive collection to the latest recorded clear of the same group, in engine event order.",
+  "limits": [
+    "Cross-team collection means the last clear and first positive collection have different teams. It does not establish whether a raid caused the transfer.",
+    "The match stats do not expose capture countdown, visibility, route or all the positions at the clear.",
+    "These are repeated events within matches. This is a mechanism audit, not an estimate of win-rate uplift."
+  ],
+  "matches": 32,
+  "total": {
+    "linked_collections": 3862,
+    "cross_team_collections": 38,
+    "cross_team_collected_gems": 626,
+    "cross_team_collection_share": 0.00983946141895391,
+    "same_team_median_rounds": 6.0,
+    "cross_team_median_rounds": 14.5,
+    "cross_team_within_10_rounds": 9
+  },
+  "by_opponent": {
+    "economy": {
+      "linked_collections": 617,
+      "cross_team_collections": 4,
+      "cross_team_collected_gems": 99,
+      "cross_team_collection_share": 0.006482982171799027,
+      "same_team_median_rounds": 7,
+      "cross_team_median_rounds": 12.0,
+      "cross_team_within_10_rounds": 2
+    },
+    "nnfinal": {
+      "linked_collections": 729,
+      "cross_team_collections": 12,
+      "cross_team_collected_gems": 168,
+      "cross_team_collection_share": 0.01646090534979424,
+      "same_team_median_rounds": 7,
+      "cross_team_median_rounds": 13.5,
+      "cross_team_within_10_rounds": 2
+    },
+    "rl160-history": {
+      "linked_collections": 777,
+      "cross_team_collections": 10,
+      "cross_team_collected_gems": 119,
+      "cross_team_collection_share": 0.01287001287001287,
+      "same_team_median_rounds": 7,
+      "cross_team_median_rounds": 24.5,
+      "cross_team_within_10_rounds": 3
+    },
+    "v109": {
+      "linked_collections": 881,
+      "cross_team_collections": 7,
+      "cross_team_collected_gems": 167,
+      "cross_team_collection_share": 0.007945516458569807,
+      "same_team_median_rounds": 6.0,
+      "cross_team_median_rounds": 25,
+      "cross_team_within_10_rounds": 1
+    },
+    "v92": {
+      "linked_collections": 858,
+      "cross_team_collections": 5,
+      "cross_team_collected_gems": 73,
+      "cross_team_collection_share": 0.005827505827505828,
+      "same_team_median_rounds": 6,
+      "cross_team_median_rounds": 14,
+      "cross_team_within_10_rounds": 1
+    }
+  },
+  "unmatched_or_superseded_events": {
+    "clear_superseded": 402,
+    "clear_without_collection": 82,
+    "collection_without_clear": 724
+  }
+}

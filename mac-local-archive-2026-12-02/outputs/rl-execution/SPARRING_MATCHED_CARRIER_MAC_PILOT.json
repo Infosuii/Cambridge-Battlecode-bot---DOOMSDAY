@@ -1,0 +1,189 @@
+{
+  "scope": "Single-seed Mac rehearsal from the historical v109-line actor. Four carrier exposures out of 32 treatment games, with 28 byte-identical learner trajectories shared across arms.",
+  "limits": [
+    "The carrier opponent is a local rebuild from R1's published patch, with its own WASM hash.",
+    "The development panel is separate from these training maps and has prior project exposure.",
+    "Wardens and Khiri are absent from these training batches. The nnfinal snapshot appears in training.",
+    "Map-family intervals condition on the two frozen endpoints and do not capture training-seed variability."
+  ],
+  "matched_schedule_sha256": "ec6352bd783b356e6fc757c0c44d091ac4db83a98cef9996abf0a094175f3d46",
+  "training": {
+    "control": {
+      "starting_header_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+      "collector_sha256": "e6b42c620da398ea404ce75118c0730d4f1aa51358786ed151d8d3749fc85141",
+      "policy_seed": 150901,
+      "games_by_role": {
+        "anchor": 26,
+        "sparring": 0,
+        "history": 6
+      },
+      "opponent_artifact_sha256": {
+        "economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1",
+        "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+        "rl160-history": "0ebe6c3693b56ebac2d20d0741794345172db9f71b3111213cbdb7bfc8f8fcfc",
+        "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+        "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+      },
+      "decisions": 91478,
+      "accepted_updates": 2,
+      "final_kl": 9.604946172728805e-05,
+      "export_header_sha256": "6cecea22e0880e1fc0b07ff8528d486e552ed15b3db8bf7151132f690d024d4a"
+    },
+    "treatment": {
+      "starting_header_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+      "collector_sha256": "e6b42c620da398ea404ce75118c0730d4f1aa51358786ed151d8d3749fc85141",
+      "policy_seed": 150901,
+      "games_by_role": {
+        "anchor": 22,
+        "sparring": 4,
+        "history": 6
+      },
+      "opponent_artifact_sha256": {
+        "carrier": "852ba80e91e96fbb85bf1c3703e2b5d31d3da62135947712bd1e7c1860932cf8",
+        "economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1",
+        "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+        "rl160-history": "0ebe6c3693b56ebac2d20d0741794345172db9f71b3111213cbdb7bfc8f8fcfc",
+        "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+        "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+      },
+      "decisions": 91946,
+      "accepted_updates": 2,
+      "final_kl": 9.639099278277815e-05,
+      "export_header_sha256": "ae6141ebe8a5bf5fcdcfce1704455398767414c9dd34a0f6584c8935d7191395"
+    }
+  },
+  "evaluation": {
+    "run": "sparring-matched-carrier-mac-dev",
+    "games": 180,
+    "map_panel": "development",
+    "baseline_arm": "parent-trained",
+    "bayesian_bootstrap_of_candidate_minus_baseline": {
+      "families": 13,
+      "mean_family_delta": 0.0,
+      "central_95": [
+        -0.05030234761931691,
+        0.050015006110016344
+      ],
+      "probability_positive": 0.4976
+    },
+    "paired_by_opponent": {
+      "nnfinal": {
+        "families": 13,
+        "mean_family_delta": 0.0,
+        "central_95": [
+          -0.15090704285795078,
+          0.15004501833004905
+        ],
+        "probability_positive": 0.4976
+      },
+      "wardens": {
+        "families": 13,
+        "mean_family_delta": 0,
+        "central_95": [
+          0.0,
+          0.0
+        ],
+        "probability_positive": 0.0
+      },
+      "khiri": {
+        "families": 13,
+        "mean_family_delta": 0,
+        "central_95": [
+          0.0,
+          0.0
+        ],
+        "probability_positive": 0.0
+      }
+    },
+    "primary_opponents_bayesian_bootstrap": {
+      "families": 13,
+      "mean_family_delta": 0.0,
+      "central_95": [
+        -0.15090704285795078,
+        0.15004501833004905
+      ],
+      "probability_positive": 0.4976
+    },
+    "matchups": [
+      {
+        "arm": "parent-trained",
+        "opponent": "nnfinal",
+        "games": 30,
+        "wins": 12,
+        "draws": 0,
+        "fuel_outs": 97,
+        "fuel_outs_per_1000_rounds": 2.6250981028930207,
+        "faults": 0,
+        "avg_gems_by_100": 21.633333333333333,
+        "avg_gems_by_400": 122.43333333333334
+      },
+      {
+        "arm": "parent-trained",
+        "opponent": "wardens",
+        "games": 30,
+        "wins": 30,
+        "draws": 0,
+        "fuel_outs": 99,
+        "fuel_outs_per_1000_rounds": 3.360146624579982,
+        "faults": 0,
+        "avg_gems_by_100": 24.166666666666668,
+        "avg_gems_by_400": 196
+      },
+      {
+        "arm": "parent-trained",
+        "opponent": "khiri",
+        "games": 30,
+        "wins": 30,
+        "draws": 0,
+        "fuel_outs": 92,
+        "fuel_outs_per_1000_rounds": 3.1375758815906147,
+        "faults": 0,
+        "avg_gems_by_100": 21.1,
+        "avg_gems_by_400": 186.56666666666666
+      },
+      {
+        "arm": "candidate",
+        "opponent": "nnfinal",
+        "games": 30,
+        "wins": 12,
+        "draws": 0,
+        "fuel_outs": 96,
+        "fuel_outs_per_1000_rounds": 2.576074706166479,
+        "faults": 0,
+        "avg_gems_by_100": 20.166666666666668,
+        "avg_gems_by_400": 118.23333333333333
+      },
+      {
+        "arm": "candidate",
+        "opponent": "wardens",
+        "games": 30,
+        "wins": 30,
+        "draws": 0,
+        "fuel_outs": 99,
+        "fuel_outs_per_1000_rounds": 3.352749932267678,
+        "faults": 0,
+        "avg_gems_by_100": 23.066666666666666,
+        "avg_gems_by_400": 187.3
+      },
+      {
+        "arm": "candidate",
+        "opponent": "khiri",
+        "games": 30,
+        "wins": 30,
+        "draws": 0,
+        "fuel_outs": 99,
+        "fuel_outs_per_1000_rounds": 3.369295170676922,
+        "faults": 0,
+        "avg_gems_by_100": 22.133333333333333,
+        "avg_gems_by_400": 183.33333333333334
+      }
+    ]
+  },
+  "evaluation_artifacts": {
+    "parent-trained": "5343a89a9eb84fc80bb047db5f8a6793b84f8f21ca40ce2f6648a40fa0c35e7e",
+    "candidate": "cf80f283340d7d551028b53f4ca9f56112a4a61cc09c6bb55d8a3ce8bde98aec",
+    "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+    "wardens": "3b034efc1afe426d4cac9d9e700e873224026631987b87976dd12b59d8fc2bba",
+    "khiri": "0b42527c2e6b2dc7ccc1933d01f3436415b85f166dfe276f43f2986a069eb84b"
+  }
+}

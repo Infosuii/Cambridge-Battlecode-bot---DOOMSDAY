@@ -1,0 +1,157 @@
+--- a/src/bot.cpp
++++ b/src/bot.cpp
+@@ -3217,10 +3217,26 @@
+         const int dist = cheb(e.pos, pos);
+         if (dist > range + 4) continue;
+         if (tune::kHuntFix && bit(w.enemy_spawn, e.pos)) continue; // heals fully there; chasing is futile
+-        float dmg = dist <= range + 2 ? mine : mine * 0.5f;
+-        for (const auto& a : w.allies)
+-            if (cheb(a.pos, e.pos) <= a.range + 2) dmg += ally_dps(a);
+-        float ttk = e.hp / std::max(dmg, 1.0f);
++        // Integrate damage over the first two approach rounds. A champion
++        // outside attack range cannot contribute its full DPS from round zero.
++        float arrivals[3] = {};
++        const int self_gap = std::max(0, dist - range);
++        arrivals[std::min(self_gap, 2)] = self_gap <= 2 ? mine : mine * 0.5f;
++        for (const auto& ally : w.allies) {
++            constexpr std::uint32_t channeling = (1u << 1) | (1u << 2);
++            if ((ally.state & channeling) || ally.hp < ally.max_hp * 0.3f) continue;
++            const int gap = std::max(0, cheb(ally.pos, e.pos) - ally.range);
++            if (gap <= 2) arrivals[gap] += ally_dps(ally);
++        }
++        float remaining = e.hp;
++        float damage = arrivals[0];
++        float ttk = 0.0f;
++        for (int t = 1; t <= 2 && remaining > damage; ++t) {
++            remaining -= damage;
++            damage += arrivals[t];
++            ttk += 1.0f;
++        }
++        ttk += remaining / std::max(damage, 1.0f);
+         float worth = 1.0f + static_cast<float>(e.gems) / 30.0f;
+         if (tgtNew && (!blendRace || (brain::state.ready && brain::state.race))) {
+             // Distance discount: an enemy past standard reach pays one extra walk step per gap
+@@ -4726,8 +4742,51 @@
+     return true;
+ }
+ 
+-bool Bot::tribute_if_needed() {
++bool Bot::race_cashout_due(int altar_distance, bool capturing) const {
++    if (capturing || gems < 18 || altar_distance > 18 || hp < max_hp * 0.55f)
++        return false;
++
++    const int goal = static_cast<int>(bc::constants::winning_gems);
++    if (std::max(ally_score, enemy_score) * 5 < goal * 3)
++        return false;
++
++    const auto channel = [](int bag) {
++        return std::max(bc::constants::submit_gem_minimum_duration,
++                        bc::constants::submit_gem_base_duration +
++                            static_cast<int>(std::ceil(bag * bc::constants::submit_gem_duration_multiplier)));
++    };
++    const int own_eta = altar_distance + channel(gems);
++    if (round + own_eta >= static_cast<int>(bc::constants::max_rounds))
++        return false;
++
++    for (const auto& enemy : w.enemies) {
++        // Leave contacts to the existing combat and carrier-safety policies.
++        if (!enemy.tributing() && cheb(pos, enemy.pos) <= enemy.range + 2)
++            return false;
++    }
++
++    int nearer_ally_gems = 0, reachable_ally_gems = 0;
++    for (const auto& ally : w.allies) {
++        if (ally.hp < ally.max_hp * 0.45f) continue;
++        const int distance = fdist(w.altar_field, ally.pos);
++        if (distance > 12) continue;
++        std::uint32_t bag = 0;
++        if (d::sdk_champion_gems(ally.id, &bag) != 0 || bag == 0) continue;
++        const int eta = distance + channel(static_cast<int>(bag));
++        if (eta > own_eta + 8) continue;
++        reachable_ally_gems += static_cast<int>(bag);
++        if (eta < own_eta) nearer_ally_gems += static_cast<int>(bag);
++    }
++    const bool can_complete_team_score =
++        ally_score + gems + reachable_ally_gems >= goal && ally_score + nearer_ally_gems < goal;
++    return can_complete_team_score;
++}
++
++bool Bot::tribute_if_needed(bool race_only) {
+     if (gems <= 0) return false;
++    if (race_only && (gems < 18 || hp < max_hp * 0.55f ||
++                      std::max(ally_score, enemy_score) * 5 < static_cast<int>(bc::constants::winning_gems) * 3))
++        return false;
+ #if A2_ALTARFIX
+     if (w.no_bank || round < tribute_off_until) return false;
+ #endif
+@@ -4741,6 +4800,12 @@
+     bool use_safe = false;
+     w.ensure_altar_field();
+     int dist = fdist(w.altar_field, pos);
++    if (race_only) {
++        if (dist > 18) return false;
++        for (const auto& group : w.groups)
++            if (group.state == GroupState::reward && bit(group.tiles, pos)) return false;
++        if (!race_cashout_due(dist, false)) return false;
++    }
+     bc::bitboard watched;
+     watched.clear();
+     bool any_watch = false, any_free = false;
+@@ -4806,12 +4871,13 @@
+     const bool edge = bankFix && gems >= tune::kEdgeBankBag && round <= tune::kEdgeBankUntil && !capturing &&
+         clearish && dist <= tune::kEdgeBankDist && brain::state.ready && brain::state.max_group > 0 &&
+         (brain::state.max_group < tune::kBigMapGems || raceMono);
+-    const bool go = force_tribute || wins || late || end_bank || rhythm || edge ||
++    const bool go = race_only ? race_cashout_due(dist, capturing) : (force_tribute || wins || late || end_bank || rhythm || edge ||
+ #if V58_SURVIVE
+         survive_bank_due() ||
+ #endif
+         gems >= tune::kTributeCarry ||
+-        dist <= tune::kTributeNearDist + static_cast<int>(std::lround(2.0f * LABK(36))) || (threatened && gems >= 20 && dist <= 8);
++        dist <= tune::kTributeNearDist + static_cast<int>(std::lround(2.0f * LABK(36))) || (threatened && gems >= 20 && dist <= 8));
++    if (race_only && !go) return false;
+ #if A2_ALTARFIX & 2
+     if (!go) {
+         tribute_stuck = 0;
+@@ -7781,6 +7847,8 @@
+ #if (A2_NN & 8) && A2_NN_MACRO
+     } else if (nn_option_out()) {
+ #endif
++    } else if (tribute_if_needed(true)) {
++        mode = "team-cashout";
+     } else if (go_home_if_needed()) {
+         if (std::string_view(mode) == "idle") mode = "home";
+ #if A2_ALONE
+--- a/src/bot.h
++++ b/src/bot.h
+@@ -361,7 +361,8 @@
+     float siege_dps(const GroupRec& g) const;
+     void drop_ward();
+     bool go_home_if_needed();
+-    bool tribute_if_needed();
++    bool tribute_if_needed(bool race_only = false);
++    bool race_cashout_due(int altar_distance, bool capturing) const;
+     bool farm();
+     bool fight_camps(GroupRec& g, int need);
+     bool reveal_bush_camp(const GroupRec& g); // NOVA_BUSH_WARD
+--- a/src/world.cpp
++++ b/src/world.cpp
+@@ -576,7 +576,7 @@
+         if (info.team == d::sdk_my_team()) {
+             if (unit == me) continue;
+             allies.push_back(AllyRec{unit, p, info.health, info.max_health, info.strength, info.attack_range, handle, info.focus,
+-                static_cast<bc::champion_type>(info.type)});
++                static_cast<bc::champion_type>(info.type), static_cast<std::uint32_t>(info.state)});
+         } else {
+             std::uint32_t gems = 0;
+             d::sdk_champion_gems(handle, &gems);
+--- a/src/world.h
++++ b/src/world.h
+@@ -63,6 +63,7 @@
+     std::uint32_t id;
+     float focus;
+     bc::champion_type type;
++    std::uint32_t state;
+ };
+ 
+ class World {

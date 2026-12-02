@@ -1,0 +1,1886 @@
+{
+  "scope": "Scheduled matched DEVELOPMENT evaluation after5 upper-trunk/query training batches; no sealed holdout or ladder claim",
+  "games": 168,
+  "primary_maps": 15,
+  "primary_families": 13,
+  "public_maps": [
+    {
+      "file": "01starfish.map26a",
+      "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+      "bytes": 8223,
+      "family": "starfish",
+      "previously_exposed": false,
+      "split": "development"
+    },
+    {
+      "file": "00corners.map26a",
+      "sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+      "bytes": 2642,
+      "family": "corners",
+      "previously_exposed": true,
+      "split": "development"
+    },
+    {
+      "file": "02geodes.map26a",
+      "sha256": "12b1d1a4ac658c95fe2625e9aa8b66143d77e1d8399fb7a75de033d7ac4a784e",
+      "bytes": 21246,
+      "family": "geodes",
+      "previously_exposed": false,
+      "split": "development"
+    },
+    {
+      "file": "00oasis.map26a",
+      "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+      "bytes": 1472,
+      "family": "oasis",
+      "previously_exposed": true,
+      "split": "development"
+    }
+  ],
+  "pairs": {
+    "upper0-vs-v92": {
+      "games": 30,
+      "wins": 15,
+      "draws": 0,
+      "losses": 15,
+      "own_fuel_outs": 398,
+      "score_rate": 0.5
+    },
+    "upper5-vs-v92": {
+      "games": 30,
+      "wins": 12,
+      "draws": 0,
+      "losses": 18,
+      "own_fuel_outs": 480,
+      "score_rate": 0.4
+    },
+    "upper0-vs-native": {
+      "games": 30,
+      "wins": 12,
+      "draws": 0,
+      "losses": 18,
+      "own_fuel_outs": 458,
+      "score_rate": 0.4
+    },
+    "upper5-vs-native": {
+      "games": 30,
+      "wins": 12,
+      "draws": 0,
+      "losses": 18,
+      "own_fuel_outs": 491,
+      "score_rate": 0.4
+    },
+    "upper0-vs-decrest": {
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "own_fuel_outs": 88,
+      "score_rate": 1.0
+    },
+    "upper5-vs-decrest": {
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "own_fuel_outs": 81,
+      "score_rate": 1.0
+    },
+    "upper0-vs-khiri": {
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "own_fuel_outs": 121,
+      "score_rate": 1.0
+    },
+    "upper5-vs-khiri": {
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "own_fuel_outs": 90,
+      "score_rate": 1.0
+    },
+    "upper0-vs-wardens": {
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "own_fuel_outs": 93,
+      "score_rate": 1.0
+    },
+    "upper5-vs-wardens": {
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "own_fuel_outs": 93,
+      "score_rate": 1.0
+    }
+  },
+  "comparisons": {
+    "v92": {
+      "delta_score_rate": -0.1,
+      "families": 13,
+      "family_cluster_bootstrap_95": [
+        -0.3235294117647059,
+        0.14285714285714285
+      ]
+    },
+    "native": {
+      "delta_score_rate": 0.0,
+      "families": 13,
+      "family_cluster_bootstrap_95": [
+        -0.18429276315789464,
+        0.1875
+      ]
+    },
+    "decrest": {
+      "delta_score_rate": 0.0,
+      "families": 4,
+      "family_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "khiri": {
+      "delta_score_rate": 0.0,
+      "families": 4,
+      "family_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "wardens": {
+      "delta_score_rate": 0.0,
+      "families": 4,
+      "family_cluster_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "artifacts": {
+    "upper0": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/native_pointer_reference/upper0_deploy.wasm",
+      "sha256": "1383a950de8f53ce4417c1b01b1c6270cf56589748a2bdd9cd40a34c5ce46bcc"
+    },
+    "upper5": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/native_pointer_reference/upper5_deploy.wasm",
+      "sha256": "e81f59cf5379eb07c6c4f3ef06852d5b65328155081fa5c31a19e2d7b9a930b5"
+    },
+    "native": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-a2-seed-e3/.cambc/build-release/bot-injected.wasm",
+      "sha256": "a48fe4423cb6a3f0f469266595d08038465288f82fbc67cbd68120a99db6b177"
+    },
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "decrest": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-decrest-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b502e467f12c4d7200ea597eb6bd094ccb6594a5bb70ef5805a9b4ae1df54a92"
+    },
+    "khiri": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-khiri-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "0b42527c2e6b2dc7ccc1933d01f3436415b85f166dfe276f43f2986a069eb84b"
+    },
+    "wardens": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-public-wardens-frozen/.cambc/build-release/bot-injected.wasm",
+      "sha256": "3b034efc1afe426d4cac9d9e700e873224026631987b87976dd12b59d8fc2bba"
+    }
+  },
+  "wall_seconds": 269.06556887505576,
+  "logging_disabled": true,
+  "compiled_seed": 110401,
+  "limitations": [
+    "Native/v92 are related opponents; public3 policies are older weaker snapshots, not current ladder proof.",
+    "Public pool uses4 outcome-independently selectedfamilies; counts8 perpair are small.",
+    "All evaluation maps DEVELOPMENT, previously exposed; external live replay exposure is separately tracked in LIVE_REPLAY_EXPOSURE_OVERLAY.json.",
+    "One shared policy RNGseed for matched comparison, no independent-seed replication claim.",
+    "No model/temperature choice made inside trainingblock; evaluation is a checkpoint, not evidence of future superiority."
+  ],
+  "cells": [
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 15,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 43,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 17,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 19,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 30,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 55,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 15,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 27,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 28,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 18,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 18,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 13,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 42,
+      "opponent_fuel_outs": 23
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 32,
+      "opponent_fuel_outs": 34
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 24,
+      "opponent_fuel_outs": 18
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 34,
+      "opponent_fuel_outs": 18
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 35,
+      "opponent_fuel_outs": 26
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 55,
+      "opponent_fuel_outs": 24
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 13,
+      "opponent_fuel_outs": 9
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 14,
+      "opponent_fuel_outs": 8
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 22
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 6
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 38,
+      "opponent_fuel_outs": 32
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 29,
+      "opponent_fuel_outs": 36
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 1,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 4
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 25,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 6
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 9
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 9
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 12
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 11
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 23,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 45,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 25,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 38,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 48,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 42,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 15,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 41,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 39,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 1,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 22,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 16,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 13,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 1,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 56,
+      "opponent_fuel_outs": 31
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 29,
+      "opponent_fuel_outs": 38
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 31,
+      "opponent_fuel_outs": 18
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 16,
+      "opponent_fuel_outs": 15
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 42,
+      "opponent_fuel_outs": 46
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 33,
+      "opponent_fuel_outs": 33
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 17
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 13
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 21,
+      "opponent_fuel_outs": 12
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 11
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 14,
+      "opponent_fuel_outs": 4
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 24,
+      "opponent_fuel_outs": 36
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 50,
+      "opponent_fuel_outs": 44
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 6
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 6
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 4
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 27,
+      "opponent_fuel_outs": 17
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 22,
+      "opponent_fuel_outs": 11
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 9
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 4
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 15
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 8
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 2267
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 2504
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 17,
+      "opponent_fuel_outs": 1949
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 25,
+      "opponent_fuel_outs": 2507
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 3388
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 4076
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 1071
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "decrest",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 770
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 758
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 1012
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 22,
+      "opponent_fuel_outs": 1190
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 30,
+      "opponent_fuel_outs": 1397
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 17,
+      "opponent_fuel_outs": 1860
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 24,
+      "opponent_fuel_outs": 1667
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "khiri",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 592
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 676
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 23,
+      "opponent_fuel_outs": 625
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 24,
+      "opponent_fuel_outs": 640
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 453
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 499
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper0",
+      "opponent": "wardens",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 2377
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 2297
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 22,
+      "opponent_fuel_outs": 2250
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 16,
+      "opponent_fuel_outs": 2675
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 3881
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 4121
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 1016
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "decrest",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 1021
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 830
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 960
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 20,
+      "opponent_fuel_outs": 1314
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 22,
+      "opponent_fuel_outs": 1469
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 1627
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 14,
+      "opponent_fuel_outs": 1659
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "khiri",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 730
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 777
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 20,
+      "opponent_fuel_outs": 589
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 18,
+      "opponent_fuel_outs": 667
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 18,
+      "opponent_fuel_outs": 469
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 426
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "wardens",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 2
+    }
+  ]
+}

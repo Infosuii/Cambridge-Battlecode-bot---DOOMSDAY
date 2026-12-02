@@ -1,0 +1,616 @@
+{
+  "verdict": "EXPERIMENTAL_FAILED_WIN_GATE",
+  "candidate_zip_sha256": "933846ef32f99d328dd2ee1d848fc3381e26b797cf066ad0d00aea12f3cd2d5f",
+  "tested_artifact": {
+    "wasm_sha256": "7f5725fa961eff9c29c940c168f3bc845c88707017f435639437a9ef80776b89",
+    "header_sha256": "2340623439151f4131c4c26621eae6ff7fedfb054b6c7d5ac2968163232c4d34",
+    "training_games": 1024,
+    "base_source_zip_sha256": "c013c216393de628334c1d38d4c24d6abdd1b8bf159d8ffb262711040febd5e8",
+    "protocol_sha256": "8e48b66044a7097e6c1ba702f26f56559f8118330cdf8d2b03efc4e64b89862a",
+    "source_changes": [
+      "src/nn_weights.h"
+    ]
+  },
+  "training": {
+    "games": 1024,
+    "decisions": 2510168,
+    "accepted_updates": 64
+  },
+  "protocol": {
+    "status": "FROZEN_BEFORE_EVALUATION_OUTCOMES",
+    "training_games": 1024,
+    "map_panel_sha256": "4f0ed2506d7f7d2a88dda9ca5aef2c200576aa86aeed7a2526591f5b7119255a",
+    "opponents": [
+      "nnfinal",
+      "v92",
+      "decrest",
+      "wardens"
+    ],
+    "frozen_artifacts": {
+      "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+      "decrest": "b502e467f12c4d7200ea597eb6bd094ccb6594a5bb70ef5805a9b4ae1df54a92",
+      "wardens": "3b034efc1afe426d4cac9d9e700e873224026631987b87976dd12b59d8fc2bba"
+    },
+    "primary": [
+      "nnfinal",
+      "v92"
+    ],
+    "evidence_standard": "At least 5 percentage points aggregate improvement against primary opponents with map-family posterior probability above 95%, positive direct results against v108 and nnfinal, no bot faults. Public bots check regressions. Screen out material fuel increases, operationalized here as over 20% aggregate own fuel-outs per 1000 team-rounds on matched primary games. Local success supports a paired live evaluation.",
+    "scope": "Both sides on 37 frozen map layouts not previously used in this workspace for training or outcome evaluation, subject to known exposure and static near-variant heuristic. Opponent policies appear in the training pool. Current live ranked opponents require separate evidence."
+  },
+  "map_panel": {
+    "status": "FROZEN_BEFORE_NEW_PANEL_GAMEPLAY",
+    "purpose": "Final fixed checkpoint evaluation. Keep outcomes out of checkpoint selection.",
+    "scope": "Current pool, excluding old manifest and known Match Set 3 maps. External exposure cannot be established from these files.",
+    "filter": "Reject normalized aliases and >=90% categorical terrain agreement over occupied tiles after rotations, reflections and team swaps. Also compare retained maps to each other. Terrain-only heuristic cannot exclude all near variants.",
+    "pool_maps": 128,
+    "excluded_known": [
+      "00ambush.map26a",
+      "00anvil.map26a",
+      "00breadcrumbs.map26a",
+      "00collision.map26a",
+      "00contest.map26a",
+      "00corners.map26a",
+      "00crater.map26a",
+      "00dunes.map26a",
+      "00eight.map26a",
+      "00elkring.map26a",
+      "00expanse.map26a",
+      "00fragment.map26a",
+      "00galaxy.map26a",
+      "00gem-fields.map26a",
+      "00gemfight.map26a",
+      "00great-wall.map26a",
+      "00happy-halloween.map26a",
+      "00interlock.map26a",
+      "00lanes.map26a",
+      "00lost-world.map26a",
+      "00monolith.map26a",
+      "00oasis.map26a",
+      "00packs.map26a",
+      "00pilgrimage.map26a",
+      "00quadrants.map26a",
+      "00quarry.map26a",
+      "00reverse-spiral.map26a",
+      "00ribs.map26a",
+      "00road-of-riches.map26a",
+      "00rows.map26a",
+      "00rushbait-v2.map26a",
+      "00split.map26a",
+      "00stampede.map26a",
+      "00swirl.map26a",
+      "00the-line.map26a",
+      "00vault.map26a",
+      "01big-world.map26a",
+      "01boss-battle.map26a",
+      "01broken-curve.map26a",
+      "01concentrated-wealth.map26a",
+      "01corridors.map26a",
+      "01elk-arena.map26a",
+      "01fracture.map26a",
+      "01gold-rush.map26a",
+      "01hooks.map26a",
+      "01islands.map26a",
+      "01shortcut.map26a",
+      "01starfish.map26a",
+      "01starvation.map26a",
+      "01the-farm.map26a",
+      "01yellow-brick-road.map26a",
+      "02arena.map26a",
+      "02crossing.map26a",
+      "02cuts.map26a",
+      "02famine.map26a",
+      "02fields.map26a",
+      "02geodes.map26a",
+      "02gift-wrapping.map26a",
+      "02guardians.map26a",
+      "02harvest.map26a",
+      "02stalactites.map26a",
+      "02tangle.map26a",
+      "02the-pack.map26a",
+      "02the-pond.map26a",
+      "02treasure-box.map26a",
+      "02uncharted-lands.map26a",
+      "03ambush-field.map26a",
+      "03colosseum.map26a",
+      "03contours.map26a",
+      "03fan.map26a",
+      "03homonoliths.map26a",
+      "03honeycomb.map26a",
+      "03membrane.map26a",
+      "03one-gem.map26a",
+      "03reef.map26a",
+      "03riverbed.map26a",
+      "03showdown.map26a",
+      "03shrines.map26a",
+      "03the-front.map26a",
+      "03twisty.map26a",
+      "03ultrastarvation.map26a",
+      "04comb.map26a",
+      "04dunes.map26a",
+      "04meander.map26a",
+      "04pinwheel.map26a",
+      "04yin-yang.map26a",
+      "adgato-gemcombat1.map26a",
+      "adgato-gemcombat2.map26a",
+      "adgato-gemcombat3.map26a",
+      "adgato-gemcombat4.map26a",
+      "adgato-gemcombat5.map26a"
+    ],
+    "rejected": {},
+    "maps": [
+      {
+        "file": "04atoll.map26a",
+        "sha256": "8e034406df08aef49f69d509822d38cfb3673aacc86e57409a43690d31c3d77c",
+        "family": "atoll",
+        "width": 81,
+        "height": 75,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04barbell.map26a",
+        "sha256": "1d355524c47c292315fb6b0e7ed106b7b071c72265c905ad1e5383c07313ed55",
+        "family": "barbell",
+        "width": 81,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04bowls.map26a",
+        "sha256": "aefe9f7b46ad16eb50c5c021e21cfc5ae6a2347a6f0654ea878776b14977c6dd",
+        "family": "bowls",
+        "width": 45,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04braided-river.map26a",
+        "sha256": "ec74a61178cf4ad301db9c2ca467e7a3978f8e9d97a2a4b9faecbf7afb0b5f0b",
+        "family": "braided-river",
+        "width": 80,
+        "height": 30,
+        "closest_checked_layout": "00rushbait-v2.map26a",
+        "similarity": 0.039312039312039304
+      },
+      {
+        "file": "04bridges.map26a",
+        "sha256": "3a8f8d711141ed4bd0dde55615a9b192488cca8f3be5ec32cd532b7a827395a2",
+        "family": "bridges",
+        "width": 91,
+        "height": 30,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04bullseye.map26a",
+        "sha256": "9c13f2827a01ae3417730f1bf556274a4806e37e4b7352c1623b4b04c7bcb99a",
+        "family": "bullseye",
+        "width": 50,
+        "height": 50,
+        "closest_checked_layout": "00monolith.map26a",
+        "similarity": 0.10377358490566035
+      },
+      {
+        "file": "04butterfly.map26a",
+        "sha256": "8c879eeab013f12d9504cef7f7f8ab9822bed7156799f39021a07e60c8d1f2a9",
+        "family": "butterfly",
+        "width": 71,
+        "height": 70,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04canyons.map26a",
+        "sha256": "c03e5ba9aa9779ebaf23dda15532bc3620358eb1b5257b67832ca74e4a694a78",
+        "family": "canyons",
+        "width": 61,
+        "height": 71,
+        "closest_checked_layout": "01fracture.map26a",
+        "similarity": 0.08894090111176123
+      },
+      {
+        "file": "04compass.map26a",
+        "sha256": "42f39a3586d7e0edddc8eeb8e1b28a555a7ed6a04960ea538725d907162cc40c",
+        "family": "compass",
+        "width": 35,
+        "height": 37,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04courtyard.map26a",
+        "sha256": "c44f4921c99a5cc7433d88c9d29dd3650239172fa72efca1f1fdd8c7603412b4",
+        "family": "courtyard",
+        "width": 35,
+        "height": 33,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04crossroads.map26a",
+        "sha256": "bc1285df81a12e256c951581699820344ff7ac4ea923301c368e6fc31939e414",
+        "family": "crossroads",
+        "width": 50,
+        "height": 50,
+        "closest_checked_layout": "04bullseye.map26a",
+        "similarity": 0.09662921348314601
+      },
+      {
+        "file": "04duel-ring.map26a",
+        "sha256": "3e65602c5f2b2865f989cb4397eba0cd2231eb7d6e6d7f046775e5f98277bfdb",
+        "family": "duel-ring",
+        "width": 30,
+        "height": 31,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04fault-lines.map26a",
+        "sha256": "c10fbe1c6c6d17452e2aa77a234b064ba6d49a4d97aa1de5ea81f8da50982c57",
+        "family": "fault-lines",
+        "width": 47,
+        "height": 47,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04gap.map26a",
+        "sha256": "4a39a4085a0548e02fb1bc31a48d19876adb57e09baa9156f80dc510237c0286",
+        "family": "gap",
+        "width": 100,
+        "height": 90,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04gem-caverns.map26a",
+        "sha256": "47e454737291b7bc1fe7c8534e5dc93021e5f93291f94e41b5a3f0fe56e15f8f",
+        "family": "gem-caverns",
+        "width": 65,
+        "height": 65,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04gem-rush.map26a",
+        "sha256": "393eeeaa70e00e0a71ff2f624ccfbdeac8beadb7d9acb10ab0c3e4fa01dc6af2",
+        "family": "gem-rush",
+        "width": 80,
+        "height": 81,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04hollows.map26a",
+        "sha256": "91696b389e024356aad7505ccdf61bc87184d5e045715b4d6214dc315dfbee0a",
+        "family": "hollows",
+        "width": 57,
+        "height": 57,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04horseshoes.map26a",
+        "sha256": "7c5fd7360888e596a55575260f127de8dd9ed7ccfb4d9efb63fd055fad925946",
+        "family": "horseshoes",
+        "width": 30,
+        "height": 30,
+        "closest_checked_layout": "00reverse-spiral.map26a",
+        "similarity": 0.08860759493670889
+      },
+      {
+        "file": "04hourglass.map26a",
+        "sha256": "ceb936f2279c49beff0def19221446d13ec44a9204c69990b4ed9ba6356e1af4",
+        "family": "hourglass",
+        "width": 31,
+        "height": 33,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04keyhole.map26a",
+        "sha256": "32b77510f3ce76cf2882b11a954c1c9b1fae2696bb0a2ab9116ea0e7667c4d8c",
+        "family": "keyhole",
+        "width": 90,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04lines.map26a",
+        "sha256": "64437e6228f0abf1b8d415f35e9ac53b64ad87a3b7dd0efb6230a2ea8d140f31",
+        "family": "lines",
+        "width": 45,
+        "height": 31,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04mesas.map26a",
+        "sha256": "7aa976f0e4309253c1082a467cf8d66787add58f951beb01d87dc627818d88ba",
+        "family": "mesas",
+        "width": 80,
+        "height": 75,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04mountain-pass.map26a",
+        "sha256": "4ec2b90249aab082102292e1e8dccbdf0503975881014d93c519ca3e814f3e4e",
+        "family": "mountain-pass",
+        "width": 90,
+        "height": 80,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04orchard.map26a",
+        "sha256": "ace92afa9ef7dceb79159eaa055b0df8538246a4b7eb4c27a1d31c45602e828a",
+        "family": "orchard",
+        "width": 90,
+        "height": 80,
+        "closest_checked_layout": "04mountain-pass.map26a",
+        "similarity": 0.11711409395973149
+      },
+      {
+        "file": "04passageway.map26a",
+        "sha256": "11bbf9f130a53805757e448b3f4bf231349442acc01e57dc6ae057f553714e5e",
+        "family": "passageway",
+        "width": 80,
+        "height": 30,
+        "closest_checked_layout": "00rushbait-v2.map26a",
+        "similarity": 0.005390835579514808
+      },
+      {
+        "file": "04plaza.map26a",
+        "sha256": "eeed7fae957c82aba9882950cbd35dd691bcf36c534b2f263db40fd8daa76778",
+        "family": "plaza",
+        "width": 28,
+        "height": 28,
+        "closest_checked_layout": "04pinwheel.map26a",
+        "similarity": 0.08026755852842804
+      },
+      {
+        "file": "04restricted-area.map26a",
+        "sha256": "9f70706cd0e8e023625c8ed2af694ab0018024d5b78513d02259dc0d969224ca",
+        "family": "restricted-area",
+        "width": 30,
+        "height": 30,
+        "closest_checked_layout": "00gemfight.map26a",
+        "similarity": 0.11206896551724133
+      },
+      {
+        "file": "04sanctum.map26a",
+        "sha256": "d51a23a81821df2825bda3e5bd4c5a50f7054e0da372addf0a0218a941678037",
+        "family": "sanctum",
+        "width": 69,
+        "height": 69,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04spiral-moat.map26a",
+        "sha256": "c8ae05a38bd3a89d618a89dfc44a7344e4d9cdaadf2042d701670228171f4199",
+        "family": "spiral-moat",
+        "width": 31,
+        "height": 31,
+        "closest_checked_layout": "00vault.map26a",
+        "similarity": 0.07166123778501632
+      },
+      {
+        "file": "04standing-stones.map26a",
+        "sha256": "c6774eca6aedf4711d0264086c17f32a611391370444c3f06f65f77ae8bd3d7d",
+        "family": "standing-stones",
+        "width": 44,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04sunburst.map26a",
+        "sha256": "cd24d48698cc349963d50ee19199f99a12cdc1c52d17f0b922e4bc2c38e9f98f",
+        "family": "sunburst",
+        "width": 81,
+        "height": 70,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04terraces.map26a",
+        "sha256": "44cd97eb2c945f377a61f1f18601374353a24cd4f99d624519c4b9b97c56dbe1",
+        "family": "terraces",
+        "width": 91,
+        "height": 90,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04tidepools.map26a",
+        "sha256": "d756bad723a8d708568333a4ea744676ab1f60aed4227b624e7ed3eb7ebc1438",
+        "family": "tidepools",
+        "width": 41,
+        "height": 41,
+        "closest_checked_layout": "02guardians.map26a",
+        "similarity": 0.062416998671978696
+      },
+      {
+        "file": "04two-kingdoms.map26a",
+        "sha256": "b4bd13ab5576155ca612250773c7671d738fa12de653d73f8e250fd4fab8578f",
+        "family": "two-kingdoms",
+        "width": 85,
+        "height": 85,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04waves.map26a",
+        "sha256": "711558da689331104be480cc19a3854153e2ed7461c2a7fe84cf878a65bee416",
+        "family": "waves",
+        "width": 85,
+        "height": 85,
+        "closest_checked_layout": "04two-kingdoms.map26a",
+        "similarity": 0.026404494382022525
+      },
+      {
+        "file": "04wheel.map26a",
+        "sha256": "4bfdb61015da54523e8a6b9e6ca1a7c6da6c6c355ef2c2e726d4048f4cb35d92",
+        "family": "wheel",
+        "width": 53,
+        "height": 53,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04wilds.map26a",
+        "sha256": "4f712bc414f1d987818e870c4134c79f3314012dfef0b723576311f14d80f7ea",
+        "family": "wilds",
+        "width": 95,
+        "height": 95,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "summary": {
+    "run": "final-v108-learning01",
+    "games": 666,
+    "map_panel": "final",
+    "bayesian_bootstrap_of_candidate_minus_v108": {
+      "families": 37,
+      "mean_family_delta": -0.02364864864864865,
+      "central_95": [
+        -0.06152563707631806,
+        0.011860612897673314
+      ],
+      "probability_positive": 0.0986
+    },
+    "primary_opponents_bayesian_bootstrap": {
+      "families": 37,
+      "mean_family_delta": -0.0472972972972973,
+      "central_95": [
+        -0.12305127415263611,
+        0.023721225795346627
+      ],
+      "probability_positive": 0.0986
+    },
+    "matchups": [
+      {
+        "arm": "v108",
+        "opponent": "nnfinal",
+        "games": 74,
+        "wins": 37,
+        "draws": 0,
+        "fuel_outs": 914,
+        "fuel_outs_per_1000_rounds": 11.054936016836402,
+        "faults": 0,
+        "avg_gems_by_100": 10.31081081081081,
+        "avg_gems_by_400": 163.06756756756758
+      },
+      {
+        "arm": "v108",
+        "opponent": "v92",
+        "games": 74,
+        "wins": 35,
+        "draws": 0,
+        "fuel_outs": 827,
+        "fuel_outs_per_1000_rounds": 9.980569870023292,
+        "faults": 0,
+        "avg_gems_by_100": 10.891891891891891,
+        "avg_gems_by_400": 172.25675675675674
+      },
+      {
+        "arm": "v108",
+        "opponent": "decrest",
+        "games": 74,
+        "wins": 74,
+        "draws": 0,
+        "fuel_outs": 1233,
+        "fuel_outs_per_1000_rounds": 20.100092920137588,
+        "faults": 0,
+        "avg_gems_by_100": 18.18918918918919,
+        "avg_gems_by_400": 310.9054054054054
+      },
+      {
+        "arm": "v108",
+        "opponent": "wardens",
+        "games": 74,
+        "wins": 74,
+        "draws": 0,
+        "fuel_outs": 1273,
+        "fuel_outs_per_1000_rounds": 19.93985150841139,
+        "faults": 0,
+        "avg_gems_by_100": 17.45945945945946,
+        "avg_gems_by_400": 281.1621621621622
+      },
+      {
+        "arm": "candidate",
+        "opponent": "nnfinal",
+        "games": 74,
+        "wins": 34,
+        "draws": 0,
+        "fuel_outs": 927,
+        "fuel_outs_per_1000_rounds": 11.228061675609549,
+        "faults": 0,
+        "avg_gems_by_100": 9.945945945945946,
+        "avg_gems_by_400": 161.71621621621622
+      },
+      {
+        "arm": "candidate",
+        "opponent": "v92",
+        "games": 74,
+        "wins": 31,
+        "draws": 0,
+        "fuel_outs": 823,
+        "fuel_outs_per_1000_rounds": 10.255579508778926,
+        "faults": 0,
+        "avg_gems_by_100": 11.891891891891891,
+        "avg_gems_by_400": 175.63513513513513
+      },
+      {
+        "arm": "candidate",
+        "opponent": "decrest",
+        "games": 74,
+        "wins": 74,
+        "draws": 0,
+        "fuel_outs": 1258,
+        "fuel_outs_per_1000_rounds": 20.339202276438538,
+        "faults": 0,
+        "avg_gems_by_100": 18.405405405405407,
+        "avg_gems_by_400": 309.13513513513516
+      },
+      {
+        "arm": "candidate",
+        "opponent": "wardens",
+        "games": 74,
+        "wins": 74,
+        "draws": 0,
+        "fuel_outs": 1225,
+        "fuel_outs_per_1000_rounds": 19.601568125450036,
+        "faults": 0,
+        "avg_gems_by_100": 17.027027027027028,
+        "avg_gems_by_400": 293.5135135135135
+      },
+      {
+        "arm": "candidate",
+        "opponent": "v108",
+        "games": 74,
+        "wins": 32,
+        "draws": 0,
+        "fuel_outs": 977,
+        "fuel_outs_per_1000_rounds": 12.29162735107253,
+        "faults": 0,
+        "avg_gems_by_100": 10.31081081081081,
+        "avg_gems_by_400": 189.33783783783784
+      }
+    ]
+  },
+  "limitations": [
+    "Frozen opponents were available during training. Ladder generalization remains unmeasured.",
+    "Weak opponents were saturated at 74/74 on both arms. Primary evidence uses nnfinal and v92."
+  ]
+}

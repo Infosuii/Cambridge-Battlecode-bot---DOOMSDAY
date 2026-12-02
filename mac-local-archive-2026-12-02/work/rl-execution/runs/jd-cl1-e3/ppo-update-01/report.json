@@ -1,0 +1,53 @@
+{
+  "status": "REAL_GAME_PPO_UPDATE_COMPLETED",
+  "task_epoch": 3,
+  "input_actor_sha256": "b9161cbbbf85b1eae01494c1f43934ca7a74a01b07bb7f0cd84888a1bb77a44b",
+  "output_actor_sha256": "79d7de59c1ac2fbfa1151f12981b3aa3a669fffaa8815b1e30e75516ca7ab62c",
+  "input_manifest_sha256": "26b9c5d7ac9c9ed3b22b5509c16309b2e89a69a365d99f8e64b0d0d273853617",
+  "column_sha256": {
+    "x_fresh": "4edfa672fe404bf726e2ccc061c2563b30171ae7f611368f278de7e087e94b44",
+    "has_stale": "61d8d988ae36b45625ed17da072cab478660d1000343c603438be976eed87858",
+    "feat_round": "b479aa440f7a6a7bdd647eb5b813b7f99711a7241a5dedc28a4d0d210fd14193",
+    "stale_round": "54a69538c3f8e40b0d5635d10c3979665602d5a18679e300da57f30cd249ab5a",
+    "act_round": "b479aa440f7a6a7bdd647eb5b813b7f99711a7241a5dedc28a4d0d210fd14193",
+    "episode": "7922f0740fe5f5240b5a7cab0fbfd582cf95a3b2d1f0fe1e39df427a22736b85",
+    "body_id": "9e51dd700e5fae36164c7ae475280c2999057f474c0ac7084d9d93ba58563a11",
+    "slot": "a3ea352a424091819c07113b170fc0c9a8b10a8a1e62922ec954d5f80169b2bb",
+    "mask": "bbd6f126fbea41a791517f1b2107a3e6a2fed6ee08b0893c8dbb0f312fa4ad67",
+    "action": "94e61b560696f081f8f829060fdda6be883ecde18cf03444051356f35865f16c",
+    "teacher_action": "e176a0e9ab38fb1316f66ef44d72c566546eede00507c335f629bd08388c458f",
+    "executed": "94e61b560696f081f8f829060fdda6be883ecde18cf03444051356f35865f16c",
+    "logp": "7f16754b5b49f58388025bdff429529036042b7af809e7af7b5ebe65e963d94b",
+    "has_logp": "7dd325a18b16ffb5273ca1c462f16d52b5ffc231dce8162621f7fcdbc9aba3e5",
+    "weight": "50376743698591b13ec1ae987a3fffab96848872681aa0cc3880781f7c8dcf24",
+    "changed": "79aac758cd2fcb6fd7ac93fdde1338a0bb87eccc96308e1f3cebb9aa1df8ab98",
+    "reset": "b6fa29d2d410a443ca9055e9bd8e767a667781c052acbe27dab7c7ff97c4bee7",
+    "reward": "7922f0740fe5f5240b5a7cab0fbfd582cf95a3b2d1f0fe1e39df427a22736b85",
+    "dt_rounds": "ecbc33795604173f5137cb8bb9e95e0b99d122130840768b433380dca66058d7",
+    "terminated": "a98683a99fc735ce44723f7c0f89d4b9c1318fc3bf59f5be2c1727545563cea0",
+    "truncated": "61d8d988ae36b45625ed17da072cab478660d1000343c603438be976eed87858",
+    "boundary": "61d8d988ae36b45625ed17da072cab478660d1000343c603438be976eed87858",
+    "bootstrap_valid": "61d8d988ae36b45625ed17da072cab478660d1000343c603438be976eed87858",
+    "decision_index": "ad08df382ec51ed41669abb46ea8775de678cd8c72bdc24a5b8a9da0cae275a2"
+  },
+  "iteration": 1,
+  "result": {
+    "rows": 435,
+    "epochs": 2,
+    "max_initial_logp_error": 4.76837158203125e-07,
+    "history": [
+      {
+        "policy_loss": 5.480886875897988e-10,
+        "value_loss": 0.014489716968309113,
+        "entropy": 2.5147287478392153
+      },
+      {
+        "policy_loss": -8.417765299479167e-05,
+        "value_loss": 0.013198030424229373,
+        "entropy": 2.5150784547301543
+      }
+    ]
+  },
+  "export_check": "{\"parameters\": 2482, \"bytes_json\": 52365, \"max_numpy_hidden_error\": 4.511626139347413e-08, \"out\": \"runs/jd-cl1-e3/ppo-update-01/export\"}",
+  "limits": "No playing-strength or fuel claim from optimizer success."
+}

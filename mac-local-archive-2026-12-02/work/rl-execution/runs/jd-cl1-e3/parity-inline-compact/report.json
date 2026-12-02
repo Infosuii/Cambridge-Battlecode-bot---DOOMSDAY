@@ -1,0 +1,14 @@
+{
+  "kind": "HOST_RUNTIME_PARITY_STRESS",
+  "cases": 1024,
+  "recurrent_steps": 512,
+  "source_actor_sha256": "0d48382487013ac737d678aaed87a54a4e703d227fe7409c6a322c25bafe099f",
+  "max_logit_error": 2.384185791015625e-07,
+  "max_hidden_error": 2.384185791015625e-07,
+  "max_logp_error": 4.76837158203125e-07,
+  "max_recurrent_hidden_error": 1.7881393432617188e-07,
+  "argmax_mismatches": 0,
+  "mask_mismatches": 0,
+  "ppo_logp_gate_pass": true,
+  "limits": "Actual collected observations, random bounded hidden inputs; host scalar only, not WASM SIMD or game strength."
+}

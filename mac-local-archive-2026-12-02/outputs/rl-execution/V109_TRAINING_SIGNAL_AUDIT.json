@@ -1,0 +1,516 @@
+{
+  "scope": "Sampled stochastic score-function gradient on previously collected engine-3 training games. No new updates or ladder claims.",
+  "data": {
+    "archived mix": [
+      "runs/live-v108-learning01/cycle0",
+      "runs/live-v108-learning01/cycle8",
+      "runs/live-v108-learning01/cycle16",
+      "runs/live-v108-learning01/cycle24",
+      "runs/live-v108-learning01/cycle31"
+    ],
+    "balanced mix": [
+      "runs/v109-balanced160/cycle0",
+      "runs/v109-balanced160/cycle1",
+      "runs/v109-balanced160/cycle2",
+      "runs/v109-balanced160/cycle3",
+      "runs/v109-balanced160/cycle4"
+    ]
+  },
+  "sample": "Uniform up to 384 logged decisions per game, multiplied by row_count/sample_count to estimate the summed game gradient. Replay sampled probabilities before measuring.",
+  "prior": "Opponent and side terminal-outcome mean estimated from the earlier 1024-game archive, excluding the target map family. Unknown opponents default to zero. Prior is fixed per setup and independent of actions.",
+  "limits": "Within-game subsampling adds noise, and related setups and game states remain correlated. The action-independent prior is a variance-reduction test. It does not increase weight on close games or prove an Elo gain.",
+  "results": {
+    "archived mix": {
+      "all": {
+        "games": 160,
+        "sampled_decisions": 61398,
+        "outcomes": {
+          "-1": 69,
+          "1": 91
+        },
+        "mean_frozen_prior": 0.12457542303027187,
+        "mean_squared_terminal_advantage_zero": 1.0,
+        "mean_squared_terminal_advantage_prior": 0.7941724564731827,
+        "zero_baseline_gradient_variance": 1608433.1100577905,
+        "prior_baseline_gradient_variance": 1431715.694468128,
+        "gradient_sum_norm_zero": 64.38751062857956,
+        "gradient_sum_norm_prior": 69.54754034673628,
+        "mean_gradient_cosine": 0.8316390541380113,
+        "state_baseline_gradient_variance": 1126670.6404498927,
+        "state_baseline_mean_squared_advantage": 0.669309656461909,
+        "mean_gradient_cosine_state_vs_zero": 0.8433393013936482
+      },
+      "competitive_subset": {
+        "games": 130,
+        "sampled_decisions": 49878,
+        "outcomes": {
+          "-1": 69,
+          "1": 61
+        },
+        "mean_frozen_prior": -0.06815240229501321,
+        "mean_squared_terminal_advantage_zero": 1.0,
+        "mean_squared_terminal_advantage_prior": 0.9770682932121638,
+        "zero_baseline_gradient_variance": 1532402.3501255736,
+        "prior_baseline_gradient_variance": 1762401.8770163804,
+        "gradient_sum_norm_zero": 90.46441634864578,
+        "gradient_sum_norm_prior": 86.5630052058004,
+        "mean_gradient_cosine": 0.989015405542226,
+        "state_baseline_gradient_variance": 1357216.970515543,
+        "state_baseline_mean_squared_advantage": 0.8151272865986171,
+        "mean_gradient_cosine_state_vs_zero": 0.9382145789757926
+      },
+      "by_opponent": {
+        "v92": {
+          "games": 30,
+          "sampled_decisions": 11520,
+          "outcomes": {
+            "-1": 17,
+            "1": 13
+          },
+          "mean_frozen_prior": -0.041231644397847066,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.9847089270797041,
+          "zero_baseline_gradient_variance": 745824.2889940541,
+          "prior_baseline_gradient_variance": 764464.7126445042,
+          "gradient_sum_norm_zero": 127.97066487231072,
+          "gradient_sum_norm_prior": 127.23927528137246,
+          "mean_gradient_cosine": 0.9887930577242237,
+          "state_baseline_gradient_variance": 702060.4782645092,
+          "state_baseline_mean_squared_advantage": 0.7493017378302478,
+          "mean_gradient_cosine_state_vs_zero": 0.9336417248140103
+        },
+        "native": {
+          "games": 40,
+          "sampled_decisions": 15318,
+          "outcomes": {
+            "1": 24,
+            "-1": 16
+          },
+          "mean_frozen_prior": 0.0024044284154369462,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 1.0098637544450277,
+          "zero_baseline_gradient_variance": 740974.0486908454,
+          "prior_baseline_gradient_variance": 709484.0215507547,
+          "gradient_sum_norm_zero": 194.42394771047674,
+          "gradient_sum_norm_prior": 184.2288559407302,
+          "mean_gradient_cosine": 0.9988964112532617,
+          "state_baseline_gradient_variance": 715632.7384130654,
+          "state_baseline_mean_squared_advantage": 0.8310926449905398,
+          "mean_gradient_cosine_state_vs_zero": 0.9813775776864959
+        },
+        "upper5": {
+          "games": 4,
+          "sampled_decisions": 1536,
+          "outcomes": {
+            "1": 3,
+            "-1": 1
+          },
+          "mean_frozen_prior": 0.12352941176470589,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 1.032249134948097,
+          "zero_baseline_gradient_variance": 10447369.704817083,
+          "prior_baseline_gradient_variance": 14505533.572462175,
+          "gradient_sum_norm_zero": 1497.5119442094717,
+          "gradient_sum_norm_prior": 1847.3607906400648,
+          "mean_gradient_cosine": 0.9895754800633296,
+          "state_baseline_gradient_variance": 11784799.540985456,
+          "state_baseline_mean_squared_advantage": 0.7305151857486577,
+          "mean_gradient_cosine_state_vs_zero": 0.972991180408613
+        },
+        "live108": {
+          "games": 40,
+          "sampled_decisions": 15360,
+          "outcomes": {
+            "-1": 24,
+            "1": 16
+          },
+          "mean_frozen_prior": -0.11614004663578643,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.9802332694541775,
+          "zero_baseline_gradient_variance": 2002759.3681512994,
+          "prior_baseline_gradient_variance": 2135376.620994221,
+          "gradient_sum_norm_zero": 161.7664530138602,
+          "gradient_sum_norm_prior": 174.41457052367664,
+          "mean_gradient_cosine": 0.9935044342325361,
+          "state_baseline_gradient_variance": 1371721.2143863998,
+          "state_baseline_mean_squared_advantage": 0.8425152054840185,
+          "mean_gradient_cosine_state_vs_zero": 0.8742758259358286
+        },
+        "decrest": {
+          "games": 10,
+          "sampled_decisions": 3840,
+          "outcomes": {
+            "1": 10
+          },
+          "mean_frozen_prior": 0.9598852603020855,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.0016101667380028033,
+          "zero_baseline_gradient_variance": 238857.08859084666,
+          "prior_baseline_gradient_variance": 373.02714558083096,
+          "gradient_sum_norm_zero": 105.37049276526926,
+          "gradient_sum_norm_prior": 4.154523245863681,
+          "mean_gradient_cosine": 0.9994618045673708,
+          "state_baseline_gradient_variance": 3238.438155368462,
+          "state_baseline_mean_squared_advantage": 0.0190735902313543,
+          "mean_gradient_cosine_state_vs_zero": 0.39946487096737593
+        },
+        "khiri": {
+          "games": 10,
+          "sampled_decisions": 3840,
+          "outcomes": {
+            "1": 10
+          },
+          "mean_frozen_prior": 0.9594498749050636,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.0016467471046846805,
+          "zero_baseline_gradient_variance": 1800816.768656242,
+          "prior_baseline_gradient_variance": 2759.584716811011,
+          "gradient_sum_norm_zero": 444.46156494333036,
+          "gradient_sum_norm_prior": 17.434093552249223,
+          "mean_gradient_cosine": 0.9999073286869613,
+          "state_baseline_gradient_variance": 127941.80766345252,
+          "state_baseline_mean_squared_advantage": 0.04787712993884714,
+          "mean_gradient_cosine_state_vs_zero": 0.84167595234035
+        },
+        "wardens": {
+          "games": 10,
+          "sampled_decisions": 3840,
+          "outcomes": {
+            "1": 10
+          },
+          "mean_frozen_prior": 0.9598528631123724,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.001614577970104864,
+          "zero_baseline_gradient_variance": 3571035.824001832,
+          "prior_baseline_gradient_variance": 5882.60338435507,
+          "gradient_sum_norm_zero": 712.5664060195979,
+          "gradient_sum_norm_prior": 28.968823027327094,
+          "mean_gradient_cosine": 0.9999123489011232,
+          "state_baseline_gradient_variance": 231214.13297715265,
+          "state_baseline_mean_squared_advantage": 0.04534905743832168,
+          "mean_gradient_cosine_state_vs_zero": 0.9268254682226467
+        },
+        "nnfinal": {
+          "games": 16,
+          "sampled_decisions": 6144,
+          "outcomes": {
+            "-1": 11,
+            "1": 5
+          },
+          "mean_frozen_prior": -0.22297224279132175,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.8590458005893491,
+          "zero_baseline_gradient_variance": 1671295.3025500383,
+          "prior_baseline_gradient_variance": 2197308.291693647,
+          "gradient_sum_norm_zero": 323.79846763831,
+          "gradient_sum_norm_prior": 355.10510857898845,
+          "mean_gradient_cosine": 0.9944659679956538,
+          "state_baseline_gradient_variance": 1778386.3327804203,
+          "state_baseline_mean_squared_advantage": 0.8513200225584883,
+          "mean_gradient_cosine_state_vs_zero": 0.9302815892000794
+        }
+      }
+    },
+    "balanced mix": {
+      "all": {
+        "games": 160,
+        "sampled_decisions": 61424,
+        "outcomes": {
+          "1": 78,
+          "-1": 82
+        },
+        "mean_frozen_prior": -0.09657813146855998,
+        "mean_squared_terminal_advantage_zero": 1.0,
+        "mean_squared_terminal_advantage_prior": 1.0081092923590536,
+        "zero_baseline_gradient_variance": 975633.4216697941,
+        "prior_baseline_gradient_variance": 942325.4271573054,
+        "gradient_sum_norm_zero": 69.45786243549418,
+        "gradient_sum_norm_prior": 67.32401461803727,
+        "mean_gradient_cosine": 0.9954578078420904,
+        "state_baseline_gradient_variance": 867223.7108838795,
+        "state_baseline_mean_squared_advantage": 0.7674579448074063,
+        "mean_gradient_cosine_state_vs_zero": 0.9313832348143749
+      },
+      "competitive_subset": {
+        "games": 160,
+        "sampled_decisions": 61424,
+        "outcomes": {
+          "1": 78,
+          "-1": 82
+        },
+        "mean_frozen_prior": -0.09657813146855998,
+        "mean_squared_terminal_advantage_zero": 1.0,
+        "mean_squared_terminal_advantage_prior": 1.0081092923590536,
+        "zero_baseline_gradient_variance": 975633.4216697941,
+        "prior_baseline_gradient_variance": 942325.4271573054,
+        "gradient_sum_norm_zero": 69.45786243549418,
+        "gradient_sum_norm_prior": 67.32401461803727,
+        "mean_gradient_cosine": 0.9954578078420904,
+        "state_baseline_gradient_variance": 867223.7108838795,
+        "state_baseline_mean_squared_advantage": 0.7674579448074063,
+        "mean_gradient_cosine_state_vs_zero": 0.9313832348143749
+      },
+      "by_opponent": {
+        "v92": {
+          "games": 40,
+          "sampled_decisions": 15360,
+          "outcomes": {
+            "1": 21,
+            "-1": 19
+          },
+          "mean_frozen_prior": -0.041371765391927294,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 0.9717784690854316,
+          "zero_baseline_gradient_variance": 594650.2160487598,
+          "prior_baseline_gradient_variance": 590829.4676345729,
+          "gradient_sum_norm_zero": 215.00556103293903,
+          "gradient_sum_norm_prior": 207.56143921132468,
+          "mean_gradient_cosine": 0.9986763309000609,
+          "state_baseline_gradient_variance": 452345.6719186973,
+          "state_baseline_mean_squared_advantage": 0.5679544308597235,
+          "mean_gradient_cosine_state_vs_zero": 0.9655071504769264
+        },
+        "nnfinal": {
+          "games": 40,
+          "sampled_decisions": 15360,
+          "outcomes": {
+            "1": 19,
+            "-1": 21
+          },
+          "mean_frozen_prior": -0.22509741879202827,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 1.0289556324785436,
+          "zero_baseline_gradient_variance": 280282.29292902927,
+          "prior_baseline_gradient_variance": 299822.31145564246,
+          "gradient_sum_norm_zero": 73.57219673790414,
+          "gradient_sum_norm_prior": 78.2710768339174,
+          "mean_gradient_cosine": 0.9709346417724521,
+          "state_baseline_gradient_variance": 173846.45847940198,
+          "state_baseline_mean_squared_advantage": 0.6723656715138334,
+          "mean_gradient_cosine_state_vs_zero": 0.8440514552551819
+        },
+        "live108": {
+          "games": 40,
+          "sampled_decisions": 15344,
+          "outcomes": {
+            "-1": 20,
+            "1": 20
+          },
+          "mean_frozen_prior": -0.11984334169028435,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 1.0317030678722385,
+          "zero_baseline_gradient_variance": 1712641.6356435125,
+          "prior_baseline_gradient_variance": 1573331.6920762574,
+          "gradient_sum_norm_zero": 267.14057000903983,
+          "gradient_sum_norm_prior": 246.43533153448124,
+          "mean_gradient_cosine": 0.9987272944212826,
+          "state_baseline_gradient_variance": 1469602.2867744053,
+          "state_baseline_mean_squared_advantage": 0.9525983479811801,
+          "mean_gradient_cosine_state_vs_zero": 0.978740064242626
+        },
+        "x3-economy": {
+          "games": 40,
+          "sampled_decisions": 15360,
+          "outcomes": {
+            "-1": 22,
+            "1": 18
+          },
+          "mean_frozen_prior": 0.0,
+          "mean_squared_terminal_advantage_zero": 1.0,
+          "mean_squared_terminal_advantage_prior": 1.0,
+          "zero_baseline_gradient_variance": 1265950.13599365,
+          "prior_baseline_gradient_variance": 1265950.13599365,
+          "gradient_sum_norm_zero": 131.33892264519753,
+          "gradient_sum_norm_prior": 131.33892264519753,
+          "mean_gradient_cosine": 1.0,
+          "state_baseline_gradient_variance": 1344935.5331924674,
+          "state_baseline_mean_squared_advantage": 0.8769133288748879,
+          "mean_gradient_cosine_state_vs_zero": 0.9457044982927391
+        }
+      }
+    }
+  },
+  "state_prior": {
+    "models": {
+      "3": [
+        0.33709006749972825,
+        -0.04672670878862295,
+        0.09033555028057862,
+        1.288488388292597,
+        0.33417600897803107,
+        1.6166864335408262,
+        1.0476669115034263,
+        -0.5676960180782294,
+        -0.29847302661570246,
+        -0.5484225029513531,
+        -0.6143307278048539,
+        0.049934268386873926,
+        0.5909547928317015,
+        0.7042302215384907,
+        0.6838872652099495
+      ],
+      "1": [
+        0.3358432798276881,
+        -0.028074379471644734,
+        0.20438329551762538,
+        1.4098808696097525,
+        0.3663562007449728,
+        1.5711350842612395,
+        1.037329984995695,
+        -0.4612710410418425,
+        -0.361563942297375,
+        -0.6553138427009527,
+        -0.7062104726123246,
+        0.0,
+        0.6760562707122237,
+        0.7771773096594251,
+        0.7312096791008058
+      ],
+      "4": [
+        0.3549639915337114,
+        -0.061517513329771394,
+        0.08737536400530224,
+        1.5171079760371673,
+        0.2643877081525136,
+        1.5487054372637763,
+        0.9929824295429499,
+        -0.5889567135228758,
+        -0.288658888111269,
+        -0.5724068609276778,
+        -0.675200748683552,
+        0.04901739977717934,
+        0.5954975100354938,
+        0.8097149768483514,
+        0.6710820655822343
+      ],
+      "0": [
+        0.42489796992540735,
+        -0.04103628124916453,
+        0.1463491324708194,
+        1.4773345435930554,
+        0.6442955596561161,
+        1.6935562051087596,
+        0.8386188238885536,
+        -0.49291663262319224,
+        -0.3151442228934726,
+        -0.5735314439342502,
+        -0.6846586894058507,
+        0.030161481319632404,
+        0.5724989609453326,
+        0.7580831404858049,
+        0.7056136305984746
+      ],
+      "2": [
+        0.41402889526032116,
+        -0.0810745611051897,
+        0.12462462544833967,
+        1.4666479327251098,
+        0.3752657839912825,
+        1.7344455371458747,
+        0.9109958593842725,
+        -0.506976732693995,
+        -0.3424523570836372,
+        -0.617586921151646,
+        -0.696389713950846,
+        0.03368277581168371,
+        0.7011333189348578,
+        0.6771844162107562,
+        0.7515087211466417
+      ]
+    },
+    "validation": [
+      {
+        "fold": 3,
+        "games": 284,
+        "held_family_brier": 0.1439891245524997,
+        "constant_half_brier": 0.25
+      },
+      {
+        "fold": 1,
+        "games": 128,
+        "held_family_brier": 0.15280918745457753,
+        "constant_half_brier": 0.25
+      },
+      {
+        "fold": 4,
+        "games": 316,
+        "held_family_brier": 0.14606999881130237,
+        "constant_half_brier": 0.25
+      },
+      {
+        "fold": 0,
+        "games": 200,
+        "held_family_brier": 0.15293615478638167,
+        "constant_half_brier": 0.25
+      },
+      {
+        "fold": 2,
+        "games": 96,
+        "held_family_brier": 0.12564067116935396,
+        "constant_half_brier": 0.25
+      }
+    ],
+    "features": "Opponent, side, previous-round time, banked and carried gem lead, earned-gold lead and death lead.",
+    "provenance": "Earlier engine-3 v109-derived 1024-game archive, game-equal checkpoint weight. Each model excludes all games in the predicted map-family fold. Used only during training."
+  },
+  "trainer_smoke_test": {
+    "state prior": {
+      "games": 32,
+      "decisions": 89073,
+      "reward": "gamma1 terminal team outcome",
+      "baseline": "frozen previous-round state value, fit outside the map-family fold",
+      "accepted_updates": 2,
+      "final": {
+        "full_old_to_new_conditional_kl": 0.00020522883838383057,
+        "max_sampled_logp_change": 0.3107612019936039,
+        "support_lost": false
+      },
+      "export": {
+        "noop": false,
+        "source_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+        "export_sha256": "ea59d8622ac8f76c4126698035ee0d2e4cec822d521a106d5c344170571f4225",
+        "only_changed_arrays": [
+          "kT_W1",
+          "kT_b1",
+          "kT_W1_T",
+          "kT_W1_TQ",
+          "kT_b1Q",
+          "kP_target_qW",
+          "kP_target_qb",
+          "kP_target_qW_T",
+          "kP_target_qW_TQ",
+          "kP_target_qbQ"
+        ]
+      }
+    },
+    "zero": {
+      "games": 32,
+      "decisions": 89073,
+      "reward": "gamma1 terminal team outcome",
+      "baseline": "fixed zero",
+      "accepted_updates": 2,
+      "final": {
+        "full_old_to_new_conditional_kl": 0.00016597269030149754,
+        "max_sampled_logp_change": 0.37838729856944653,
+        "support_lost": false
+      },
+      "export": {
+        "noop": false,
+        "source_sha256": "6661d16ace9971334ba646993729560f77bec507d4191e7527201f3e2ab21862",
+        "export_sha256": "ce1e7da28969fd07995a90aacdd1cddb2b017acbcdc33c54068f6c03d4409618",
+        "only_changed_arrays": [
+          "kT_W1",
+          "kT_b1",
+          "kT_W1_T",
+          "kT_W1_TQ",
+          "kT_b1Q",
+          "kP_target_qW",
+          "kP_target_qb",
+          "kP_target_qW_T",
+          "kP_target_qW_TQ",
+          "kP_target_qbQ"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1229 @@
+{
+  "plan": {
+    "maps": [
+      {
+        "file": "00rushbait-v2.map26a",
+        "sha256": "f4dcc30269aa7d0983e7d244f72c3d2a9a6d7ce918cd00495d465b78b2609157",
+        "bytes": 941,
+        "family": "rushbait",
+        "previously_exposed": false,
+        "split": "training"
+      },
+      {
+        "file": "00ribs.map26a",
+        "sha256": "ac8b03e975303908d08c098cc41f998a0bcfaf90bbcbcc2fda3f22a92c0c9d6f",
+        "bytes": 8790,
+        "family": "ribs",
+        "previously_exposed": false,
+        "split": "training"
+      },
+      {
+        "file": "00collision.map26a",
+        "sha256": "6e3c67956080f8da5a0042e68ea481189cd6f61061a742a8be0354a9ea5c5620",
+        "bytes": 1367,
+        "family": "collision",
+        "previously_exposed": false,
+        "split": "training"
+      },
+      {
+        "file": "adgato-gemcombat4.map26a",
+        "sha256": "cea78b0dd915a9f98156ac2acb002057397f5f165e279bf5bbbf007ad54695e0",
+        "bytes": 2705,
+        "family": "adgato-gemcombat",
+        "previously_exposed": false,
+        "split": "training"
+      },
+      {
+        "file": "00pilgrimage.map26a",
+        "sha256": "7d7ddb9c37c77cd8b3721423e155400d936eaa76fa3c62fe24b308d0fd5eb673",
+        "bytes": 10274,
+        "family": "pilgrimage",
+        "previously_exposed": false,
+        "split": "training"
+      },
+      {
+        "file": "03twisty.map26a",
+        "sha256": "64d42316247a0c23038d70cfb061095795470d1be61844e3c8ef104b64fa2342",
+        "bytes": 35190,
+        "family": "twisty",
+        "previously_exposed": false,
+        "split": "training"
+      }
+    ],
+    "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+    "fuel_quantum": 100000,
+    "round_cap": 2000,
+    "artifacts": {
+      "control": "cfa255b26bea91e554323c4d13752ea5a5f64bb8eb6d54d007531692e925bb74",
+      "alternate": "2b8f173a2606dbeefd5078dfbaf418e26c44a17e3bcf8cbcc1a81f6f60511e52",
+      "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+      "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+    },
+    "intervention": "For slot 0, the first eligible calm midgame target decision at round 300\u2013599. Substitute the best eligible alternative when it lies within one logit of the selected camp. Exactly one issued command changes.",
+    "placebo": "Exact v109 also plays the first six predetermined map/opponent/side cells to measure perturbation from the probe.",
+    "scope": "Training-map mechanism pilot, not a release or generalization test. Changes the command, which the executor can still override."
+  },
+  "total": {
+    "pairs": 21,
+    "control": {
+      "wins": 12,
+      "draws": 0,
+      "same_camp_team_captures": 11,
+      "same_camp_issuer_captures": 6,
+      "mean_team_camp_gems_next_40": 39.476190476190474
+    },
+    "alternate": {
+      "wins": 8,
+      "draws": 0,
+      "same_camp_team_captures": 14,
+      "same_camp_issuer_captures": 7,
+      "mean_team_camp_gems_next_40": 39.80952380952381
+    },
+    "control_win_alternate_loss": 5,
+    "alternate_win_control_loss": 1
+  },
+  "nontrigger_pairs": 15,
+  "by_opponent": {
+    "nnfinal": {
+      "pairs": 6,
+      "control": {
+        "wins": 3,
+        "draws": 0,
+        "same_camp_team_captures": 1,
+        "same_camp_issuer_captures": 1,
+        "mean_team_camp_gems_next_40": 16.333333333333332
+      },
+      "alternate": {
+        "wins": 1,
+        "draws": 0,
+        "same_camp_team_captures": 3,
+        "same_camp_issuer_captures": 2,
+        "mean_team_camp_gems_next_40": 15.833333333333334
+      },
+      "control_win_alternate_loss": 2,
+      "alternate_win_control_loss": 0
+    },
+    "v92": {
+      "pairs": 8,
+      "control": {
+        "wins": 3,
+        "draws": 0,
+        "same_camp_team_captures": 5,
+        "same_camp_issuer_captures": 3,
+        "mean_team_camp_gems_next_40": 49.875
+      },
+      "alternate": {
+        "wins": 3,
+        "draws": 0,
+        "same_camp_team_captures": 6,
+        "same_camp_issuer_captures": 3,
+        "mean_team_camp_gems_next_40": 53.125
+      },
+      "control_win_alternate_loss": 1,
+      "alternate_win_control_loss": 1
+    },
+    "x3-economy": {
+      "pairs": 7,
+      "control": {
+        "wins": 6,
+        "draws": 0,
+        "same_camp_team_captures": 5,
+        "same_camp_issuer_captures": 2,
+        "mean_team_camp_gems_next_40": 47.42857142857143
+      },
+      "alternate": {
+        "wins": 4,
+        "draws": 0,
+        "same_camp_team_captures": 5,
+        "same_camp_issuer_captures": 2,
+        "mean_team_camp_gems_next_40": 45.142857142857146
+      },
+      "control_win_alternate_loss": 2,
+      "alternate_win_control_loss": 0
+    }
+  },
+  "placebo": {
+    "pairs": 6,
+    "same_outcome": 4,
+    "same_pretrigger_events": 3
+  },
+  "paired_prefix_checks": "Both arms had identical roster, engine seed, trigger record and recorded events before the trigger round. If there was no trigger, events and outcome matched.",
+  "pairs": [
+    {
+      "map": "00rushbait-v2.map26a",
+      "family": "rushbait",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "4703078369971537070",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 1174,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1174,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      }
+    },
+    {
+      "map": "00rushbait-v2.map26a",
+      "family": "rushbait",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "4703078369971537070",
+      "trigger": [
+        "JDCF",
+        "438",
+        "4",
+        "14",
+        "10",
+        "14",
+        "10",
+        "21",
+        "25",
+        "33.16352081",
+        "33.06388092"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1135,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 4
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1181,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 4
+      },
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": true
+      }
+    },
+    {
+      "map": "00rushbait-v2.map26a",
+      "family": "rushbait",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "4703078369971537070",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 1128,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1128,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      }
+    },
+    {
+      "map": "00rushbait-v2.map26a",
+      "family": "rushbait",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "4703078369971537070",
+      "trigger": [
+        "JDCF",
+        "473",
+        "4",
+        "14",
+        "12",
+        "14",
+        "12",
+        "16",
+        "14",
+        "27.28992462",
+        "26.62322998"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1242,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 68
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1170,
+        "target_team_capture_round": 500,
+        "target_issuer_capture_round": 500,
+        "camp_gems_next40": 91
+      },
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": true
+      }
+    },
+    {
+      "map": "00rushbait-v2.map26a",
+      "family": "rushbait",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "4703078369971537070",
+      "trigger": null,
+      "control": {
+        "win_score": 1,
+        "rounds": 1182,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1182,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": false
+      }
+    },
+    {
+      "map": "00rushbait-v2.map26a",
+      "family": "rushbait",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "4703078369971537070",
+      "trigger": [
+        "JDCF",
+        "384",
+        "4",
+        "16",
+        "14",
+        "16",
+        "14",
+        "17",
+        "13",
+        "31.43017578",
+        "31.19759750"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1090,
+        "target_team_capture_round": 389,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 110
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1142,
+        "target_team_capture_round": 423,
+        "target_issuer_capture_round": 423,
+        "camp_gems_next40": 106
+      },
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": true
+      }
+    },
+    {
+      "map": "00ribs.map26a",
+      "family": "ribs",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "6853619316851696870",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 1550,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1550,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00ribs.map26a",
+      "family": "ribs",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "6853619316851696870",
+      "trigger": [
+        "JDCF",
+        "470",
+        "5",
+        "2",
+        "0",
+        "2",
+        "0",
+        "32",
+        "62",
+        "36.17600250",
+        "35.62094879"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1623,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 43
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1623,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 43
+      }
+    },
+    {
+      "map": "00ribs.map26a",
+      "family": "ribs",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "6853619316851696870",
+      "trigger": [
+        "JDCF",
+        "568",
+        "0",
+        "1",
+        "2",
+        "1",
+        "2",
+        "30",
+        "69",
+        "40.24138641",
+        "39.33826065"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 2000,
+        "target_team_capture_round": 573,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 86
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1787,
+        "target_team_capture_round": 608,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 86
+      }
+    },
+    {
+      "map": "00ribs.map26a",
+      "family": "ribs",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "6853619316851696870",
+      "trigger": [
+        "JDCF",
+        "522",
+        "5",
+        "1",
+        "2",
+        "1",
+        "2",
+        "26",
+        "76",
+        "30.70223236",
+        "30.11684799"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1873,
+        "target_team_capture_round": 553,
+        "target_issuer_capture_round": 553,
+        "camp_gems_next40": 93
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1912,
+        "target_team_capture_round": 528,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 93
+      }
+    },
+    {
+      "map": "00ribs.map26a",
+      "family": "ribs",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "6853619316851696870",
+      "trigger": null,
+      "control": {
+        "win_score": 1,
+        "rounds": 1377,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1377,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00ribs.map26a",
+      "family": "ribs",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "6853619316851696870",
+      "trigger": [
+        "JDCF",
+        "388",
+        "5",
+        "1",
+        "2",
+        "1",
+        "2",
+        "48",
+        "16",
+        "38.62084198",
+        "38.30942154"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1516,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1481,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00collision.map26a",
+      "family": "collision",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "17615240315955964814",
+      "trigger": [
+        "JDCF",
+        "414",
+        "0",
+        "14",
+        "4",
+        "14",
+        "4",
+        "10",
+        "4",
+        "25.39750671",
+        "24.58982468"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1106,
+        "target_team_capture_round": 441,
+        "target_issuer_capture_round": 441,
+        "camp_gems_next40": 19
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1351,
+        "target_team_capture_round": 433,
+        "target_issuer_capture_round": 433,
+        "camp_gems_next40": 16
+      }
+    },
+    {
+      "map": "00collision.map26a",
+      "family": "collision",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "17615240315955964814",
+      "trigger": [
+        "JDCF",
+        "356",
+        "3",
+        "9",
+        "5",
+        "9",
+        "5",
+        "6",
+        "38",
+        "28.58761215",
+        "28.23797226"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1463,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 16
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1519,
+        "target_team_capture_round": 380,
+        "target_issuer_capture_round": 380,
+        "camp_gems_next40": 16
+      }
+    },
+    {
+      "map": "00collision.map26a",
+      "family": "collision",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "17615240315955964814",
+      "trigger": [
+        "JDCF",
+        "344",
+        "0",
+        "14",
+        "16",
+        "14",
+        "16",
+        "18",
+        "6",
+        "27.97022247",
+        "27.31452942"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1451,
+        "target_team_capture_round": 349,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 42
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1216,
+        "target_team_capture_round": 363,
+        "target_issuer_capture_round": 363,
+        "camp_gems_next40": 42
+      }
+    },
+    {
+      "map": "00collision.map26a",
+      "family": "collision",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "17615240315955964814",
+      "trigger": [
+        "JDCF",
+        "465",
+        "3",
+        "5",
+        "1",
+        "5",
+        "1",
+        "15",
+        "31",
+        "27.33543777",
+        "26.44924927"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1247,
+        "target_team_capture_round": 479,
+        "target_issuer_capture_round": 479,
+        "camp_gems_next40": 37
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1443,
+        "target_team_capture_round": 489,
+        "target_issuer_capture_round": 489,
+        "camp_gems_next40": 40
+      }
+    },
+    {
+      "map": "00collision.map26a",
+      "family": "collision",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "17615240315955964814",
+      "trigger": [
+        "JDCF",
+        "491",
+        "0",
+        "7",
+        "6",
+        "7",
+        "6",
+        "28",
+        "19",
+        "30.15730667",
+        "30.05082703"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1122,
+        "target_team_capture_round": 500,
+        "target_issuer_capture_round": 500,
+        "camp_gems_next40": 69
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1415,
+        "target_team_capture_round": 495,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 57
+      }
+    },
+    {
+      "map": "00collision.map26a",
+      "family": "collision",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "17615240315955964814",
+      "trigger": [
+        "JDCF",
+        "439",
+        "3",
+        "15",
+        "17",
+        "15",
+        "17",
+        "19",
+        "36",
+        "28.77567291",
+        "28.03173447"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1177,
+        "target_team_capture_round": 441,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 38
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1177,
+        "target_team_capture_round": 455,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 38
+      }
+    },
+    {
+      "map": "adgato-gemcombat4.map26a",
+      "family": "adgato-gemcombat",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "3284739246632254519",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 608,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 608,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "adgato-gemcombat4.map26a",
+      "family": "adgato-gemcombat",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "3284739246632254519",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 549,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 549,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "adgato-gemcombat4.map26a",
+      "family": "adgato-gemcombat",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "3284739246632254519",
+      "trigger": [
+        "JDCF",
+        "448",
+        "0",
+        "4",
+        "6",
+        "4",
+        "6",
+        "25",
+        "12",
+        "33.96910095",
+        "33.23366165"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 568,
+        "target_team_capture_round": 470,
+        "target_issuer_capture_round": 470,
+        "camp_gems_next40": 66
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 568,
+        "target_team_capture_round": 457,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 66
+      }
+    },
+    {
+      "map": "adgato-gemcombat4.map26a",
+      "family": "adgato-gemcombat",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "3284739246632254519",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 652,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 652,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "adgato-gemcombat4.map26a",
+      "family": "adgato-gemcombat",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "3284739246632254519",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 661,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 661,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "adgato-gemcombat4.map26a",
+      "family": "adgato-gemcombat",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "3284739246632254519",
+      "trigger": [
+        "JDCF",
+        "461",
+        "5",
+        "3",
+        "7",
+        "3",
+        "7",
+        "19",
+        "48",
+        "34.65539169",
+        "34.62398911"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 579,
+        "target_team_capture_round": 483,
+        "target_issuer_capture_round": 483,
+        "camp_gems_next40": 77
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 617,
+        "target_team_capture_round": 482,
+        "target_issuer_capture_round": 482,
+        "camp_gems_next40": 77
+      }
+    },
+    {
+      "map": "00pilgrimage.map26a",
+      "family": "pilgrimage",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "8603851090670354069",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 1445,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1445,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00pilgrimage.map26a",
+      "family": "pilgrimage",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "8603851090670354069",
+      "trigger": [
+        "JDCF",
+        "369",
+        "6",
+        "9",
+        "11",
+        "9",
+        "11",
+        "44",
+        "13",
+        "30.40490723",
+        "29.70284271"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1643,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 16
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1448,
+        "target_team_capture_round": 389,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 16
+      }
+    },
+    {
+      "map": "00pilgrimage.map26a",
+      "family": "pilgrimage",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "8603851090670354069",
+      "trigger": [
+        "JDCF",
+        "360",
+        "0",
+        "8",
+        "12",
+        "8",
+        "12",
+        "7",
+        "23",
+        "31.69251633",
+        "30.85348129"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 1725,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1397,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00pilgrimage.map26a",
+      "family": "pilgrimage",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "8603851090670354069",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 1470,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1470,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00pilgrimage.map26a",
+      "family": "pilgrimage",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "8603851090670354069",
+      "trigger": null,
+      "control": {
+        "win_score": 1,
+        "rounds": 1530,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1530,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "00pilgrimage.map26a",
+      "family": "pilgrimage",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "8603851090670354069",
+      "trigger": [
+        "JDCF",
+        "398",
+        "5",
+        "9",
+        "11",
+        "9",
+        "11",
+        "45",
+        "44",
+        "29.53081512",
+        "29.02934647"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1645,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 15
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1500,
+        "target_team_capture_round": 403,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 15
+      }
+    },
+    {
+      "map": "03twisty.map26a",
+      "family": "twisty",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "6955141983152457511",
+      "trigger": [
+        "JDCF",
+        "498",
+        "0",
+        "1",
+        "2",
+        "1",
+        "2",
+        "80",
+        "16",
+        "32.96538925",
+        "32.49890518"
+      ],
+      "control": {
+        "win_score": 0,
+        "rounds": 2000,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1869,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "03twisty.map26a",
+      "family": "twisty",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "6955141983152457511",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 2000,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 2000,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "03twisty.map26a",
+      "family": "twisty",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "6955141983152457511",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 1871,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 1871,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    },
+    {
+      "map": "03twisty.map26a",
+      "family": "twisty",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "6955141983152457511",
+      "trigger": [
+        "JDCF",
+        "571",
+        "6",
+        "0",
+        "3",
+        "0",
+        "3",
+        "75",
+        "29",
+        "35.09849167",
+        "34.52338409"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 1874,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 7
+      },
+      "alternate": {
+        "win_score": 1,
+        "rounds": 1763,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 7
+      }
+    },
+    {
+      "map": "03twisty.map26a",
+      "family": "twisty",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "6955141983152457511",
+      "trigger": [
+        "JDCF",
+        "481",
+        "0",
+        "4",
+        "6",
+        "4",
+        "6",
+        "88",
+        "1",
+        "31.35862732",
+        "31.05698395"
+      ],
+      "control": {
+        "win_score": 1,
+        "rounds": 2000,
+        "target_team_capture_round": 485,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 23
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 2000,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 23
+      }
+    },
+    {
+      "map": "03twisty.map26a",
+      "family": "twisty",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "6955141983152457511",
+      "trigger": null,
+      "control": {
+        "win_score": 0,
+        "rounds": 2000,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "rounds": 2000,
+        "target_team_capture_round": null,
+        "target_issuer_capture_round": null,
+        "camp_gems_next40": 0
+      }
+    }
+  ]
+}

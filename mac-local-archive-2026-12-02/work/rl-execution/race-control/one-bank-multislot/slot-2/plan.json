@@ -1,0 +1,83 @@
+{
+  "maps": [
+    {
+      "file": "02fields.map26a",
+      "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "bytes": 36985,
+      "family": "fields",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "03the-front.map26a",
+      "sha256": "1b7cdfe0b493ee2a417d4f2360f0a9995caa2c535b11858c53c87aef15f19d3f",
+      "bytes": 5088,
+      "family": "the-front",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00rows.map26a",
+      "sha256": "6a4203ae1bfe86ad0f6b083f390cfd8e2f5e45f7e4102f6a2f27205d5333e701",
+      "bytes": 5288,
+      "family": "rows",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02uncharted-lands.map26a",
+      "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "bytes": 14451,
+      "family": "uncharted-lands",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "03showdown.map26a",
+      "sha256": "6dd5c0bb02ac046e06ffc49f2c98cd2d1087fb21866348af26a15a2456bff5f3",
+      "bytes": 4994,
+      "family": "arenas",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "01boss-battle.map26a",
+      "sha256": "53086e249294aed6f427fe647d578303589a081e953c62a0ff8f20cade9993fa",
+      "bytes": 591,
+      "family": "boss-battle",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "02gift-wrapping.map26a",
+      "sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "bytes": 1605,
+      "family": "gift-wrapping",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "01big-world.map26a",
+      "sha256": "f1ecb726472858efb1d75d00b0d7668be18d83a010b2abf9a1f8c38aab456aa5",
+      "bytes": 20381,
+      "family": "big-world",
+      "previously_exposed": false,
+      "split": "training"
+    }
+  ],
+  "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "fuel_quantum": 100000,
+  "round_cap": 2000,
+  "artifacts": {
+    "control": "92702b2cef845d9f43522e52503ddf680fed92340ce405db8e67db78a1da40fe",
+    "alternate": "e1fbdc3f404b265ec640d9acd8a384f98a0cf5d8f7bbd5fa749ec14a21f20675",
+    "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+    "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+    "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+    "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+  },
+  "champion_slot": 2,
+  "intervention": "For slot 2, first calm farm turn from rounds 250\u2013899 with 15\u201380 gems and an altar 1\u20136 field steps away. Attempt a normal bank trip for at most 13 rounds, subject to normal preemption and stop conditions.",
+  "placebo": "Exact v109 also plays the first six predetermined map/opponent/side cells to measure perturbation from the probe.",
+  "scope": "Training-map mechanism pilot, not a release or generalization test. Changes the command, which the executor can still override."
+}

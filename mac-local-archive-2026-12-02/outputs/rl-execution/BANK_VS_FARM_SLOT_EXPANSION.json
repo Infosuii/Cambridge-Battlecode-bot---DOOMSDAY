@@ -1,0 +1,3358 @@
+{
+  "scope": "Development experiment on pinned v109, with separate slot 1 and 2 interventions on eight new training map families.",
+  "limits": [
+    "Same-code arms differ by one flag byte in WebAssembly data and match recorded events through the round preceding the trigger.",
+    "Two slots on the same map, opponent, side, and seed share an underlying scenario. The family bootstrap groups both slots and both sides.",
+    "The slot-zero pilot used different maps, so its eligibility rate is descriptive and cannot isolate a slot effect.",
+    "The treatment is a one-time bank trip offer. Near-term banked gems are diagnostic. Match outcome is the strength measure.",
+    "The probe adds instrumentation to historical v109. Any learned rule would require new v111 data and a separate held-out evaluation."
+  ],
+  "combined": {
+    "pairs": 96,
+    "eligible": 62,
+    "eligible_map_families": 7,
+    "bank_started": 62,
+    "control_win_score": 32,
+    "alternate_win_score": 32,
+    "outcome_improved_pairs": 7,
+    "outcome_worsened_pairs": 7,
+    "outcome_unchanged_pairs": 48,
+    "mean_alternate_minus_control": {
+      "win_score": 0,
+      "issuer_banked_next40": 14.46774193548387,
+      "team_banked_next40": 13.46774193548387,
+      "issuer_lost_next40": -1.403225806451613,
+      "team_collected_next40": 2.193548387096774
+    },
+    "paired_win_score_difference_family_bootstrap_95": [
+      -0.11940298507462686,
+      0.09433962264150944
+    ],
+    "placebo": {
+      "pairs": 12,
+      "matching_outcomes": 10,
+      "matching_event_prefix": 0
+    }
+  },
+  "unique_eligible_scenarios": 37,
+  "per_slot": {
+    "slot_1": {
+      "pairs": 48,
+      "eligible": 33,
+      "eligible_map_families": 7,
+      "bank_started": 33,
+      "control_win_score": 15,
+      "alternate_win_score": 14,
+      "outcome_improved_pairs": 3,
+      "outcome_worsened_pairs": 4,
+      "outcome_unchanged_pairs": 26,
+      "mean_alternate_minus_control": {
+        "win_score": -0.030303030303030304,
+        "issuer_banked_next40": 13.272727272727273,
+        "team_banked_next40": 9.212121212121213,
+        "issuer_lost_next40": -1.3333333333333333,
+        "team_collected_next40": 3.515151515151515
+      },
+      "paired_win_score_difference_family_bootstrap_95": [
+        -0.25806451612903225,
+        0.11764705882352941
+      ],
+      "placebo": {
+        "pairs": 6,
+        "matching_outcomes": 5,
+        "matching_event_prefix": 0
+      }
+    },
+    "slot_2": {
+      "pairs": 48,
+      "eligible": 29,
+      "eligible_map_families": 7,
+      "bank_started": 29,
+      "control_win_score": 17,
+      "alternate_win_score": 18,
+      "outcome_improved_pairs": 4,
+      "outcome_worsened_pairs": 3,
+      "outcome_unchanged_pairs": 22,
+      "mean_alternate_minus_control": {
+        "win_score": 0.034482758620689655,
+        "issuer_banked_next40": 15.827586206896552,
+        "team_banked_next40": 18.310344827586206,
+        "issuer_lost_next40": -1.4827586206896552,
+        "team_collected_next40": 0.6896551724137931
+      },
+      "paired_win_score_difference_family_bootstrap_95": [
+        0,
+        0.13636363636363635
+      ],
+      "placebo": {
+        "pairs": 6,
+        "matching_outcomes": 5,
+        "matching_event_prefix": 0
+      }
+    }
+  },
+  "per_opponent": {
+    "nnfinal": {
+      "pairs": 32,
+      "eligible": 20,
+      "eligible_map_families": 7,
+      "bank_started": 20,
+      "control_win_score": 9,
+      "alternate_win_score": 7,
+      "outcome_improved_pairs": 1,
+      "outcome_worsened_pairs": 3,
+      "outcome_unchanged_pairs": 16,
+      "mean_alternate_minus_control": {
+        "win_score": -0.1,
+        "issuer_banked_next40": 15.6,
+        "team_banked_next40": 19.55,
+        "issuer_lost_next40": -2.15,
+        "team_collected_next40": 0.55
+      },
+      "paired_win_score_difference_family_bootstrap_95": [
+        -0.20833333333333334,
+        0.13333333333333333
+      ],
+      "placebo": {
+        "pairs": 4,
+        "matching_outcomes": 3,
+        "matching_event_prefix": 0
+      }
+    },
+    "v92": {
+      "pairs": 32,
+      "eligible": 20,
+      "eligible_map_families": 6,
+      "bank_started": 20,
+      "control_win_score": 11,
+      "alternate_win_score": 10,
+      "outcome_improved_pairs": 2,
+      "outcome_worsened_pairs": 3,
+      "outcome_unchanged_pairs": 15,
+      "mean_alternate_minus_control": {
+        "win_score": -0.05,
+        "issuer_banked_next40": 11.85,
+        "team_banked_next40": 12.6,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0.15
+      },
+      "paired_win_score_difference_family_bootstrap_95": [
+        -0.4444444444444444,
+        0.19047619047619047
+      ],
+      "placebo": {
+        "pairs": 4,
+        "matching_outcomes": 3,
+        "matching_event_prefix": 0
+      }
+    },
+    "x3-economy": {
+      "pairs": 32,
+      "eligible": 22,
+      "eligible_map_families": 7,
+      "bank_started": 22,
+      "control_win_score": 12,
+      "alternate_win_score": 15,
+      "outcome_improved_pairs": 4,
+      "outcome_worsened_pairs": 1,
+      "outcome_unchanged_pairs": 17,
+      "mean_alternate_minus_control": {
+        "win_score": 0.13636363636363635,
+        "issuer_banked_next40": 15.818181818181818,
+        "team_banked_next40": 8.727272727272727,
+        "issuer_lost_next40": -2,
+        "team_collected_next40": 5.545454545454546
+      },
+      "paired_win_score_difference_family_bootstrap_95": [
+        0.038461538461538464,
+        0.25
+      ],
+      "placebo": {
+        "pairs": 4,
+        "matching_outcomes": 4,
+        "matching_event_prefix": 0
+      }
+    }
+  },
+  "prior_slot_zero": {
+    "pairs": 48,
+    "eligible": 14,
+    "eligible_map_families": 7,
+    "bank_started": 14,
+    "control_win_score": 8,
+    "alternate_win_score": 8,
+    "outcome_improved_pairs": 2,
+    "outcome_worsened_pairs": 2,
+    "outcome_unchanged_pairs": 10,
+    "mean_alternate_minus_control": {
+      "win_score": 0,
+      "issuer_banked_next40": 6.428571428571429,
+      "team_banked_next40": 6.785714285714286,
+      "issuer_lost_next40": 0,
+      "team_collected_next40": -0.35714285714285715
+    },
+    "paired_win_score_difference_family_bootstrap_95": [
+      -0.3333333333333333,
+      0.25
+    ],
+    "placebo": {
+      "pairs": 6,
+      "matching_outcomes": 6,
+      "matching_event_prefix": 2
+    }
+  },
+  "plans": {
+    "slot_1": {
+      "maps": [
+        {
+          "file": "02fields.map26a",
+          "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+          "bytes": 36985,
+          "family": "fields",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "03the-front.map26a",
+          "sha256": "1b7cdfe0b493ee2a417d4f2360f0a9995caa2c535b11858c53c87aef15f19d3f",
+          "bytes": 5088,
+          "family": "the-front",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "00rows.map26a",
+          "sha256": "6a4203ae1bfe86ad0f6b083f390cfd8e2f5e45f7e4102f6a2f27205d5333e701",
+          "bytes": 5288,
+          "family": "rows",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "02uncharted-lands.map26a",
+          "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+          "bytes": 14451,
+          "family": "uncharted-lands",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "03showdown.map26a",
+          "sha256": "6dd5c0bb02ac046e06ffc49f2c98cd2d1087fb21866348af26a15a2456bff5f3",
+          "bytes": 4994,
+          "family": "arenas",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "01boss-battle.map26a",
+          "sha256": "53086e249294aed6f427fe647d578303589a081e953c62a0ff8f20cade9993fa",
+          "bytes": 591,
+          "family": "boss-battle",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "02gift-wrapping.map26a",
+          "sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+          "bytes": 1605,
+          "family": "gift-wrapping",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "01big-world.map26a",
+          "sha256": "f1ecb726472858efb1d75d00b0d7668be18d83a010b2abf9a1f8c38aab456aa5",
+          "bytes": 20381,
+          "family": "big-world",
+          "previously_exposed": false,
+          "split": "training"
+        }
+      ],
+      "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+      "fuel_quantum": 100000,
+      "round_cap": 2000,
+      "artifacts": {
+        "control": "803a0c3285ebce2ea7ebda53625f675b111f03fa88ae83d0495d127de966b561",
+        "alternate": "f968301572c9e6e77ca334ed5e1dbc8f723e64ba40c12766ccb85a6403723472",
+        "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+        "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+        "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+        "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+      },
+      "champion_slot": 1,
+      "intervention": "For slot 1, first calm farm turn from rounds 250\u2013899 with 15\u201380 gems and an altar 1\u20136 field steps away. Attempt a normal bank trip for at most 13 rounds, subject to normal preemption and stop conditions.",
+      "placebo": "Exact v109 also plays the first six predetermined map/opponent/side cells to measure perturbation from the probe.",
+      "scope": "Training-map mechanism pilot, not a release or generalization test. Changes the command, which the executor can still override."
+    },
+    "slot_2": {
+      "maps": [
+        {
+          "file": "02fields.map26a",
+          "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+          "bytes": 36985,
+          "family": "fields",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "03the-front.map26a",
+          "sha256": "1b7cdfe0b493ee2a417d4f2360f0a9995caa2c535b11858c53c87aef15f19d3f",
+          "bytes": 5088,
+          "family": "the-front",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "00rows.map26a",
+          "sha256": "6a4203ae1bfe86ad0f6b083f390cfd8e2f5e45f7e4102f6a2f27205d5333e701",
+          "bytes": 5288,
+          "family": "rows",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "02uncharted-lands.map26a",
+          "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+          "bytes": 14451,
+          "family": "uncharted-lands",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "03showdown.map26a",
+          "sha256": "6dd5c0bb02ac046e06ffc49f2c98cd2d1087fb21866348af26a15a2456bff5f3",
+          "bytes": 4994,
+          "family": "arenas",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "01boss-battle.map26a",
+          "sha256": "53086e249294aed6f427fe647d578303589a081e953c62a0ff8f20cade9993fa",
+          "bytes": 591,
+          "family": "boss-battle",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "02gift-wrapping.map26a",
+          "sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+          "bytes": 1605,
+          "family": "gift-wrapping",
+          "previously_exposed": false,
+          "split": "training"
+        },
+        {
+          "file": "01big-world.map26a",
+          "sha256": "f1ecb726472858efb1d75d00b0d7668be18d83a010b2abf9a1f8c38aab456aa5",
+          "bytes": 20381,
+          "family": "big-world",
+          "previously_exposed": false,
+          "split": "training"
+        }
+      ],
+      "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+      "fuel_quantum": 100000,
+      "round_cap": 2000,
+      "artifacts": {
+        "control": "92702b2cef845d9f43522e52503ddf680fed92340ce405db8e67db78a1da40fe",
+        "alternate": "e1fbdc3f404b265ec640d9acd8a384f98a0cf5d8f7bbd5fa749ec14a21f20675",
+        "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+        "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+        "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+        "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+      },
+      "champion_slot": 2,
+      "intervention": "For slot 2, first calm farm turn from rounds 250\u2013899 with 15\u201380 gems and an altar 1\u20136 field steps away. Attempt a normal bank trip for at most 13 rounds, subject to normal preemption and stop conditions.",
+      "placebo": "Exact v109 also plays the first six predetermined map/opponent/side cells to measure perturbation from the probe.",
+      "scope": "Training-map mechanism pilot, not a release or generalization test. Changes the command, which the executor can still override."
+    }
+  },
+  "pairs": [
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 47,
+        "team_banked_next40": 59,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 24
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 47,
+        "team_banked_next40": 59,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 24
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 1,
+      "trigger": {
+        "round": 583,
+        "champion_id": 1,
+        "bag": 47,
+        "ally_score": 325,
+        "enemy_score": 340,
+        "x": 16,
+        "y": 32,
+        "altar_steps": 6,
+        "target_group": 6
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 81,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 4
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 81,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 4
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 1,
+      "trigger": {
+        "round": 372,
+        "champion_id": 7,
+        "bag": 41,
+        "ally_score": 99,
+        "enemy_score": 150,
+        "x": 31,
+        "y": 18,
+        "altar_steps": 6,
+        "target_group": 3
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 51,
+        "team_banked_next40": 106,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 59
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 51,
+        "team_banked_next40": 106,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 59
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 1,
+      "trigger": {
+        "round": 718,
+        "champion_id": 1,
+        "bag": 51,
+        "ally_score": 509,
+        "enemy_score": 349,
+        "x": 13,
+        "y": 32,
+        "altar_steps": 6,
+        "target_group": 10
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 52,
+        "team_banked_next40": 79,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 62
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 52,
+        "team_banked_next40": 96,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 63
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 1,
+      "trigger": {
+        "round": 429,
+        "champion_id": 7,
+        "bag": 52,
+        "ally_score": 142,
+        "enemy_score": 199,
+        "x": 40,
+        "y": 21,
+        "altar_steps": 6,
+        "target_group": 11
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 16,
+        "team_banked_next40": 62,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 65
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 16,
+        "team_banked_next40": 62,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 65
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 1,
+      "trigger": {
+        "round": 506,
+        "champion_id": 1,
+        "bag": 16,
+        "ally_score": 242,
+        "enemy_score": 183,
+        "x": 23,
+        "y": 32,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 44,
+        "team_banked_next40": 119,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 51
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 55,
+        "team_banked_next40": 121,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 1,
+      "trigger": {
+        "round": 445,
+        "champion_id": 6,
+        "bag": 44,
+        "ally_score": 168,
+        "enemy_score": 138,
+        "x": 40,
+        "y": 22,
+        "altar_steps": 6,
+        "target_group": 11
+      }
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 17,
+        "issuer_lost_next40": 44,
+        "team_collected_next40": 35
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 44,
+        "team_banked_next40": 87,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 43
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 269,
+        "champion_id": 6,
+        "bag": 44,
+        "ally_score": 199,
+        "enemy_score": 200,
+        "x": 37,
+        "y": 10,
+        "altar_steps": 6,
+        "target_group": 39
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 68,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 61,
+        "team_banked_next40": 129,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 348,
+        "champion_id": 1,
+        "bag": 61,
+        "ally_score": 21,
+        "enemy_score": 138,
+        "x": 9,
+        "y": 9,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 20
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 41,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 20
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 265,
+        "champion_id": 6,
+        "bag": 41,
+        "ally_score": 0,
+        "enemy_score": 61,
+        "x": 40,
+        "y": 40,
+        "altar_steps": 6,
+        "target_group": 5
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 52,
+        "team_banked_next40": 52,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 356,
+        "champion_id": 1,
+        "bag": 52,
+        "ally_score": 21,
+        "enemy_score": 100,
+        "x": 9,
+        "y": 9,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 41,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 20
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 265,
+        "champion_id": 6,
+        "bag": 41,
+        "ally_score": 0,
+        "enemy_score": 95,
+        "x": 40,
+        "y": 40,
+        "altar_steps": 6,
+        "target_group": 5
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 32,
+        "team_banked_next40": 104,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 32,
+        "team_banked_next40": 104,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 498,
+        "champion_id": 1,
+        "bag": 32,
+        "ally_score": 115,
+        "enemy_score": 245,
+        "x": 9,
+        "y": 9,
+        "altar_steps": 6,
+        "target_group": 2
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 41,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 20
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 265,
+        "champion_id": 5,
+        "bag": 41,
+        "ally_score": 0,
+        "enemy_score": 63,
+        "x": 40,
+        "y": 40,
+        "altar_steps": 6,
+        "target_group": 5
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 17,
+        "team_banked_next40": 29,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 21
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 17,
+        "team_banked_next40": 37,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 29
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 432,
+        "champion_id": 1,
+        "bag": 17,
+        "ally_score": 409,
+        "enemy_score": 417,
+        "x": 23,
+        "y": 12,
+        "altar_steps": 6,
+        "target_group": 10
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 27,
+        "team_banked_next40": 155,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 58
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 27,
+        "team_banked_next40": 147,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 58
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 290,
+        "champion_id": 7,
+        "bag": 27,
+        "ally_score": 198,
+        "enemy_score": 217,
+        "x": 46,
+        "y": 23,
+        "altar_steps": 6,
+        "target_group": 15
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 28,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 75
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 21,
+        "team_banked_next40": 49,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 75
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 544,
+        "champion_id": 1,
+        "bag": 21,
+        "ally_score": 473,
+        "enemy_score": 504,
+        "x": 3,
+        "y": 22,
+        "altar_steps": 6,
+        "target_group": 14
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 20,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 58
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 33,
+        "team_banked_next40": 35,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 294,
+        "champion_id": 7,
+        "bag": 33,
+        "ally_score": 228,
+        "enemy_score": 215,
+        "x": 46,
+        "y": 23,
+        "altar_steps": 6,
+        "target_group": 15
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 35,
+        "team_banked_next40": 42,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 30
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 42,
+        "team_banked_next40": 42,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 37
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 339,
+        "champion_id": 1,
+        "bag": 35,
+        "ally_score": 318,
+        "enemy_score": 256,
+        "x": 23,
+        "y": 11,
+        "altar_steps": 6,
+        "target_group": 10
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 26,
+        "team_banked_next40": 26,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 18
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 26,
+        "team_banked_next40": 26,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 18
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 419,
+        "champion_id": 1,
+        "bag": 26,
+        "ally_score": 292,
+        "enemy_score": 101,
+        "x": 10,
+        "y": 16,
+        "altar_steps": 6,
+        "target_group": 5
+      }
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 21,
+        "team_banked_next40": 21,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 47
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 21,
+        "team_banked_next40": 21,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 47
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 702,
+        "champion_id": 1,
+        "bag": 21,
+        "ally_score": 156,
+        "enemy_score": 377,
+        "x": 10,
+        "y": 15,
+        "altar_steps": 6,
+        "target_group": 7
+      }
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 60,
+        "team_banked_next40": 60,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 60,
+        "team_banked_next40": 60,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 703,
+        "champion_id": 5,
+        "bag": 60,
+        "ally_score": 205,
+        "enemy_score": 675,
+        "x": 24,
+        "y": 15,
+        "altar_steps": 6,
+        "target_group": 6
+      }
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 73,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 26
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 32,
+        "team_banked_next40": 32,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 26
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 303,
+        "champion_id": 1,
+        "bag": 32,
+        "ally_score": 252,
+        "enemy_score": 32,
+        "x": 11,
+        "y": 22,
+        "altar_steps": 6,
+        "target_group": 11
+      }
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 141,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 46
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 39,
+        "team_banked_next40": 110,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 94
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 396,
+        "champion_id": 5,
+        "bag": 39,
+        "ally_score": 192,
+        "enemy_score": 138,
+        "x": 15,
+        "y": 10,
+        "altar_steps": 4,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 44,
+        "team_banked_next40": 76,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 16
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 44,
+        "team_banked_next40": 76,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 16
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 276,
+        "champion_id": 1,
+        "bag": 44,
+        "ally_score": 112,
+        "enemy_score": 178,
+        "x": 19,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 28,
+        "team_banked_next40": 36,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 28,
+        "team_banked_next40": 36,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 415,
+        "champion_id": 1,
+        "bag": 28,
+        "ally_score": 360,
+        "enemy_score": 340,
+        "x": 23,
+        "y": 14,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 1,
+      "trigger": null
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 30,
+        "team_banked_next40": 78,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 30,
+        "team_banked_next40": 78,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 360,
+        "champion_id": 1,
+        "bag": 30,
+        "ally_score": 305,
+        "enemy_score": 307,
+        "x": 12,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 52,
+        "team_banked_next40": 129,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 52,
+        "team_banked_next40": 129,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 24
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 311,
+        "champion_id": 6,
+        "bag": 52,
+        "ally_score": 136,
+        "enemy_score": 152,
+        "x": 25,
+        "y": 26,
+        "altar_steps": 6,
+        "target_group": 4
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 15
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 15,
+        "team_banked_next40": 15,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 15
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 345,
+        "champion_id": 1,
+        "bag": 15,
+        "ally_score": 30,
+        "enemy_score": 45,
+        "x": 29,
+        "y": 49,
+        "altar_steps": 6,
+        "target_group": 12
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 15,
+        "team_banked_next40": 15,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 65
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 15,
+        "team_banked_next40": 15,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 65
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 846,
+        "champion_id": 7,
+        "bag": 15,
+        "ally_score": 447,
+        "enemy_score": 518,
+        "x": 54,
+        "y": 86,
+        "altar_steps": 6,
+        "target_group": 9
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 26,
+        "team_banked_next40": 26,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 82
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 26,
+        "team_banked_next40": 26,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 82
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 839,
+        "champion_id": 1,
+        "bag": 26,
+        "ally_score": 389,
+        "enemy_score": 282,
+        "x": 46,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 8
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 35,
+        "team_banked_next40": 35,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 35,
+        "team_banked_next40": 35,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 471,
+        "champion_id": 7,
+        "bag": 35,
+        "ally_score": 105,
+        "enemy_score": 27,
+        "x": 55,
+        "y": 86,
+        "altar_steps": 6,
+        "target_group": 9
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 41,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 8
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 41,
+        "team_banked_next40": 41,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 8
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 493,
+        "champion_id": 1,
+        "bag": 41,
+        "ally_score": 60,
+        "enemy_score": 140,
+        "x": 45,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 8
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 34,
+        "team_banked_next40": 34,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 4
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 34,
+        "team_banked_next40": 34,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 4
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 1,
+      "trigger": {
+        "round": 401,
+        "champion_id": 6,
+        "bag": 34,
+        "ally_score": 58,
+        "enemy_score": 86,
+        "x": 54,
+        "y": 86,
+        "altar_steps": 6,
+        "target_group": 9
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 29,
+        "team_banked_next40": 58,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 16
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 29,
+        "team_banked_next40": 58,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 16
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 2,
+      "trigger": {
+        "round": 401,
+        "champion_id": 8,
+        "bag": 29,
+        "ally_score": 99,
+        "enemy_score": 178,
+        "x": 24,
+        "y": 18,
+        "altar_steps": 6,
+        "target_group": 3
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 57,
+        "team_banked_next40": 71,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 63
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 57,
+        "team_banked_next40": 71,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 63
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 2,
+      "trigger": {
+        "round": 670,
+        "champion_id": 2,
+        "bag": 57,
+        "ally_score": 438,
+        "enemy_score": 294,
+        "x": 25,
+        "y": 32,
+        "altar_steps": 6,
+        "target_group": 2
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 25,
+        "team_banked_next40": 68,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 25,
+        "team_banked_next40": 68,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamA",
+        "probe_outcome": "teamA",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 2,
+      "trigger": {
+        "round": 583,
+        "champion_id": 8,
+        "bag": 25,
+        "ally_score": 295,
+        "enemy_score": 274,
+        "x": 40,
+        "y": 22,
+        "altar_steps": 6,
+        "target_group": 21
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 23,
+        "team_banked_next40": 27,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 55
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 23,
+        "team_banked_next40": 27,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 55
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 2,
+      "trigger": {
+        "round": 547,
+        "champion_id": 2,
+        "bag": 23,
+        "ally_score": 304,
+        "enemy_score": 266,
+        "x": 16,
+        "y": 32,
+        "altar_steps": 6,
+        "target_group": 10
+      }
+    },
+    {
+      "map": "02fields.map26a",
+      "family": "fields",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "3648182490450103932",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 43,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 78
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 70,
+        "team_banked_next40": 90,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 78
+      },
+      "alternate_bank_started": 1,
+      "placebo_v109": {
+        "outcome": "teamB",
+        "probe_outcome": "teamB",
+        "pretrigger_events_match": false
+      },
+      "champion_slot": 2,
+      "trigger": {
+        "round": 759,
+        "champion_id": 7,
+        "bag": 47,
+        "ally_score": 523,
+        "enemy_score": 482,
+        "x": 40,
+        "y": 24,
+        "altar_steps": 6,
+        "target_group": 11
+      }
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 43,
+        "issuer_lost_next40": 43,
+        "team_collected_next40": 55
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 43,
+        "team_banked_next40": 86,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 55
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 309,
+        "champion_id": 2,
+        "bag": 43,
+        "ally_score": 98,
+        "enemy_score": 191,
+        "x": 28,
+        "y": 21,
+        "altar_steps": 1,
+        "target_group": 28
+      }
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03the-front.map26a",
+      "family": "the-front",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "10295389531147254543",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 17,
+        "issuer_lost_next40": 43,
+        "team_collected_next40": 35
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 17,
+        "issuer_lost_next40": 43,
+        "team_collected_next40": 35
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 269,
+        "champion_id": 7,
+        "bag": 43,
+        "ally_score": 199,
+        "enemy_score": 200,
+        "x": 37,
+        "y": 11,
+        "altar_steps": 6,
+        "target_group": 39
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 29,
+        "team_banked_next40": 49,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 29,
+        "team_banked_next40": 93,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 507,
+        "champion_id": 2,
+        "bag": 29,
+        "ally_score": 231,
+        "enemy_score": 277,
+        "x": 9,
+        "y": 9,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 20,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 35,
+        "team_banked_next40": 90,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 433,
+        "champion_id": 7,
+        "bag": 35,
+        "ally_score": 131,
+        "enemy_score": 122,
+        "x": 40,
+        "y": 40,
+        "altar_steps": 6,
+        "target_group": 3
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 49,
+        "team_banked_next40": 49,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 49,
+        "team_banked_next40": 49,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 12
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 794,
+        "champion_id": 2,
+        "bag": 49,
+        "ally_score": 440,
+        "enemy_score": 486,
+        "x": 9,
+        "y": 9,
+        "altar_steps": 6,
+        "target_group": 4
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 24,
+        "team_banked_next40": 24,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 517,
+        "champion_id": 7,
+        "bag": 24,
+        "ally_score": 214,
+        "enemy_score": 278,
+        "x": 40,
+        "y": 40,
+        "altar_steps": 6,
+        "target_group": 3
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 64,
+        "team_banked_next40": 64,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 49
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 452,
+        "champion_id": 2,
+        "bag": 64,
+        "ally_score": 115,
+        "enemy_score": 196,
+        "x": 9,
+        "y": 9,
+        "altar_steps": 6,
+        "target_group": 2
+      }
+    },
+    {
+      "map": "00rows.map26a",
+      "family": "rows",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "7750678344809992228",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 60,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 20,
+        "team_banked_next40": 80,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 465,
+        "champion_id": 6,
+        "bag": 20,
+        "ally_score": 206,
+        "enemy_score": 214,
+        "x": 40,
+        "y": 40,
+        "altar_steps": 6,
+        "target_group": 1
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 48,
+        "team_banked_next40": 60,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 74
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 81,
+        "team_banked_next40": 93,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 66
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 473,
+        "champion_id": 2,
+        "bag": 40,
+        "ally_score": 438,
+        "enemy_score": 506,
+        "x": 5,
+        "y": 22,
+        "altar_steps": 6,
+        "target_group": 14
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 36,
+        "team_banked_next40": 134,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 19
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 36,
+        "team_banked_next40": 134,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 19
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 312,
+        "champion_id": 8,
+        "bag": 36,
+        "ally_score": 219,
+        "enemy_score": 217,
+        "x": 46,
+        "y": 21,
+        "altar_steps": 6,
+        "target_group": 12
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 24,
+        "team_banked_next40": 58,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 22
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 24,
+        "team_banked_next40": 58,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 22
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 423,
+        "champion_id": 8,
+        "bag": 24,
+        "ally_score": 361,
+        "enemy_score": 466,
+        "x": 46,
+        "y": 21,
+        "altar_steps": 6,
+        "target_group": 12
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 19,
+        "team_banked_next40": 118,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 48
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 19,
+        "team_banked_next40": 118,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 48
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 265,
+        "champion_id": 2,
+        "bag": 19,
+        "ally_score": 200,
+        "enemy_score": 214,
+        "x": 6,
+        "y": 22,
+        "altar_steps": 6,
+        "target_group": 14
+      }
+    },
+    {
+      "map": "02uncharted-lands.map26a",
+      "family": "uncharted-lands",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "2921643378564367997",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 36,
+        "team_banked_next40": 40,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 25
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 36,
+        "team_banked_next40": 40,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 42
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 312,
+        "champion_id": 7,
+        "bag": 36,
+        "ally_score": 243,
+        "enemy_score": 284,
+        "x": 40,
+        "y": 23,
+        "altar_steps": 6,
+        "target_group": 17
+      }
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 42,
+        "team_banked_next40": 42,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 42,
+        "team_banked_next40": 42,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 266,
+        "champion_id": 2,
+        "bag": 42,
+        "ally_score": 185,
+        "enemy_score": 0,
+        "x": 10,
+        "y": 15,
+        "altar_steps": 6,
+        "target_group": 1
+      }
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "03showdown.map26a",
+      "family": "arenas",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "14885584426509497540",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "family": "boss-battle",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "5877939768920429387",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 16,
+        "team_banked_next40": 44,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 152
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 27,
+        "team_banked_next40": 55,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 163
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 338,
+        "champion_id": 8,
+        "bag": 16,
+        "ally_score": 206,
+        "enemy_score": 195,
+        "x": 29,
+        "y": 31,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 22,
+        "team_banked_next40": 54,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 30,
+        "team_banked_next40": 78,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 294,
+        "champion_id": 2,
+        "bag": 22,
+        "ally_score": 134,
+        "enemy_score": 280,
+        "x": 13,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 1
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 25,
+        "team_banked_next40": 49,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 24
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 25,
+        "team_banked_next40": 49,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 24
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 561,
+        "champion_id": 8,
+        "bag": 25,
+        "ally_score": 561,
+        "enemy_score": 432,
+        "x": 39,
+        "y": 31,
+        "altar_steps": 6,
+        "target_group": 2
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 16,
+        "team_banked_next40": 16,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 152
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 16,
+        "team_banked_next40": 16,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 152
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 375,
+        "champion_id": 2,
+        "bag": 16,
+        "ally_score": 367,
+        "enemy_score": 331,
+        "x": 23,
+        "y": 14,
+        "altar_steps": 6,
+        "target_group": 0
+      }
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "family": "gift-wrapping",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "999864079912394861",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 35,
+        "team_banked_next40": 101,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 35,
+        "team_banked_next40": 101,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 40
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 357,
+        "champion_id": 7,
+        "bag": 35,
+        "ally_score": 265,
+        "enemy_score": 152,
+        "x": 34,
+        "y": 31,
+        "altar_steps": 6,
+        "target_group": 2
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "nnfinal",
+      "side": "A",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 15,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 29
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 23,
+        "team_banked_next40": 38,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 29
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 301,
+        "champion_id": 2,
+        "bag": 23,
+        "ally_score": 15,
+        "enemy_score": 45,
+        "x": 40,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 14
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "nnfinal",
+      "side": "B",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 33,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 47
+      },
+      "alternate": {
+        "win_score": 0,
+        "issuer_banked_next40": 50,
+        "team_banked_next40": 83,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 47
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 558,
+        "champion_id": 8,
+        "bag": 50,
+        "ally_score": 98,
+        "enemy_score": 250,
+        "x": 59,
+        "y": 86,
+        "altar_steps": 6,
+        "target_group": 15
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "v92",
+      "side": "A",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 0,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 29
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 20,
+        "team_banked_next40": 20,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 29
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 435,
+        "champion_id": 2,
+        "bag": 20,
+        "ally_score": 67,
+        "enemy_score": 74,
+        "x": 40,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 14
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "v92",
+      "side": "B",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 55
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 38,
+        "team_banked_next40": 38,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 55
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 829,
+        "champion_id": 8,
+        "bag": 38,
+        "ally_score": 348,
+        "enemy_score": 341,
+        "x": 59,
+        "y": 86,
+        "altar_steps": 6,
+        "target_group": 15
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "x3-economy",
+      "side": "A",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 62,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 14
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 20,
+        "team_banked_next40": 82,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 14
+      },
+      "alternate_bank_started": 1,
+      "champion_slot": 2,
+      "trigger": {
+        "round": 455,
+        "champion_id": 2,
+        "bag": 20,
+        "ally_score": 60,
+        "enemy_score": 136,
+        "x": 40,
+        "y": 13,
+        "altar_steps": 6,
+        "target_group": 14
+      }
+    },
+    {
+      "map": "01big-world.map26a",
+      "family": "big-world",
+      "opponent": "x3-economy",
+      "side": "B",
+      "seed": "5738476857181404010",
+      "control": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate": {
+        "win_score": 1,
+        "issuer_banked_next40": 0,
+        "team_banked_next40": 0,
+        "issuer_lost_next40": 0,
+        "team_collected_next40": 0
+      },
+      "alternate_bank_started": null,
+      "champion_slot": 2,
+      "trigger": null
+    }
+  ]
+}

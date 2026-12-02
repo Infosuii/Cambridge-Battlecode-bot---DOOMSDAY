@@ -1,0 +1,134 @@
+{
+  "scope": "Supplemental evaluation of the same two frozen Mac endpoints on reused development map families.",
+  "v86h_source_ref": "95ae6d26dd4b909dffcacee68af96e5063e60134",
+  "opponent_sources": {
+    "v86h": "bots/v86h/src",
+    "cpg": "Local pinned CPG reference"
+  },
+  "limitations": [
+    "v86h and CPG have distinct release hashes absent from the pilot's training batch.",
+    "JD-G5070 rebuilt byte-identically to the v92 training opponent and is reported separately.",
+    "Both evaluations share the same single training seed and historical learner base."
+  ],
+  "evaluation_artifacts": {
+    "candidate": "cf80f283340d7d551028b53f4ca9f56112a4a61cc09c6bb55d8a3ce8bde98aec",
+    "parent-trained": "5343a89a9eb84fc80bb047db5f8a6793b84f8f21ca40ce2f6648a40fa0c35e7e",
+    "v86h": "1d21ca68da45236f9419de75d23d29867bb96123734f0268a20537b0618fb479",
+    "cpg": "714d6f8d738c134fe8a79b832669484f0a232b7999690d365279b9fa528a3fb2"
+  },
+  "evaluation": {
+    "run": "sparring-matched-carrier-independent-dev",
+    "games": 120,
+    "map_panel": "development",
+    "baseline_arm": "parent-trained",
+    "bayesian_bootstrap_of_candidate_minus_baseline": {
+      "families": 13,
+      "mean_family_delta": -0.009615384615384616,
+      "central_95": [
+        -0.095009717798902,
+        0.07277093604422982
+      ],
+      "probability_positive": 0.40905
+    },
+    "paired_by_opponent": {
+      "v86h": {
+        "families": 13,
+        "mean_family_delta": -0.019230769230769232,
+        "central_95": [
+          -0.1577614833898656,
+          0.11088816187663134
+        ],
+        "probability_positive": 0.38415
+      },
+      "cpg": {
+        "families": 13,
+        "mean_family_delta": 0.0,
+        "central_95": [
+          -0.21417278231077513,
+          0.1575236288481593
+        ],
+        "probability_positive": 0.55445
+      }
+    },
+    "primary_opponents_bayesian_bootstrap": null,
+    "matchups": [
+      {
+        "arm": "parent-trained",
+        "opponent": "v86h",
+        "games": 30,
+        "wins": 18,
+        "draws": 0,
+        "fuel_outs": 95,
+        "fuel_outs_per_1000_rounds": 2.3416317475967463,
+        "faults": 0,
+        "avg_gems_by_100": 18.333333333333332,
+        "avg_gems_by_400": 117.8
+      },
+      {
+        "arm": "candidate",
+        "opponent": "v86h",
+        "games": 30,
+        "wins": 18,
+        "draws": 0,
+        "fuel_outs": 99,
+        "fuel_outs_per_1000_rounds": 2.412986253290436,
+        "faults": 0,
+        "avg_gems_by_100": 17.233333333333334,
+        "avg_gems_by_400": 114.4
+      },
+      {
+        "arm": "parent-trained",
+        "opponent": "cpg",
+        "games": 30,
+        "wins": 11,
+        "draws": 0,
+        "fuel_outs": 111,
+        "fuel_outs_per_1000_rounds": 2.861857371216418,
+        "faults": 0,
+        "avg_gems_by_100": 17.366666666666667,
+        "avg_gems_by_400": 121.96666666666667
+      },
+      {
+        "arm": "candidate",
+        "opponent": "cpg",
+        "games": 30,
+        "wins": 11,
+        "draws": 0,
+        "fuel_outs": 128,
+        "fuel_outs_per_1000_rounds": 3.2775971116175455,
+        "faults": 0,
+        "avg_gems_by_100": 17.366666666666667,
+        "avg_gems_by_400": 108.96666666666667
+      }
+    ]
+  },
+  "excluded_alias": {
+    "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+    "matchups": [
+      {
+        "arm": "parent-trained",
+        "opponent": "jd-g5070-1104",
+        "games": 30,
+        "wins": 14,
+        "draws": 0,
+        "fuel_outs": 110,
+        "fuel_outs_per_1000_rounds": 2.7791814047498735,
+        "faults": 0,
+        "avg_gems_by_100": 20.233333333333334,
+        "avg_gems_by_400": 122.33333333333333
+      },
+      {
+        "arm": "candidate",
+        "opponent": "jd-g5070-1104",
+        "games": 30,
+        "wins": 16,
+        "draws": 0,
+        "fuel_outs": 115,
+        "fuel_outs_per_1000_rounds": 2.9891092454448573,
+        "faults": 0,
+        "avg_gems_by_100": 20.1,
+        "avg_gems_by_400": 120.26666666666667
+      }
+    ]
+  }
+}

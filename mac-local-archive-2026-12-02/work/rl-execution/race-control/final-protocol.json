@@ -1,0 +1,24 @@
+{
+  "status": "FROZEN_BEFORE_EVALUATION_OUTCOMES",
+  "training_games": 1024,
+  "map_panel_sha256": "4f0ed2506d7f7d2a88dda9ca5aef2c200576aa86aeed7a2526591f5b7119255a",
+  "opponents": [
+    "nnfinal",
+    "v92",
+    "decrest",
+    "wardens"
+  ],
+  "frozen_artifacts": {
+    "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+    "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+    "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+    "decrest": "b502e467f12c4d7200ea597eb6bd094ccb6594a5bb70ef5805a9b4ae1df54a92",
+    "wardens": "3b034efc1afe426d4cac9d9e700e873224026631987b87976dd12b59d8fc2bba"
+  },
+  "primary": [
+    "nnfinal",
+    "v92"
+  ],
+  "evidence_standard": "At least 5 percentage points aggregate improvement against primary opponents with map-family posterior probability above 95%, positive direct results against v108 and nnfinal, no bot faults. Public bots check regressions. Screen out material fuel increases, operationalized here as over 20% aggregate own fuel-outs per 1000 team-rounds on matched primary games. Local success supports a paired live evaluation.",
+  "scope": "Both sides on 37 frozen map layouts not previously used in this workspace for training or outcome evaluation, subject to known exposure and static near-variant heuristic. Opponent policies appear in the training pool. Current live ranked opponents require separate evidence."
+}

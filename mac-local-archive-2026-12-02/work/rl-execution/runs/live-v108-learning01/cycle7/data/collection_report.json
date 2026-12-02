@@ -1,0 +1,560 @@
+{
+  "scope": "REAL native-upper target-command stochastic collection; initial policy, no learned strength claim",
+  "games": 32,
+  "families": 8,
+  "rows": 70290,
+  "departures": 1579,
+  "wins": 21,
+  "losses": 11,
+  "draws": 0,
+  "max_logp_error": 8.881784197001252e-16,
+  "native_logits_bit_exact": true,
+  "all_command_completion_markers_matched": true,
+  "collection_wall_seconds": 46.70058466680348,
+  "games_detail": [
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "native",
+      "side": "A",
+      "outcome": 1,
+      "rows": 1691,
+      "departures": 39,
+      "reported_skips": [
+        0,
+        0,
+        11,
+        0
+      ],
+      "min_completion_fuel": 10227,
+      "own_fuel_outs": 24,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "native",
+      "side": "B",
+      "outcome": -1,
+      "rows": 1577,
+      "departures": 49,
+      "reported_skips": [
+        0,
+        0,
+        18,
+        0
+      ],
+      "min_completion_fuel": 10697,
+      "own_fuel_outs": 25,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "outcome": -1,
+      "rows": 1400,
+      "departures": 29,
+      "reported_skips": [
+        0,
+        0,
+        15,
+        0
+      ],
+      "min_completion_fuel": 10392,
+      "own_fuel_outs": 16,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02gift-wrapping.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "outcome": 1,
+      "rows": 1544,
+      "departures": 37,
+      "reported_skips": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "min_completion_fuel": 10590,
+      "own_fuel_outs": 21,
+      "max_logp_error": 4.92824097503286e-16
+    },
+    {
+      "map": "00ribs.map26a",
+      "opponent": "v92",
+      "side": "A",
+      "outcome": 1,
+      "rows": 4387,
+      "departures": 113,
+      "reported_skips": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "min_completion_fuel": 10520,
+      "own_fuel_outs": 1,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00ribs.map26a",
+      "opponent": "v92",
+      "side": "B",
+      "outcome": 1,
+      "rows": 4984,
+      "departures": 86,
+      "reported_skips": [
+        0,
+        0,
+        15,
+        0
+      ],
+      "min_completion_fuel": 9828,
+      "own_fuel_outs": 0,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00ribs.map26a",
+      "opponent": "live108",
+      "side": "A",
+      "outcome": 1,
+      "rows": 4084,
+      "departures": 38,
+      "reported_skips": [
+        0,
+        0,
+        17,
+        0
+      ],
+      "min_completion_fuel": 10132,
+      "own_fuel_outs": 3,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00ribs.map26a",
+      "opponent": "live108",
+      "side": "B",
+      "outcome": 1,
+      "rows": 4319,
+      "departures": 73,
+      "reported_skips": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "min_completion_fuel": 10150,
+      "own_fuel_outs": 5,
+      "max_logp_error": 6.661338147750939e-16
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "opponent": "native",
+      "side": "A",
+      "outcome": 1,
+      "rows": 2845,
+      "departures": 69,
+      "reported_skips": [
+        0,
+        0,
+        84,
+        0
+      ],
+      "min_completion_fuel": 9844,
+      "own_fuel_outs": 28,
+      "max_logp_error": 4.96564594998361e-16
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "opponent": "native",
+      "side": "B",
+      "outcome": -1,
+      "rows": 2824,
+      "departures": 60,
+      "reported_skips": [
+        0,
+        0,
+        94,
+        0
+      ],
+      "min_completion_fuel": 9843,
+      "own_fuel_outs": 25,
+      "max_logp_error": 4.96564594998361e-16
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "opponent": "live108",
+      "side": "A",
+      "outcome": 1,
+      "rows": 2114,
+      "departures": 39,
+      "reported_skips": [
+        0,
+        0,
+        33,
+        0
+      ],
+      "min_completion_fuel": 9944,
+      "own_fuel_outs": 19,
+      "max_logp_error": 4.909809538100607e-16
+    },
+    {
+      "map": "01boss-battle.map26a",
+      "opponent": "live108",
+      "side": "B",
+      "outcome": -1,
+      "rows": 3277,
+      "departures": 78,
+      "reported_skips": [
+        0,
+        0,
+        81,
+        0
+      ],
+      "min_completion_fuel": 9863,
+      "own_fuel_outs": 32,
+      "max_logp_error": 4.985504918673396e-16
+    },
+    {
+      "map": "00gemfight.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "outcome": -1,
+      "rows": 1311,
+      "departures": 48,
+      "reported_skips": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "min_completion_fuel": 10235,
+      "own_fuel_outs": 3,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00gemfight.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "outcome": 1,
+      "rows": 1370,
+      "departures": 30,
+      "reported_skips": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "min_completion_fuel": 11689,
+      "own_fuel_outs": 1,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00gemfight.map26a",
+      "opponent": "live108",
+      "side": "A",
+      "outcome": -1,
+      "rows": 1321,
+      "departures": 41,
+      "reported_skips": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "min_completion_fuel": 10190,
+      "own_fuel_outs": 0,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00gemfight.map26a",
+      "opponent": "live108",
+      "side": "B",
+      "outcome": 1,
+      "rows": 1592,
+      "departures": 31,
+      "reported_skips": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "min_completion_fuel": 11811,
+      "own_fuel_outs": 3,
+      "max_logp_error": 4.9794695276828e-16
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "native",
+      "side": "A",
+      "outcome": -1,
+      "rows": 3299,
+      "departures": 71,
+      "reported_skips": [
+        0,
+        0,
+        17,
+        0
+      ],
+      "min_completion_fuel": 11016,
+      "own_fuel_outs": 3,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "native",
+      "side": "B",
+      "outcome": 1,
+      "rows": 2994,
+      "departures": 66,
+      "reported_skips": [
+        0,
+        0,
+        20,
+        0
+      ],
+      "min_completion_fuel": 11083,
+      "own_fuel_outs": 0,
+      "max_logp_error": 5.551115123125783e-16
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "decrest",
+      "side": "A",
+      "outcome": 1,
+      "rows": 2635,
+      "departures": 61,
+      "reported_skips": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "min_completion_fuel": 11046,
+      "own_fuel_outs": 0,
+      "max_logp_error": 4.955888130431241e-16
+    },
+    {
+      "map": "00eight.map26a",
+      "opponent": "decrest",
+      "side": "B",
+      "outcome": 1,
+      "rows": 2738,
+      "departures": 86,
+      "reported_skips": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "min_completion_fuel": 11950,
+      "own_fuel_outs": 0,
+      "max_logp_error": 4.839878497975292e-16
+    },
+    {
+      "map": "01big-world.map26a",
+      "opponent": "v92",
+      "side": "A",
+      "outcome": -1,
+      "rows": 2742,
+      "departures": 48,
+      "reported_skips": [
+        0,
+        0,
+        34,
+        0
+      ],
+      "min_completion_fuel": 9726,
+      "own_fuel_outs": 26,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "01big-world.map26a",
+      "opponent": "v92",
+      "side": "B",
+      "outcome": -1,
+      "rows": 2771,
+      "departures": 47,
+      "reported_skips": [
+        0,
+        0,
+        29,
+        0
+      ],
+      "min_completion_fuel": 10590,
+      "own_fuel_outs": 24,
+      "max_logp_error": 4.974053810776293e-16
+    },
+    {
+      "map": "01big-world.map26a",
+      "opponent": "khiri",
+      "side": "A",
+      "outcome": 1,
+      "rows": 3029,
+      "departures": 46,
+      "reported_skips": [
+        0,
+        0,
+        29,
+        0
+      ],
+      "min_completion_fuel": 10393,
+      "own_fuel_outs": 19,
+      "max_logp_error": 4.990671538410239e-16
+    },
+    {
+      "map": "01big-world.map26a",
+      "opponent": "khiri",
+      "side": "B",
+      "outcome": 1,
+      "rows": 2470,
+      "departures": 73,
+      "reported_skips": [
+        0,
+        0,
+        35,
+        0
+      ],
+      "min_completion_fuel": 10098,
+      "own_fuel_outs": 18,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02stalactites.map26a",
+      "opponent": "live108",
+      "side": "A",
+      "outcome": -1,
+      "rows": 569,
+      "departures": 18,
+      "reported_skips": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "min_completion_fuel": 11841,
+      "own_fuel_outs": 4,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02stalactites.map26a",
+      "opponent": "live108",
+      "side": "B",
+      "outcome": 1,
+      "rows": 823,
+      "departures": 25,
+      "reported_skips": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "min_completion_fuel": 12646,
+      "own_fuel_outs": 1,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02stalactites.map26a",
+      "opponent": "wardens",
+      "side": "A",
+      "outcome": 1,
+      "rows": 385,
+      "departures": 21,
+      "reported_skips": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "min_completion_fuel": 14163,
+      "own_fuel_outs": 2,
+      "max_logp_error": 4.826868071905466e-16
+    },
+    {
+      "map": "02stalactites.map26a",
+      "opponent": "wardens",
+      "side": "B",
+      "outcome": 1,
+      "rows": 506,
+      "departures": 22,
+      "reported_skips": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "min_completion_fuel": 15216,
+      "own_fuel_outs": 1,
+      "max_logp_error": 6.522560269672795e-16
+    },
+    {
+      "map": "02the-pack.map26a",
+      "opponent": "v92",
+      "side": "A",
+      "outcome": -1,
+      "rows": 1149,
+      "departures": 45,
+      "reported_skips": [
+        0,
+        0,
+        26,
+        0
+      ],
+      "min_completion_fuel": 10124,
+      "own_fuel_outs": 17,
+      "max_logp_error": 4.848010014268933e-16
+    },
+    {
+      "map": "02the-pack.map26a",
+      "opponent": "v92",
+      "side": "B",
+      "outcome": 1,
+      "rows": 1138,
+      "departures": 35,
+      "reported_skips": [
+        0,
+        0,
+        72,
+        0
+      ],
+      "min_completion_fuel": 9980,
+      "own_fuel_outs": 53,
+      "max_logp_error": 8.881784197001252e-16
+    },
+    {
+      "map": "02the-pack.map26a",
+      "opponent": "native",
+      "side": "A",
+      "outcome": 1,
+      "rows": 1067,
+      "departures": 20,
+      "reported_skips": [
+        0,
+        0,
+        67,
+        0
+      ],
+      "min_completion_fuel": 10009,
+      "own_fuel_outs": 57,
+      "max_logp_error": 4.855905420128527e-16
+    },
+    {
+      "map": "02the-pack.map26a",
+      "opponent": "native",
+      "side": "B",
+      "outcome": 1,
+      "rows": 1335,
+      "departures": 35,
+      "reported_skips": [
+        0,
+        0,
+        53,
+        0
+      ],
+      "min_completion_fuel": 9848,
+      "own_fuel_outs": 58,
+      "max_logp_error": 4.976965751230276e-16
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "candidate": "Fixed two-update state-prior endpoint from the first balanced batch. Exact v109 source with only the weights replaced.",
+  "controls": "Exact v109 and the zero-baseline checkpoint from the same 32 games and initial weights.",
+  "gate": "Gain at least five wins on the 84 paired third-party games against both controls, drop no more than two wins per opponent versus v109, win at least 15/28 direct games versus v109, and record zero faults.",
+  "scope": "Reused 14-map development panel only. The prior was fit on earlier training rollouts and excludes the predicted map-family fold. No live strength claim."
+}

@@ -1,0 +1,133 @@
+{
+  "kind": "BC_WARMSTART_SMOKE_NOT_RL",
+  "epoch": 2,
+  "session": "johndoe-rl-learner-e2-20261104-1418",
+  "preprocess": "jd-cl1-af91-v1",
+  "encoder_source": "af91bd50a3e655de37ce27f4962e76b7d252965b",
+  "parameters": 7330,
+  "map_splits": {
+    "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea": "dev",
+    "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d": "train"
+  },
+  "provenance": [
+    {
+      "path": "mac-project/runs/rl_env_1104/jd-mac-cl1-smoke-01/shard_00000/shard.json",
+      "sha256": "ebc712fb0a56d2ffb8b3699998e3374896de1742a1a6e80645f9d7e097df8fed",
+      "policy": {
+        "name": "v92-teacher(clrl_rec)",
+        "wasm_sha256": "8dcfe863bddc5e77af0a265b6a54f5168a31aed49007231ed58462f897ae4a6b",
+        "build": "debug",
+        "flags": [
+          "CLRL_REC=1"
+        ],
+        "source_commit": "af91bd50a3e655de37ce27f4962e76b7d252965b"
+      },
+      "engine": {
+        "cambc": "4.0.0",
+        "engine": "2.0.0"
+      }
+    }
+  ],
+  "initial_dev": {
+    "rows": 10193,
+    "correct": 519,
+    "changed_rows": 2683,
+    "changed_correct": 89,
+    "nll": 26214.952533006668,
+    "nearest_correct": 4255,
+    "accuracy": 0.05091729618365545,
+    "changed_accuracy": 0.03317182258665673,
+    "nearest_accuracy": 0.41744334347100953,
+    "mean_nll": 2.57185838644233
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train": {
+        "rows": 8718,
+        "correct": 1630,
+        "changed_rows": 1877,
+        "changed_correct": 302,
+        "nll": 20471.586901664734,
+        "nearest_correct": 4191,
+        "accuracy": 0.18696948841477404,
+        "changed_accuracy": 0.1608950452850293,
+        "nearest_accuracy": 0.4807295251204405,
+        "mean_nll": 2.348197625793156
+      },
+      "dev": {
+        "rows": 10193,
+        "correct": 3938,
+        "changed_rows": 2683,
+        "changed_correct": 812,
+        "nll": 26370.28094625473,
+        "nearest_correct": 4255,
+        "accuracy": 0.38634356911606005,
+        "changed_accuracy": 0.3026462914647782,
+        "nearest_accuracy": 0.41744334347100953,
+        "mean_nll": 2.587097120205507
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "rows": 8718,
+        "correct": 2875,
+        "changed_rows": 1877,
+        "changed_correct": 467,
+        "nll": 19996.856431245804,
+        "nearest_correct": 4191,
+        "accuracy": 0.3297774718972241,
+        "changed_accuracy": 0.24880127863612148,
+        "nearest_accuracy": 0.4807295251204405,
+        "mean_nll": 2.293743568621909
+      },
+      "dev": {
+        "rows": 10193,
+        "correct": 4152,
+        "changed_rows": 2683,
+        "changed_correct": 827,
+        "nll": 25825.813086748123,
+        "nearest_correct": 4255,
+        "accuracy": 0.4073383694692436,
+        "changed_accuracy": 0.3082370480805069,
+        "nearest_accuracy": 0.41744334347100953,
+        "mean_nll": 2.5336812603500563
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "rows": 8718,
+        "correct": 2840,
+        "changed_rows": 1877,
+        "changed_correct": 473,
+        "nll": 19264.192271590233,
+        "nearest_correct": 4191,
+        "accuracy": 0.32576278963064925,
+        "changed_accuracy": 0.25199786893979753,
+        "nearest_accuracy": 0.4807295251204405,
+        "mean_nll": 2.2097031740755027
+      },
+      "dev": {
+        "rows": 10193,
+        "correct": 4148,
+        "changed_rows": 2683,
+        "changed_correct": 816,
+        "nll": 24265.969105005264,
+        "nearest_correct": 4255,
+        "accuracy": 0.40694594329441774,
+        "changed_accuracy": 0.3041371598956392,
+        "nearest_accuracy": 0.41744334347100953,
+        "mean_nll": 2.380650358579934
+      }
+    }
+  ],
+  "limits": [
+    "Only 2 maps / 4 games: interface diagnostic, not generalization evidence.",
+    "Teacher macro labels only; no PPO, learned primitives or win-rate claim.",
+    "af91 collector predates malformed-row/provenance fixes; recollect before RL.",
+    "Target12 conflates none/outside; CL1 field visibility audit pending."
+  ],
+  "wall_seconds": 16.262520499993116
+}

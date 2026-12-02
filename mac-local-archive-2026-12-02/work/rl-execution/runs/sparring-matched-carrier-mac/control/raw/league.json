@@ -1,0 +1,155 @@
+{
+  "schema": "sparring-batch-v1",
+  "policy_seed": 150901,
+  "games": 32,
+  "registry_sha256": "1856b704f8098112fb2e17d3afd3f067f7aa3fdb7040e389224d0604ace6cef3",
+  "map_manifest_sha256": "a1fcb51e115097707a31351a670ab389766649ee71bba63c661dedd8f584de3c",
+  "holdout_manifest_sha256": "4f0ed2506d7f7d2a88dda9ca5aef2c200576aa86aeed7a2526591f5b7119255a",
+  "maps": [
+    {
+      "file": "01islands.map26a",
+      "sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "bytes": 22234,
+      "family": "islands",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v109",
+        "rl160-history"
+      ]
+    },
+    {
+      "file": "02uncharted-lands.map26a",
+      "sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "bytes": 14451,
+      "family": "uncharted-lands",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v109",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "00eight.map26a",
+      "sha256": "76b5ce0895130f5f423f3ac6a630c5cf8e1202d4150e6ad4e287c75d21794765",
+      "bytes": 1185,
+      "family": "eight",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "economy"
+      ]
+    },
+    {
+      "file": "02fields.map26a",
+      "sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "bytes": 36985,
+      "family": "fields",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v109",
+        "rl160-history"
+      ]
+    },
+    {
+      "file": "02arena.map26a",
+      "sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "bytes": 2856,
+      "family": "arenas",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "nnfinal",
+        "v92"
+      ]
+    },
+    {
+      "file": "02gift-wrapping.map26a",
+      "sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "bytes": 1605,
+      "family": "gift-wrapping",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "economy",
+        "v109"
+      ]
+    },
+    {
+      "file": "02crossing.map26a",
+      "sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "bytes": 8109,
+      "family": "crossing",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "rl160-history",
+        "nnfinal"
+      ]
+    },
+    {
+      "file": "03ultrastarvation.map26a",
+      "sha256": "36f02410ca37decf42f7c7d5a23b4cb9cd872ed29ecddc1bca08e90a9474871a",
+      "bytes": 1408,
+      "family": "scarcity",
+      "previously_exposed": false,
+      "split": "training",
+      "opponents": [
+        "v92",
+        "economy"
+      ]
+    }
+  ],
+  "opponents": {
+    "v109": {
+      "name": "v109",
+      "role": "anchor",
+      "style": "stock",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/active_release_restored.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    "rl160-history": {
+      "name": "rl160-history",
+      "role": "history",
+      "style": "own-history",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/rl160-clfs-local/bots/submission/.cambc/build-release/bot-injected.wasm",
+      "sha256": "0ebe6c3693b56ebac2d20d0741794345172db9f71b3111213cbdb7bfc8f8fcfc"
+    },
+    "nnfinal": {
+      "name": "nnfinal",
+      "role": "anchor",
+      "style": "agent2",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/nnfinal/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "v92": {
+      "name": "v92",
+      "role": "anchor",
+      "style": "v92",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    "economy": {
+      "name": "economy",
+      "role": "anchor",
+      "style": "economy",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/x3-economy-reference/x3.wasm",
+      "sha256": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+    }
+  },
+  "games_per_opponent": {
+    "v109": 8,
+    "rl160-history": 6,
+    "nnfinal": 6,
+    "v92": 6,
+    "economy": 6
+  },
+  "games_by_role": {
+    "anchor": 26,
+    "sparring": 0,
+    "history": 6
+  }
+}

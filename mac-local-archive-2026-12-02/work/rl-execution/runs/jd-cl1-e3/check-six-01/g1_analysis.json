@@ -1,0 +1,80 @@
+{
+  "match": {
+    "engineBuildHash": "85aa7167b44db7cea97509f55e997750520e33d644e9f4f90d6128c50eba1d21",
+    "engineVersion": "2.0.0",
+    "finalInput": 23067,
+    "finalRoundPartial": true,
+    "finalSubstep": 8,
+    "height": 71,
+    "mapHash": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+    "metricSemanticsVersion": 1,
+    "outcome": "teamA",
+    "roundsCompleted": 923,
+    "roundsStarted": 924,
+    "seed": "14185859257870086076",
+    "width": 71
+  },
+  "teams": [
+    {
+      "submittedGems": "1001",
+      "team": "teamA"
+    },
+    {
+      "submittedGems": "47",
+      "team": "teamB"
+    }
+  ],
+  "faults": {
+    "teamA": 0,
+    "teamB": 0
+  },
+  "fuel_outs": {
+    "teamA": 0,
+    "teamB": 0
+  },
+  "decisions": 454,
+  "execution_rows": 454,
+  "malformed_rows": 0,
+  "repeated_decisions": 0,
+  "replaced_or_missing_executions": 0,
+  "stdout_bytes": 933299,
+  "invalid_wrapped_cost_measurements": 0,
+  "encoder_fuel": {
+    "n": 454,
+    "p50": 15782.5,
+    "p95": 16688,
+    "max": 19455,
+    "min": 13556
+  },
+  "forward_fuel": {
+    "n": 454,
+    "p50": 26204.0,
+    "p95": 26640,
+    "max": 26768,
+    "min": 24779
+  },
+  "combined_fuel": {
+    "n": 454,
+    "p50": 41953.5,
+    "p95": 43162,
+    "max": 44305,
+    "min": 38520
+  },
+  "fuel_left_after_actor": {
+    "n": 454,
+    "p50": 34536.5,
+    "p95": 41297,
+    "max": 44226,
+    "min": 28888
+  },
+  "measured_total_turn_fuel": {
+    "n": 454,
+    "p50": 79629.5,
+    "p95": 86269,
+    "max": 90314,
+    "min": 63223
+  },
+  "turns_crossing_round": 0,
+  "ppo_diagnostic_gate": true,
+  "limits": "Diagnostic gate only; observation/probability/lifecycle/coverage audit still required."
+}

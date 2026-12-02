@@ -1,0 +1,239 @@
+{
+ "layout": 10,
+ "action_schema": "target13-cl1-nofarm-v1",
+ "sampling": "complete",
+ "stale_block": false,
+ "hidden_size": 0,
+ "actor_hidden_size": 8,
+ "decision_index": true,
+ "preprocess": "jd-cl1-af91-v1",
+ "temperature": 1.0,
+ "observation_point": "farm-pre-actor",
+ "data_origin": "engine",
+ "reward_spec": "jd-teamwin-potential-v1",
+ "run_ns": "own-policy-01",
+ "log_limit": 67108864,
+ "policy": {
+  "name": "jd-cl1-e3-compact-budget",
+  "actor_json_sha256": "b9161cbbbf85b1eae01494c1f43934ca7a74a01b07bb7f0cd84888a1bb77a44b",
+  "wasm_sha256": "5cd4331d145fab1ab9bba83ee817636448bc4aa4f3129b9ab3b6014ebe3f7561",
+  "encoder_sha256": "c37c45cb09ea458ccdd33a03edf0a0e062e9055bff47a37260df995135ea3231",
+  "build": "debug",
+  "flags": [
+   "CLRL_ACT=1",
+   "CLRL_MIN_DECISION_FUEL=72000",
+   "CLRL_HOLD_ROUNDS=8"
+  ],
+  "source_parent_commit": "ccfea3421e0dd379e2929803804e067d2bea3749",
+  "local_source_tree_sha256": "9c75f5bb9685212a87536682d91be8f17d900dff11101d94815cd24cfe48f75f",
+  "architecture": {
+   "enc_width": 4,
+   "context_width": 16,
+   "memory_width": 8,
+   "pointer_width": 8
+  },
+  "seed": 1104
+ },
+ "executor": {
+  "version": "jd-macro-budget-hold-v1",
+  "minimum_fuel": 72000,
+  "hold_rounds": 8,
+  "invalid_target_event": true,
+  "holds": "physical World group target; no invented model decision/logp"
+ },
+ "engine": {
+  "cambc": "4.0.0",
+  "engine": "2.0.0",
+  "build_hash": "85aa7167b44db7cea97509f55e997750520e33d644e9f4f90d6128c50eba1d21"
+ },
+ "contract_version": "rlenv-2",
+ "rows": 435,
+ "episodes": [
+  {
+   "key": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea|5cd4331d145fab1ab9bba83ee817636448bc4aa4f3129b9ab3b6014ebe3f7561|b9161cbbbf85b1eae01494c1f43934ca7a74a01b07bb7f0cd84888a1bb77a44b|A",
+   "map_file": "mac-project/maps/00corners.map26a",
+   "map_file_sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+   "side": "A",
+   "build_mode": "debug",
+   "opponent": {
+    "name": "v92",
+    "wasm_sha256": "73df44637cf96c1f36a4734006962dfa141d928efe21e0ecddd326a504a582f1"
+   },
+   "map_hash": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+   "seed": "14185859257870086076",
+   "engine_build_hash": "85aa7167b44db7cea97509f55e997750520e33d644e9f4f90d6128c50eba1d21",
+   "rounds_completed": 955,
+   "end_round": 956,
+   "final_scores": {
+    "ours": 34,
+    "theirs": 1005
+   },
+   "terminal_outcome": -1,
+   "fuel_outs": 0,
+   "bot_faults": 0,
+   "status": "terminated",
+   "our_team": "teamA",
+   "outcome": "teamB",
+   "decisions": 435,
+   "problems": [],
+   "reward_complete": true,
+   "ppo_eligible": true,
+   "incomplete": false,
+   "fuel_failed": false,
+   "log_cut": false,
+   "runtime_counter_rows": 435,
+   "runtime_hold_rows": 2979,
+   "split": "dev",
+   "rows": 435
+  }
+ ],
+ "columns": {
+  "x_fresh": {
+   "dtype": "int16",
+   "shape": [
+    435,
+    448
+   ]
+  },
+  "has_stale": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "feat_round": {
+   "dtype": "int32",
+   "shape": [
+    435
+   ]
+  },
+  "stale_round": {
+   "dtype": "int32",
+   "shape": [
+    435
+   ]
+  },
+  "act_round": {
+   "dtype": "int32",
+   "shape": [
+    435
+   ]
+  },
+  "episode": {
+   "dtype": "uint32",
+   "shape": [
+    435
+   ]
+  },
+  "body_id": {
+   "dtype": "int32",
+   "shape": [
+    435
+   ]
+  },
+  "slot": {
+   "dtype": "int8",
+   "shape": [
+    435
+   ]
+  },
+  "mask": {
+   "dtype": "uint8",
+   "shape": [
+    435,
+    13
+   ]
+  },
+  "action": {
+   "dtype": "int16",
+   "shape": [
+    435
+   ]
+  },
+  "teacher_action": {
+   "dtype": "int16",
+   "shape": [
+    435
+   ]
+  },
+  "executed": {
+   "dtype": "int16",
+   "shape": [
+    435
+   ]
+  },
+  "logp": {
+   "dtype": "float32",
+   "shape": [
+    435
+   ]
+  },
+  "has_logp": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "weight": {
+   "dtype": "float32",
+   "shape": [
+    435
+   ]
+  },
+  "changed": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "reset": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "reward": {
+   "dtype": "float32",
+   "shape": [
+    435
+   ]
+  },
+  "dt_rounds": {
+   "dtype": "int32",
+   "shape": [
+    435
+   ]
+  },
+  "terminated": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "truncated": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "boundary": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "bootstrap_valid": {
+   "dtype": "uint8",
+   "shape": [
+    435
+   ]
+  },
+  "decision_index": {
+   "dtype": "int32",
+   "shape": [
+    435
+   ]
+  }
+ },
+ "created_utc": "2026-11-04T16:48:56Z"
+}

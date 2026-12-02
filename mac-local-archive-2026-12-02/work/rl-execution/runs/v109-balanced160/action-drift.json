@@ -1,0 +1,47 @@
+{
+  "scope": "Exact quantized head replay on sampled training states. Cannot attribute downstream game outcomes to any flip.",
+  "audited_states": 20480,
+  "multislot_states": 20480,
+  "checkpoints": [
+    {
+      "training_games": 32,
+      "average_base_to_checkpoint_kl": 0.0001362903929324994,
+      "greedy_flip_rate": 0.0013671875,
+      "baseline_reference_pick_rate": 0.83818359375,
+      "candidate_reference_pick_rate": 0.838818359375,
+      "baseline_margin_median_on_flips": 0.022945404052734375
+    },
+    {
+      "training_games": 64,
+      "average_base_to_checkpoint_kl": 0.00031470028975114854,
+      "greedy_flip_rate": 0.002001953125,
+      "baseline_reference_pick_rate": 0.83818359375,
+      "candidate_reference_pick_rate": 0.839013671875,
+      "baseline_margin_median_on_flips": 0.035121917724609375
+    },
+    {
+      "training_games": 96,
+      "average_base_to_checkpoint_kl": 0.0004400192346087061,
+      "greedy_flip_rate": 0.00205078125,
+      "baseline_reference_pick_rate": 0.83818359375,
+      "candidate_reference_pick_rate": 0.8390625,
+      "baseline_margin_median_on_flips": 0.051105499267578125
+    },
+    {
+      "training_games": 128,
+      "average_base_to_checkpoint_kl": 0.000462024434636215,
+      "greedy_flip_rate": 0.00234375,
+      "baseline_reference_pick_rate": 0.83818359375,
+      "candidate_reference_pick_rate": 0.839111328125,
+      "baseline_margin_median_on_flips": 0.054599761962890625
+    },
+    {
+      "training_games": 160,
+      "average_base_to_checkpoint_kl": 0.0004631723546524075,
+      "greedy_flip_rate": 0.00244140625,
+      "baseline_reference_pick_rate": 0.83818359375,
+      "candidate_reference_pick_rate": 0.83916015625,
+      "baseline_margin_median_on_flips": 0.054599761962890625
+    }
+  ]
+}

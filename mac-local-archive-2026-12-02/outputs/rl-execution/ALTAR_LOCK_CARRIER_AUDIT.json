@@ -1,0 +1,98 @@
+{
+  "scope": "Actor-specific audit of 120 deterministic reruns from the altar-lock screen.",
+  "verified": "All map, side, opponent, seed, and win outcomes agree with the earlier release screen. Event sums reconcile to final team deposits and actor bags.",
+  "opportunity": "Track the same actor for 60 rounds after it first crosses 30 gems, until a deposit or loss. Censor matches that end early.",
+  "limits": "This analysis estimates aggregate carrier behavior and supplies no additional independent strength samples. The statistics do not expose individual altar-lock use or cancelled channels.",
+  "matchups": {
+    "v109": {
+      "nnfinal-parent": {
+        "games": 30,
+        "opponent_opportunities": 298,
+        "opponent_episode_outcomes": {
+          "deposited": 148,
+          "censored_by_match_end": 14,
+          "unresolved_at_horizon": 123,
+          "lost_at_death": 13
+        },
+        "opponent_deposit_rate_excluding_censored": 0.5211267605633803,
+        "opponent_median_rounds_to_deposit_among_depositors": 32.0,
+        "opponent_gem_totals": {
+          "collected": 29810,
+          "death_gems": 2849,
+          "large_death_losses": 26,
+          "banked": 24506,
+          "large_deposits": 256,
+          "held_at_end": 2455
+        }
+      },
+      "candidate": {
+        "games": 30,
+        "opponent_opportunities": 296,
+        "opponent_episode_outcomes": {
+          "deposited": 151,
+          "unresolved_at_horizon": 120,
+          "censored_by_match_end": 10,
+          "lost_at_death": 15
+        },
+        "opponent_deposit_rate_excluding_censored": 0.527972027972028,
+        "opponent_median_rounds_to_deposit_among_depositors": 34,
+        "opponent_gem_totals": {
+          "collected": 28418,
+          "banked": 24822,
+          "large_deposits": 261,
+          "held_at_end": 1535,
+          "death_gems": 2061,
+          "large_death_losses": 23
+        }
+      }
+    },
+    "v92": {
+      "nnfinal-parent": {
+        "games": 30,
+        "opponent_opportunities": 276,
+        "opponent_episode_outcomes": {
+          "unresolved_at_horizon": 114,
+          "deposited": 133,
+          "lost_at_death": 20,
+          "censored_by_match_end": 9
+        },
+        "opponent_deposit_rate_excluding_censored": 0.49812734082397003,
+        "opponent_median_rounds_to_deposit_among_depositors": 31,
+        "opponent_gem_totals": {
+          "collected": 25365,
+          "death_gems": 2760,
+          "large_death_losses": 33,
+          "banked": 21692,
+          "large_deposits": 231,
+          "held_at_end": 913
+        }
+      },
+      "candidate": {
+        "games": 30,
+        "opponent_opportunities": 279,
+        "opponent_episode_outcomes": {
+          "unresolved_at_horizon": 120,
+          "deposited": 134,
+          "censored_by_match_end": 9,
+          "lost_at_death": 16
+        },
+        "opponent_deposit_rate_excluding_censored": 0.4962962962962963,
+        "opponent_median_rounds_to_deposit_among_depositors": 31.0,
+        "opponent_gem_totals": {
+          "collected": 25836,
+          "death_gems": 2771,
+          "large_death_losses": 28,
+          "banked": 22189,
+          "large_deposits": 239,
+          "held_at_end": 876
+        }
+      }
+    }
+  },
+  "artifacts": {
+    "nnfinal-parent": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+    "candidate": "a02bd712e8f203b50b68b12ae2c74dffafaf72ed1c6dcbaf6d4ec79bc5854c1e",
+    "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+    "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+  }
+}

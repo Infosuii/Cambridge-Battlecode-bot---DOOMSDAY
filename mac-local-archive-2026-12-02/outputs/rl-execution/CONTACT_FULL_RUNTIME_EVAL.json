@@ -1,0 +1,1213 @@
+{
+  "scope": "Full-game QUIET SHADOW inference-cost impact; no verdict/action override, no learned improvement claim",
+  "new_games": 61,
+  "pairs": {
+    "upper5-vs-v92": {
+      "games": 30,
+      "wins": 16,
+      "draws": 0,
+      "own_fuel_outs": 442
+    },
+    "upper5-vs-native": {
+      "games": 30,
+      "wins": 17,
+      "draws": 0,
+      "own_fuel_outs": 434
+    },
+    "shadow-vs-v92": {
+      "games": 30,
+      "wins": 18,
+      "draws": 0,
+      "own_fuel_outs": 385
+    },
+    "shadow-vs-native": {
+      "games": 30,
+      "wins": 14,
+      "draws": 0,
+      "own_fuel_outs": 491
+    }
+  },
+  "comparisons": {
+    "v92": {
+      "delta_score_rate": 0.06666666666666667,
+      "family_cluster_95": [
+        -0.14285714285714285,
+        0.2647058823529412
+      ]
+    },
+    "native": {
+      "delta_score_rate": -0.1,
+      "family_cluster_95": [
+        -0.32142857142857145,
+        0.1
+      ]
+    }
+  },
+  "control": "Pinned v107greedy repeat fullstatistics identical before baselinecache reuse",
+  "artifacts": {
+    "shadow": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/contact_reference/contact_shadow_full.wasm",
+      "sha256": "411a5489a665b892803534c7eb1d512287926142347424f8df4709b27194be55"
+    },
+    "upper5": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/native_pointer_reference/upper5_greedy_release.wasm",
+      "sha256": "0b4a30f84e4a80bc73f099ed801ed79bd9cdd8ecdaa5af41d50bed6bfb0d389d"
+    },
+    "native": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-a2-seed-e3/.cambc/build-release/bot-injected.wasm",
+      "sha256": "a48fe4423cb6a3f0f469266595d08038465288f82fbc67cbd68120a99db6b177"
+    },
+    "v92": {
+      "path": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    }
+  },
+  "cells": [
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 29,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 24,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 18,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 36,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 32,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 30,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 5,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 27,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 14,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 29,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 42,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 7,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 14,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 1,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 0
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 45,
+      "opponent_fuel_outs": 40
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 30,
+      "opponent_fuel_outs": 30
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 30
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 20,
+      "opponent_fuel_outs": 13
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 32,
+      "opponent_fuel_outs": 32
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 37,
+      "opponent_fuel_outs": 41
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 10
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 18,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 17
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 15,
+      "opponent_fuel_outs": 23
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 9,
+      "opponent_fuel_outs": 6
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 1,
+      "opponent_fuel_outs": 4
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 29,
+      "opponent_fuel_outs": 27
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 33,
+      "opponent_fuel_outs": 34
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 10,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 4,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 3,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 3
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 16,
+      "opponent_fuel_outs": 7
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 26,
+      "opponent_fuel_outs": 13
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 5
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 6
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 8,
+      "opponent_fuel_outs": 10
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 11,
+      "opponent_fuel_outs": 15
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 12,
+      "opponent_fuel_outs": 8
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 2,
+      "opponent_fuel_outs": 4
+    },
+    {
+      "candidate": "upper5",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6,
+      "opponent_fuel_outs": 1
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 20
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 21
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 21
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 20
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 37
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 52
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 5
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 10
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 13
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 2
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 5
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 27
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 32
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 10
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 7
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 12
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 14
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 8
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 10
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 6
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 11
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 9
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 2
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "v92",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 59
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 37
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 27
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00contest.map26a",
+      "family": "contest",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 16
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 33
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00corners.map26a",
+      "family": "corners",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 40
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 22
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00crater.map26a",
+      "family": "crater",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 23
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00dunes.map26a",
+      "family": "dunes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 9
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 5
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00elkring.map26a",
+      "family": "elkring",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 25
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00monolith.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 32
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 11
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 3
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "01broken-curve.map26a",
+      "family": "broken-curve",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 3
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "01hooks.map26a",
+      "family": "hooks",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 6
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 20
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 23
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 10
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "02geodes.map26a",
+      "family": "geodes",
+      "side": "B",
+      "score": 0.0,
+      "own_fuel_outs": 8
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 9
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "03ambush-field.map26a",
+      "family": "ambush",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 11
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "A",
+      "score": 0.0,
+      "own_fuel_outs": 12
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "03homonoliths.map26a",
+      "family": "monoliths",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 14
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "A",
+      "score": 1.0,
+      "own_fuel_outs": 4
+    },
+    {
+      "candidate": "shadow",
+      "opponent": "native",
+      "map": "03shrines.map26a",
+      "family": "shrines",
+      "side": "B",
+      "score": 1.0,
+      "own_fuel_outs": 8
+    }
+  ],
+  "limitations": [
+    "No softmax/sampling/acting overhead included; nontrained head outputs go tovolatile sink toretainarithmetic.",
+    "Scorescomputed on everyfreshfinalcontact<=6 when>=25k fuel; earlierburst/ambush/capture returns andlowfuel casesexcluded.",
+    "Contactfeatures consume fuel and canchange downstream trajectories or background NN refreshes even without explicit actionoverrides.",
+    "15previouslyexposeddevmaps/two relatedfrozenopponents; no broadladderstrengthclaim."
+  ]
+}

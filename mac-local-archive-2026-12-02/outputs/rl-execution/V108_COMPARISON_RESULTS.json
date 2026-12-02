@@ -1,0 +1,1057 @@
+{
+  "baseline_source_zip_sha256": "c013c216393de628334c1d38d4c24d6abdd1b8bf159d8ffb262711040febd5e8",
+  "agent2_source_zip_sha256": "8c7429875a68c1a57cf12e4f8871ae70d354a7c49d15bea4fc57b4ad0e80d0b0",
+  "engine_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "scope": "Same-engine paired local comparisons at real 100k fuel. Identical v108 source from the user ZIP, locally compiled. Provisional reserved panel is separate from development and RL training families, with incomplete prior-exposure audit.",
+  "decision": "Economy package failed to replicate the development gain. CLFS fast decay showed a development win gain with higher fuel-outs vs nnfinal. No candidate promoted.",
+  "bayesian_method": "Dirichlet(1,...,1) weights on observed map family averages of paired cell effects, equal family weighting. This characterizes these local panels and is not a ladder Elo model.",
+  "experiments": [
+    {
+      "run": "dev-cashout",
+      "games": 150,
+      "map_panel": "development",
+      "bayesian_bootstrap_of_candidate_minus_v108": {
+        "families": 13,
+        "mean_family_delta": 0.019230769230769232,
+        "central_95": [
+          -0.0793391332878995,
+          0.15481593323583093
+        ],
+        "probability_positive": 0.587
+      },
+      "matchups": [
+        {
+          "arm": "v108",
+          "opponent": "nnfinal",
+          "games": 30,
+          "wins": 14,
+          "draws": 0,
+          "fuel_outs": 96,
+          "fuel_outs_per_1000_rounds": 2.5244556642473968,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "v108",
+          "opponent": "v92",
+          "games": 30,
+          "wins": 15,
+          "draws": 0,
+          "fuel_outs": 120,
+          "fuel_outs_per_1000_rounds": 3.1254883575558683,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "nnfinal",
+          "games": 30,
+          "wins": 15,
+          "draws": 0,
+          "fuel_outs": 106,
+          "fuel_outs_per_1000_rounds": 2.7963173028728203,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v92",
+          "games": 30,
+          "wins": 14,
+          "draws": 0,
+          "fuel_outs": 111,
+          "fuel_outs_per_1000_rounds": 2.882967118591242,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v108",
+          "games": 30,
+          "wins": 15,
+          "draws": 0,
+          "fuel_outs": 103,
+          "fuel_outs_per_1000_rounds": 2.6573787409700724,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        }
+      ],
+      "plan": {
+        "maps": [
+          {
+            "file": "00ambush.map26a",
+            "sha256": "81ac8b6689f275d24e57d586f2451a160484c15144f86afd0c4450e02c39e579",
+            "bytes": 23272,
+            "family": "ambush",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00contest.map26a",
+            "sha256": "554240a5a793f8c1ac9c518cb6edbacab0129ec4dfd94b199331aaebd0bf418a",
+            "bytes": 806,
+            "family": "contest",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00corners.map26a",
+            "sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+            "bytes": 2642,
+            "family": "corners",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00crater.map26a",
+            "sha256": "dc977a695c82870d186f7bb1fe54b3140a559a27dd2bfc6de9f4b1faf611ebf5",
+            "bytes": 5628,
+            "family": "crater",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00dunes.map26a",
+            "sha256": "2eb504fb709dc6b7975887f1e2527811a5aa0f4d4ecb732a5c77dcaf56ebb06f",
+            "bytes": 16312,
+            "family": "dunes",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00elkring.map26a",
+            "sha256": "4621e92590befe6b0438b7ecdd8fde5aa85945b27535f4968e701cf86934746e",
+            "bytes": 524,
+            "family": "elkring",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00monolith.map26a",
+            "sha256": "ba5674bf2ab26336eb99df0c9e97c16b27bd231deffc023de1d873a05a558313",
+            "bytes": 1623,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00oasis.map26a",
+            "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+            "bytes": 1472,
+            "family": "oasis",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "01broken-curve.map26a",
+            "sha256": "1763423b171f3b61128b2a913a10f46ba550e7a2e79ae27dd89e915c952b5117",
+            "bytes": 9973,
+            "family": "broken-curve",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01hooks.map26a",
+            "sha256": "23e58fe8f41ff66761ade251d3d10a9c3eead864f9ad74f12ad9e34f4bece378",
+            "bytes": 4165,
+            "family": "hooks",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01starfish.map26a",
+            "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+            "bytes": 8223,
+            "family": "starfish",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "02geodes.map26a",
+            "sha256": "12b1d1a4ac658c95fe2625e9aa8b66143d77e1d8399fb7a75de033d7ac4a784e",
+            "bytes": 21246,
+            "family": "geodes",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03ambush-field.map26a",
+            "sha256": "8f6cb1112f89cc99ee4a9f9eadc9f84423168f7e4d518510035ab05b48540c2e",
+            "bytes": 387142,
+            "family": "ambush",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03homonoliths.map26a",
+            "sha256": "f95e09158a7125a4100eb64535309b2583fdbe567d69afe5b14db11d2488a11f",
+            "bytes": 11263,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03shrines.map26a",
+            "sha256": "77a36faca7294e02ed8f34f5de93a71d208f824dd1c01669979b51c8aeae255e",
+            "bytes": 1799,
+            "family": "shrines",
+            "previously_exposed": false,
+            "split": "development"
+          }
+        ],
+        "pairs": [
+          [
+            "v108",
+            "nnfinal"
+          ],
+          [
+            "v108",
+            "v92"
+          ],
+          [
+            "candidate",
+            "nnfinal"
+          ],
+          [
+            "candidate",
+            "v92"
+          ],
+          [
+            "candidate",
+            "v108"
+          ]
+        ],
+        "fuel": 100000,
+        "rounds": 2000,
+        "artifacts": {
+          "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+          "candidate": "2db81ff04c8e33e577075e6fc0fd2ee1306b44679c93c37b5fe5f11a46d9151c",
+          "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+          "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+        }
+      }
+    },
+    {
+      "run": "dev-combined",
+      "games": 90,
+      "map_panel": "development",
+      "bayesian_bootstrap_of_candidate_minus_v108": {
+        "families": 13,
+        "mean_family_delta": 0.0,
+        "central_95": [
+          -0.10762039234446025,
+          0.12762435997311825
+        ],
+        "probability_positive": 0.48355
+      },
+      "matchups": [
+        {
+          "arm": "candidate",
+          "opponent": "nnfinal",
+          "games": 30,
+          "wins": 11,
+          "draws": 0,
+          "fuel_outs": 99,
+          "fuel_outs_per_1000_rounds": 2.548918640576725,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v92",
+          "games": 30,
+          "wins": 17,
+          "draws": 0,
+          "fuel_outs": 105,
+          "fuel_outs_per_1000_rounds": 2.7154938319497246,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v108",
+          "games": 30,
+          "wins": 13,
+          "draws": 0,
+          "fuel_outs": 95,
+          "fuel_outs_per_1000_rounds": 2.4840497855872816,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        }
+      ],
+      "plan": {
+        "maps": [
+          {
+            "file": "00ambush.map26a",
+            "sha256": "81ac8b6689f275d24e57d586f2451a160484c15144f86afd0c4450e02c39e579",
+            "bytes": 23272,
+            "family": "ambush",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00contest.map26a",
+            "sha256": "554240a5a793f8c1ac9c518cb6edbacab0129ec4dfd94b199331aaebd0bf418a",
+            "bytes": 806,
+            "family": "contest",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00corners.map26a",
+            "sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+            "bytes": 2642,
+            "family": "corners",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00crater.map26a",
+            "sha256": "dc977a695c82870d186f7bb1fe54b3140a559a27dd2bfc6de9f4b1faf611ebf5",
+            "bytes": 5628,
+            "family": "crater",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00dunes.map26a",
+            "sha256": "2eb504fb709dc6b7975887f1e2527811a5aa0f4d4ecb732a5c77dcaf56ebb06f",
+            "bytes": 16312,
+            "family": "dunes",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00elkring.map26a",
+            "sha256": "4621e92590befe6b0438b7ecdd8fde5aa85945b27535f4968e701cf86934746e",
+            "bytes": 524,
+            "family": "elkring",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00monolith.map26a",
+            "sha256": "ba5674bf2ab26336eb99df0c9e97c16b27bd231deffc023de1d873a05a558313",
+            "bytes": 1623,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00oasis.map26a",
+            "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+            "bytes": 1472,
+            "family": "oasis",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "01broken-curve.map26a",
+            "sha256": "1763423b171f3b61128b2a913a10f46ba550e7a2e79ae27dd89e915c952b5117",
+            "bytes": 9973,
+            "family": "broken-curve",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01hooks.map26a",
+            "sha256": "23e58fe8f41ff66761ade251d3d10a9c3eead864f9ad74f12ad9e34f4bece378",
+            "bytes": 4165,
+            "family": "hooks",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01starfish.map26a",
+            "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+            "bytes": 8223,
+            "family": "starfish",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "02geodes.map26a",
+            "sha256": "12b1d1a4ac658c95fe2625e9aa8b66143d77e1d8399fb7a75de033d7ac4a784e",
+            "bytes": 21246,
+            "family": "geodes",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03ambush-field.map26a",
+            "sha256": "8f6cb1112f89cc99ee4a9f9eadc9f84423168f7e4d518510035ab05b48540c2e",
+            "bytes": 387142,
+            "family": "ambush",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03homonoliths.map26a",
+            "sha256": "f95e09158a7125a4100eb64535309b2583fdbe567d69afe5b14db11d2488a11f",
+            "bytes": 11263,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03shrines.map26a",
+            "sha256": "77a36faca7294e02ed8f34f5de93a71d208f824dd1c01669979b51c8aeae255e",
+            "bytes": 1799,
+            "family": "shrines",
+            "previously_exposed": false,
+            "split": "development"
+          }
+        ],
+        "pairs": [
+          [
+            "candidate",
+            "nnfinal"
+          ],
+          [
+            "candidate",
+            "v92"
+          ],
+          [
+            "candidate",
+            "v108"
+          ]
+        ],
+        "fuel": 100000,
+        "rounds": 2000,
+        "artifacts": {
+          "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+          "candidate": "e687a03fdb06a92c223feeb6cf0b09ff57610936857954fd5303fbcc50e4ffa0",
+          "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+          "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+        }
+      }
+    },
+    {
+      "run": "dev-responsive",
+      "games": 90,
+      "map_panel": "development",
+      "bayesian_bootstrap_of_candidate_minus_v108": {
+        "families": 13,
+        "mean_family_delta": 0.04807692307692308,
+        "central_95": [
+          -0.10685501150507011,
+          0.19078737392221215
+        ],
+        "probability_positive": 0.736
+      },
+      "matchups": [
+        {
+          "arm": "candidate",
+          "opponent": "nnfinal",
+          "games": 30,
+          "wins": 16,
+          "draws": 0,
+          "fuel_outs": 134,
+          "fuel_outs_per_1000_rounds": 3.6369558137010096,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v92",
+          "games": 30,
+          "wins": 16,
+          "draws": 0,
+          "fuel_outs": 121,
+          "fuel_outs_per_1000_rounds": 3.1707764471580933,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v108",
+          "games": 30,
+          "wins": 17,
+          "draws": 0,
+          "fuel_outs": 124,
+          "fuel_outs_per_1000_rounds": 3.1429802549869463,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        }
+      ],
+      "plan": {
+        "maps": [
+          {
+            "file": "00ambush.map26a",
+            "sha256": "81ac8b6689f275d24e57d586f2451a160484c15144f86afd0c4450e02c39e579",
+            "bytes": 23272,
+            "family": "ambush",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00contest.map26a",
+            "sha256": "554240a5a793f8c1ac9c518cb6edbacab0129ec4dfd94b199331aaebd0bf418a",
+            "bytes": 806,
+            "family": "contest",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00corners.map26a",
+            "sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+            "bytes": 2642,
+            "family": "corners",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00crater.map26a",
+            "sha256": "dc977a695c82870d186f7bb1fe54b3140a559a27dd2bfc6de9f4b1faf611ebf5",
+            "bytes": 5628,
+            "family": "crater",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00dunes.map26a",
+            "sha256": "2eb504fb709dc6b7975887f1e2527811a5aa0f4d4ecb732a5c77dcaf56ebb06f",
+            "bytes": 16312,
+            "family": "dunes",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00elkring.map26a",
+            "sha256": "4621e92590befe6b0438b7ecdd8fde5aa85945b27535f4968e701cf86934746e",
+            "bytes": 524,
+            "family": "elkring",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00monolith.map26a",
+            "sha256": "ba5674bf2ab26336eb99df0c9e97c16b27bd231deffc023de1d873a05a558313",
+            "bytes": 1623,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00oasis.map26a",
+            "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+            "bytes": 1472,
+            "family": "oasis",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "01broken-curve.map26a",
+            "sha256": "1763423b171f3b61128b2a913a10f46ba550e7a2e79ae27dd89e915c952b5117",
+            "bytes": 9973,
+            "family": "broken-curve",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01hooks.map26a",
+            "sha256": "23e58fe8f41ff66761ade251d3d10a9c3eead864f9ad74f12ad9e34f4bece378",
+            "bytes": 4165,
+            "family": "hooks",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01starfish.map26a",
+            "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+            "bytes": 8223,
+            "family": "starfish",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "02geodes.map26a",
+            "sha256": "12b1d1a4ac658c95fe2625e9aa8b66143d77e1d8399fb7a75de033d7ac4a784e",
+            "bytes": 21246,
+            "family": "geodes",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03ambush-field.map26a",
+            "sha256": "8f6cb1112f89cc99ee4a9f9eadc9f84423168f7e4d518510035ab05b48540c2e",
+            "bytes": 387142,
+            "family": "ambush",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03homonoliths.map26a",
+            "sha256": "f95e09158a7125a4100eb64535309b2583fdbe567d69afe5b14db11d2488a11f",
+            "bytes": 11263,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03shrines.map26a",
+            "sha256": "77a36faca7294e02ed8f34f5de93a71d208f824dd1c01669979b51c8aeae255e",
+            "bytes": 1799,
+            "family": "shrines",
+            "previously_exposed": false,
+            "split": "development"
+          }
+        ],
+        "pairs": [
+          [
+            "candidate",
+            "nnfinal"
+          ],
+          [
+            "candidate",
+            "v92"
+          ],
+          [
+            "candidate",
+            "v108"
+          ]
+        ],
+        "fuel": 100000,
+        "rounds": 2000,
+        "artifacts": {
+          "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+          "candidate": "810aaac107f58d48b25fe190cd7afaed009aa80b4f1adca92b935d566218ab02",
+          "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+          "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+        }
+      }
+    },
+    {
+      "run": "dev-economy",
+      "games": 90,
+      "map_panel": "development",
+      "bayesian_bootstrap_of_candidate_minus_v108": {
+        "families": 13,
+        "mean_family_delta": 0.0673076923076923,
+        "central_95": [
+          -0.010327696173377804,
+          0.1410867156736174
+        ],
+        "probability_positive": 0.9574
+      },
+      "matchups": [
+        {
+          "arm": "candidate",
+          "opponent": "nnfinal",
+          "games": 30,
+          "wins": 16,
+          "draws": 0,
+          "fuel_outs": 107,
+          "fuel_outs_per_1000_rounds": 2.8013404544978533,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v92",
+          "games": 30,
+          "wins": 17,
+          "draws": 0,
+          "fuel_outs": 103,
+          "fuel_outs_per_1000_rounds": 2.720621252542328,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v108",
+          "games": 30,
+          "wins": 18,
+          "draws": 0,
+          "fuel_outs": 99,
+          "fuel_outs_per_1000_rounds": 2.5712949976624593,
+          "faults": 0,
+          "avg_gems_by_100": null,
+          "avg_gems_by_400": null
+        }
+      ],
+      "plan": {
+        "maps": [
+          {
+            "file": "00ambush.map26a",
+            "sha256": "81ac8b6689f275d24e57d586f2451a160484c15144f86afd0c4450e02c39e579",
+            "bytes": 23272,
+            "family": "ambush",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00contest.map26a",
+            "sha256": "554240a5a793f8c1ac9c518cb6edbacab0129ec4dfd94b199331aaebd0bf418a",
+            "bytes": 806,
+            "family": "contest",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00corners.map26a",
+            "sha256": "97906cc38f503e027c041b681a877465519b3fcb19a410c316cf6efc40c909ea",
+            "bytes": 2642,
+            "family": "corners",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00crater.map26a",
+            "sha256": "dc977a695c82870d186f7bb1fe54b3140a559a27dd2bfc6de9f4b1faf611ebf5",
+            "bytes": 5628,
+            "family": "crater",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00dunes.map26a",
+            "sha256": "2eb504fb709dc6b7975887f1e2527811a5aa0f4d4ecb732a5c77dcaf56ebb06f",
+            "bytes": 16312,
+            "family": "dunes",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "00elkring.map26a",
+            "sha256": "4621e92590befe6b0438b7ecdd8fde5aa85945b27535f4968e701cf86934746e",
+            "bytes": 524,
+            "family": "elkring",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00monolith.map26a",
+            "sha256": "ba5674bf2ab26336eb99df0c9e97c16b27bd231deffc023de1d873a05a558313",
+            "bytes": 1623,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "00oasis.map26a",
+            "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+            "bytes": 1472,
+            "family": "oasis",
+            "previously_exposed": true,
+            "split": "development"
+          },
+          {
+            "file": "01broken-curve.map26a",
+            "sha256": "1763423b171f3b61128b2a913a10f46ba550e7a2e79ae27dd89e915c952b5117",
+            "bytes": 9973,
+            "family": "broken-curve",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01hooks.map26a",
+            "sha256": "23e58fe8f41ff66761ade251d3d10a9c3eead864f9ad74f12ad9e34f4bece378",
+            "bytes": 4165,
+            "family": "hooks",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "01starfish.map26a",
+            "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+            "bytes": 8223,
+            "family": "starfish",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "02geodes.map26a",
+            "sha256": "12b1d1a4ac658c95fe2625e9aa8b66143d77e1d8399fb7a75de033d7ac4a784e",
+            "bytes": 21246,
+            "family": "geodes",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03ambush-field.map26a",
+            "sha256": "8f6cb1112f89cc99ee4a9f9eadc9f84423168f7e4d518510035ab05b48540c2e",
+            "bytes": 387142,
+            "family": "ambush",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03homonoliths.map26a",
+            "sha256": "f95e09158a7125a4100eb64535309b2583fdbe567d69afe5b14db11d2488a11f",
+            "bytes": 11263,
+            "family": "monoliths",
+            "previously_exposed": false,
+            "split": "development"
+          },
+          {
+            "file": "03shrines.map26a",
+            "sha256": "77a36faca7294e02ed8f34f5de93a71d208f824dd1c01669979b51c8aeae255e",
+            "bytes": 1799,
+            "family": "shrines",
+            "previously_exposed": false,
+            "split": "development"
+          }
+        ],
+        "pairs": [
+          [
+            "candidate",
+            "nnfinal"
+          ],
+          [
+            "candidate",
+            "v92"
+          ],
+          [
+            "candidate",
+            "v108"
+          ]
+        ],
+        "fuel": 100000,
+        "rounds": 2000,
+        "artifacts": {
+          "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+          "candidate": "fb916cb4f5936209e4286f34ff4ae1ca861b0e2fbe04eefffd2916b244f05e38",
+          "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+          "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+        }
+      }
+    },
+    {
+      "run": "secondary-economy",
+      "games": 140,
+      "map_panel": "provisional reserved",
+      "bayesian_bootstrap_of_candidate_minus_v108": {
+        "families": 13,
+        "mean_family_delta": -0.07692307692307693,
+        "central_95": [
+          -0.17036024761583637,
+          -0.01717547964377243
+        ],
+        "probability_positive": 0.0
+      },
+      "matchups": [
+        {
+          "arm": "v108",
+          "opponent": "nnfinal",
+          "games": 28,
+          "wins": 13,
+          "draws": 0,
+          "fuel_outs": 204,
+          "fuel_outs_per_1000_rounds": 6.1707855652016095,
+          "faults": 0,
+          "avg_gems_by_100": 17.892857142857142,
+          "avg_gems_by_400": 136.39285714285714
+        },
+        {
+          "arm": "v108",
+          "opponent": "v92",
+          "games": 28,
+          "wins": 18,
+          "draws": 0,
+          "fuel_outs": 193,
+          "fuel_outs_per_1000_rounds": 6.156496219975119,
+          "faults": 0,
+          "avg_gems_by_100": 12.142857142857142,
+          "avg_gems_by_400": 129.42857142857142
+        },
+        {
+          "arm": "candidate",
+          "opponent": "nnfinal",
+          "games": 28,
+          "wins": 12,
+          "draws": 0,
+          "fuel_outs": 200,
+          "fuel_outs_per_1000_rounds": 6.060055146501833,
+          "faults": 0,
+          "avg_gems_by_100": 17.892857142857142,
+          "avg_gems_by_400": 136.96428571428572
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v92",
+          "games": 28,
+          "wins": 15,
+          "draws": 0,
+          "fuel_outs": 218,
+          "fuel_outs_per_1000_rounds": 6.644315757391039,
+          "faults": 0,
+          "avg_gems_by_100": 12.142857142857142,
+          "avg_gems_by_400": 133.25
+        },
+        {
+          "arm": "candidate",
+          "opponent": "v108",
+          "games": 28,
+          "wins": 13,
+          "draws": 0,
+          "fuel_outs": 191,
+          "fuel_outs_per_1000_rounds": 5.501152073732719,
+          "faults": 0,
+          "avg_gems_by_100": 16.321428571428573,
+          "avg_gems_by_400": 125.03571428571429
+        }
+      ],
+      "plan": {
+        "maps": [
+          {
+            "file": "00expanse.map26a",
+            "sha256": "af4236f408f8450f7da871731f08ef80295f07fac86b541f6547639a78dc2205",
+            "bytes": 1358,
+            "family": "expanse",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "00fragment.map26a",
+            "sha256": "46512bf4fe1fc57d1651b15d44c283cac69cfce1914a5000d19fab979f5b8bbb",
+            "bytes": 1071,
+            "family": "fracture",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "00interlock.map26a",
+            "sha256": "140e5bc3ac11c7f74dfc4ed99cc53739a34be8d3f71a7f4d0520dc4a3c197e19",
+            "bytes": 1614,
+            "family": "interlock",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "00lost-world.map26a",
+            "sha256": "566697c98eace1c84152f571e9e1fa0b54ec64e038e4695305c874bd3dc2bc6e",
+            "bytes": 4210,
+            "family": "lost-world",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "01corridors.map26a",
+            "sha256": "794132d979b297de5a534da393af8932cd2d5cc9d831e79d2cefdb4617d4d5e8",
+            "bytes": 69117,
+            "family": "corridors",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "01fracture.map26a",
+            "sha256": "f82a1b99a7a70f8ab21f275dc8e22fbad6a71030f09fdd224d61977fe55dd914",
+            "bytes": 57292,
+            "family": "fracture",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "01shortcut.map26a",
+            "sha256": "f77db387292e66a8aad7e912c179787db0c41b6632ee841a21593dfc279ecb3a",
+            "bytes": 4346,
+            "family": "shortcut",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "01the-farm.map26a",
+            "sha256": "5cca9ed6eaaf6ef15a170a4ea78488237fda7b256e182a2e3360a14b485e09c3",
+            "bytes": 3244,
+            "family": "the-farm",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "02cuts.map26a",
+            "sha256": "b60c732505e53619dbd70697d9dad545525beae940954d5e84ddaf0874d413c0",
+            "bytes": 9877,
+            "family": "cuts",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "02guardians.map26a",
+            "sha256": "b28e0b473ebcdda91780d80477fd1729d66122ff3b82464d10c87d5e9159dc09",
+            "bytes": 13513,
+            "family": "guardians",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "02treasure-box.map26a",
+            "sha256": "c5df4adcd74d20398b403f558f2939a062883563d07dc0205008df1f1d0b8bc5",
+            "bytes": 1118,
+            "family": "treasure-box",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "03membrane.map26a",
+            "sha256": "268c6be6fa79f1e55e05945ed7fd3687b8ebcedbc20a7ff4e74c57afd3fb432c",
+            "bytes": 2684,
+            "family": "membrane",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "03reef.map26a",
+            "sha256": "5229b404c5f9f08c1566dd54f7e77249061e8ce31af52891abc41d528323da6b",
+            "bytes": 59602,
+            "family": "reef",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          },
+          {
+            "file": "03riverbed.map26a",
+            "sha256": "66b7dcc7ff2b90f13458f282739d5c68da5e3a879b6dbaa57d2cfdf0f6793ba1",
+            "bytes": 8719,
+            "family": "riverbed",
+            "previously_exposed": false,
+            "split": "confirmation_reserved"
+          }
+        ],
+        "pairs": [
+          [
+            "v108",
+            "nnfinal"
+          ],
+          [
+            "v108",
+            "v92"
+          ],
+          [
+            "candidate",
+            "nnfinal"
+          ],
+          [
+            "candidate",
+            "v92"
+          ],
+          [
+            "candidate",
+            "v108"
+          ]
+        ],
+        "fuel": 100000,
+        "rounds": 2000,
+        "provisional_reserved": true,
+        "artifacts": {
+          "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+          "candidate": "fb916cb4f5936209e4286f34ff4ae1ca861b0e2fbe04eefffd2916b244f05e38",
+          "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+          "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+        }
+      }
+    }
+  ]
+}

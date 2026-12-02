@@ -1,0 +1,921 @@
+{
+  "scope": "Local macOS rebuild of frozen RL160 and exact v109 versus exact user-supplied nnfinal, on the same 37 layouts as R1. The binaries differ from Windows builds. Prior v109 outcomes reused with matching seeds and identities.",
+  "source_zip_sha256": "c013c216393de628334c1d38d4c24d6abdd1b8bf159d8ffb262711040febd5e8",
+  "candidate_header_sha256": "dc57ac511966a3aa7c011328144589da1e9193408a1db55f321cb122021b2375",
+  "nnfinal_source_zip_sha256": "8c7429875a68c1a57cf12e4f8871ae70d354a7c49d15bea4fc57b4ad0e80d0b0",
+  "r1_map_hashes_match": true,
+  "plan": {
+    "maps": [
+      {
+        "file": "04atoll.map26a",
+        "sha256": "8e034406df08aef49f69d509822d38cfb3673aacc86e57409a43690d31c3d77c",
+        "family": "atoll",
+        "width": 81,
+        "height": 75,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04barbell.map26a",
+        "sha256": "1d355524c47c292315fb6b0e7ed106b7b071c72265c905ad1e5383c07313ed55",
+        "family": "barbell",
+        "width": 81,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04bowls.map26a",
+        "sha256": "aefe9f7b46ad16eb50c5c021e21cfc5ae6a2347a6f0654ea878776b14977c6dd",
+        "family": "bowls",
+        "width": 45,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04braided-river.map26a",
+        "sha256": "ec74a61178cf4ad301db9c2ca467e7a3978f8e9d97a2a4b9faecbf7afb0b5f0b",
+        "family": "braided-river",
+        "width": 80,
+        "height": 30,
+        "closest_checked_layout": "00rushbait-v2.map26a",
+        "similarity": 0.039312039312039304
+      },
+      {
+        "file": "04bridges.map26a",
+        "sha256": "3a8f8d711141ed4bd0dde55615a9b192488cca8f3be5ec32cd532b7a827395a2",
+        "family": "bridges",
+        "width": 91,
+        "height": 30,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04bullseye.map26a",
+        "sha256": "9c13f2827a01ae3417730f1bf556274a4806e37e4b7352c1623b4b04c7bcb99a",
+        "family": "bullseye",
+        "width": 50,
+        "height": 50,
+        "closest_checked_layout": "00monolith.map26a",
+        "similarity": 0.10377358490566035
+      },
+      {
+        "file": "04butterfly.map26a",
+        "sha256": "8c879eeab013f12d9504cef7f7f8ab9822bed7156799f39021a07e60c8d1f2a9",
+        "family": "butterfly",
+        "width": 71,
+        "height": 70,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04canyons.map26a",
+        "sha256": "c03e5ba9aa9779ebaf23dda15532bc3620358eb1b5257b67832ca74e4a694a78",
+        "family": "canyons",
+        "width": 61,
+        "height": 71,
+        "closest_checked_layout": "01fracture.map26a",
+        "similarity": 0.08894090111176123
+      },
+      {
+        "file": "04compass.map26a",
+        "sha256": "42f39a3586d7e0edddc8eeb8e1b28a555a7ed6a04960ea538725d907162cc40c",
+        "family": "compass",
+        "width": 35,
+        "height": 37,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04courtyard.map26a",
+        "sha256": "c44f4921c99a5cc7433d88c9d29dd3650239172fa72efca1f1fdd8c7603412b4",
+        "family": "courtyard",
+        "width": 35,
+        "height": 33,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04crossroads.map26a",
+        "sha256": "bc1285df81a12e256c951581699820344ff7ac4ea923301c368e6fc31939e414",
+        "family": "crossroads",
+        "width": 50,
+        "height": 50,
+        "closest_checked_layout": "04bullseye.map26a",
+        "similarity": 0.09662921348314601
+      },
+      {
+        "file": "04duel-ring.map26a",
+        "sha256": "3e65602c5f2b2865f989cb4397eba0cd2231eb7d6e6d7f046775e5f98277bfdb",
+        "family": "duel-ring",
+        "width": 30,
+        "height": 31,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04fault-lines.map26a",
+        "sha256": "c10fbe1c6c6d17452e2aa77a234b064ba6d49a4d97aa1de5ea81f8da50982c57",
+        "family": "fault-lines",
+        "width": 47,
+        "height": 47,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04gap.map26a",
+        "sha256": "4a39a4085a0548e02fb1bc31a48d19876adb57e09baa9156f80dc510237c0286",
+        "family": "gap",
+        "width": 100,
+        "height": 90,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04gem-caverns.map26a",
+        "sha256": "47e454737291b7bc1fe7c8534e5dc93021e5f93291f94e41b5a3f0fe56e15f8f",
+        "family": "gem-caverns",
+        "width": 65,
+        "height": 65,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04gem-rush.map26a",
+        "sha256": "393eeeaa70e00e0a71ff2f624ccfbdeac8beadb7d9acb10ab0c3e4fa01dc6af2",
+        "family": "gem-rush",
+        "width": 80,
+        "height": 81,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04hollows.map26a",
+        "sha256": "91696b389e024356aad7505ccdf61bc87184d5e045715b4d6214dc315dfbee0a",
+        "family": "hollows",
+        "width": 57,
+        "height": 57,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04horseshoes.map26a",
+        "sha256": "7c5fd7360888e596a55575260f127de8dd9ed7ccfb4d9efb63fd055fad925946",
+        "family": "horseshoes",
+        "width": 30,
+        "height": 30,
+        "closest_checked_layout": "00reverse-spiral.map26a",
+        "similarity": 0.08860759493670889
+      },
+      {
+        "file": "04hourglass.map26a",
+        "sha256": "ceb936f2279c49beff0def19221446d13ec44a9204c69990b4ed9ba6356e1af4",
+        "family": "hourglass",
+        "width": 31,
+        "height": 33,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04keyhole.map26a",
+        "sha256": "32b77510f3ce76cf2882b11a954c1c9b1fae2696bb0a2ab9116ea0e7667c4d8c",
+        "family": "keyhole",
+        "width": 90,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04lines.map26a",
+        "sha256": "64437e6228f0abf1b8d415f35e9ac53b64ad87a3b7dd0efb6230a2ea8d140f31",
+        "family": "lines",
+        "width": 45,
+        "height": 31,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04mesas.map26a",
+        "sha256": "7aa976f0e4309253c1082a467cf8d66787add58f951beb01d87dc627818d88ba",
+        "family": "mesas",
+        "width": 80,
+        "height": 75,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04mountain-pass.map26a",
+        "sha256": "4ec2b90249aab082102292e1e8dccbdf0503975881014d93c519ca3e814f3e4e",
+        "family": "mountain-pass",
+        "width": 90,
+        "height": 80,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04orchard.map26a",
+        "sha256": "ace92afa9ef7dceb79159eaa055b0df8538246a4b7eb4c27a1d31c45602e828a",
+        "family": "orchard",
+        "width": 90,
+        "height": 80,
+        "closest_checked_layout": "04mountain-pass.map26a",
+        "similarity": 0.11711409395973149
+      },
+      {
+        "file": "04passageway.map26a",
+        "sha256": "11bbf9f130a53805757e448b3f4bf231349442acc01e57dc6ae057f553714e5e",
+        "family": "passageway",
+        "width": 80,
+        "height": 30,
+        "closest_checked_layout": "00rushbait-v2.map26a",
+        "similarity": 0.005390835579514808
+      },
+      {
+        "file": "04plaza.map26a",
+        "sha256": "eeed7fae957c82aba9882950cbd35dd691bcf36c534b2f263db40fd8daa76778",
+        "family": "plaza",
+        "width": 28,
+        "height": 28,
+        "closest_checked_layout": "04pinwheel.map26a",
+        "similarity": 0.08026755852842804
+      },
+      {
+        "file": "04restricted-area.map26a",
+        "sha256": "9f70706cd0e8e023625c8ed2af694ab0018024d5b78513d02259dc0d969224ca",
+        "family": "restricted-area",
+        "width": 30,
+        "height": 30,
+        "closest_checked_layout": "00gemfight.map26a",
+        "similarity": 0.11206896551724133
+      },
+      {
+        "file": "04sanctum.map26a",
+        "sha256": "d51a23a81821df2825bda3e5bd4c5a50f7054e0da372addf0a0218a941678037",
+        "family": "sanctum",
+        "width": 69,
+        "height": 69,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04spiral-moat.map26a",
+        "sha256": "c8ae05a38bd3a89d618a89dfc44a7344e4d9cdaadf2042d701670228171f4199",
+        "family": "spiral-moat",
+        "width": 31,
+        "height": 31,
+        "closest_checked_layout": "00vault.map26a",
+        "similarity": 0.07166123778501632
+      },
+      {
+        "file": "04standing-stones.map26a",
+        "sha256": "c6774eca6aedf4711d0264086c17f32a611391370444c3f06f65f77ae8bd3d7d",
+        "family": "standing-stones",
+        "width": 44,
+        "height": 41,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04sunburst.map26a",
+        "sha256": "cd24d48698cc349963d50ee19199f99a12cdc1c52d17f0b922e4bc2c38e9f98f",
+        "family": "sunburst",
+        "width": 81,
+        "height": 70,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04terraces.map26a",
+        "sha256": "44cd97eb2c945f377a61f1f18601374353a24cd4f99d624519c4b9b97c56dbe1",
+        "family": "terraces",
+        "width": 91,
+        "height": 90,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04tidepools.map26a",
+        "sha256": "d756bad723a8d708568333a4ea744676ab1f60aed4227b624e7ed3eb7ebc1438",
+        "family": "tidepools",
+        "width": 41,
+        "height": 41,
+        "closest_checked_layout": "02guardians.map26a",
+        "similarity": 0.062416998671978696
+      },
+      {
+        "file": "04two-kingdoms.map26a",
+        "sha256": "b4bd13ab5576155ca612250773c7671d738fa12de653d73f8e250fd4fab8578f",
+        "family": "two-kingdoms",
+        "width": 85,
+        "height": 85,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04waves.map26a",
+        "sha256": "711558da689331104be480cc19a3854153e2ed7461c2a7fe84cf878a65bee416",
+        "family": "waves",
+        "width": 85,
+        "height": 85,
+        "closest_checked_layout": "04two-kingdoms.map26a",
+        "similarity": 0.026404494382022525
+      },
+      {
+        "file": "04wheel.map26a",
+        "sha256": "4bfdb61015da54523e8a6b9e6ca1a7c6da6c6c355ef2c2e726d4048f4cb35d92",
+        "family": "wheel",
+        "width": 53,
+        "height": 53,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      },
+      {
+        "file": "04wilds.map26a",
+        "sha256": "4f712bc414f1d987818e870c4134c79f3314012dfef0b723576311f14d80f7ea",
+        "family": "wilds",
+        "width": 95,
+        "height": 95,
+        "closest_checked_layout": "00ambush.map26a",
+        "similarity": 0.0
+      }
+    ],
+    "pairs": [
+      [
+        "candidate",
+        "nnfinal"
+      ]
+    ],
+    "fuel": 100000,
+    "rounds": 2000,
+    "provisional_reserved": false,
+    "panel": "reused",
+    "baseline_reference": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/final-v108-learning01/games.jsonl",
+    "artifacts": {
+      "v108": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+      "candidate": "0ebe6c3693b56ebac2d20d0741794345172db9f71b3111213cbdb7bfc8f8fcfc",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    "custom_opponents": true,
+    "territory_metrics": false,
+    "economy_metrics": false
+  },
+  "candidate": {
+    "run": "rl160-clfs-nnfinal-04",
+    "games": 74,
+    "map_panel": "reused",
+    "bayesian_bootstrap_of_candidate_minus_v108": {
+      "families": 37,
+      "mean_family_delta": 0.02702702702702703,
+      "central_95": [
+        -0.050898302761124586,
+        0.11885152316121424
+      ],
+      "probability_positive": 0.74465
+    },
+    "primary_opponents_bayesian_bootstrap": {
+      "families": 37,
+      "mean_family_delta": 0.02702702702702703,
+      "central_95": [
+        -0.050898302761124586,
+        0.11885152316121424
+      ],
+      "probability_positive": 0.74465
+    },
+    "matchups": [
+      {
+        "arm": "candidate",
+        "opponent": "nnfinal",
+        "games": 74,
+        "wins": 39,
+        "draws": 0,
+        "fuel_outs": 855,
+        "fuel_outs_per_1000_rounds": 10.493501392996968,
+        "faults": 0,
+        "avg_gems_by_100": 10.554054054054054,
+        "avg_gems_by_400": 170.3783783783784
+      }
+    ]
+  },
+  "v109_wins": 37,
+  "paired_scores": [
+    {
+      "map": "04atoll.map26a",
+      "side": "A",
+      "seed": "17687404354340419979",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04atoll.map26a",
+      "side": "B",
+      "seed": "17687404354340419979",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04barbell.map26a",
+      "side": "A",
+      "seed": "6381055352204784434",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04barbell.map26a",
+      "side": "B",
+      "seed": "6381055352204784434",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04bowls.map26a",
+      "side": "A",
+      "seed": "5385433818190585806",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04bowls.map26a",
+      "side": "B",
+      "seed": "5385433818190585806",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04braided-river.map26a",
+      "side": "A",
+      "seed": "9617506563573910564",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04braided-river.map26a",
+      "side": "B",
+      "seed": "9617506563573910564",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04bridges.map26a",
+      "side": "A",
+      "seed": "16766458415792364299",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04bridges.map26a",
+      "side": "B",
+      "seed": "16766458415792364299",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04bullseye.map26a",
+      "side": "A",
+      "seed": "17218304151517083800",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04bullseye.map26a",
+      "side": "B",
+      "seed": "17218304151517083800",
+      "v109": 1,
+      "rl160": 0
+    },
+    {
+      "map": "04butterfly.map26a",
+      "side": "A",
+      "seed": "12033027035720531272",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04butterfly.map26a",
+      "side": "B",
+      "seed": "12033027035720531272",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04canyons.map26a",
+      "side": "A",
+      "seed": "14779606166889366219",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04canyons.map26a",
+      "side": "B",
+      "seed": "14779606166889366219",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04compass.map26a",
+      "side": "A",
+      "seed": "15691243560895054907",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04compass.map26a",
+      "side": "B",
+      "seed": "15691243560895054907",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04courtyard.map26a",
+      "side": "A",
+      "seed": "7753859010565253122",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04courtyard.map26a",
+      "side": "B",
+      "seed": "7753859010565253122",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04crossroads.map26a",
+      "side": "A",
+      "seed": "15746939606098230406",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04crossroads.map26a",
+      "side": "B",
+      "seed": "15746939606098230406",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04duel-ring.map26a",
+      "side": "A",
+      "seed": "6343755088912440033",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04duel-ring.map26a",
+      "side": "B",
+      "seed": "6343755088912440033",
+      "v109": 1,
+      "rl160": 0
+    },
+    {
+      "map": "04fault-lines.map26a",
+      "side": "A",
+      "seed": "15513167034481825133",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04fault-lines.map26a",
+      "side": "B",
+      "seed": "15513167034481825133",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04gap.map26a",
+      "side": "A",
+      "seed": "3301030566924198202",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04gap.map26a",
+      "side": "B",
+      "seed": "3301030566924198202",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04gem-caverns.map26a",
+      "side": "A",
+      "seed": "15996011473248372565",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04gem-caverns.map26a",
+      "side": "B",
+      "seed": "15996011473248372565",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04gem-rush.map26a",
+      "side": "A",
+      "seed": "3124679235852486382",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04gem-rush.map26a",
+      "side": "B",
+      "seed": "3124679235852486382",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04hollows.map26a",
+      "side": "A",
+      "seed": "14511327703556597865",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04hollows.map26a",
+      "side": "B",
+      "seed": "14511327703556597865",
+      "v109": 1,
+      "rl160": 0
+    },
+    {
+      "map": "04horseshoes.map26a",
+      "side": "A",
+      "seed": "5476615885325441424",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04horseshoes.map26a",
+      "side": "B",
+      "seed": "5476615885325441424",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04hourglass.map26a",
+      "side": "A",
+      "seed": "14426387278717380560",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04hourglass.map26a",
+      "side": "B",
+      "seed": "14426387278717380560",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04keyhole.map26a",
+      "side": "A",
+      "seed": "5074544660266003123",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04keyhole.map26a",
+      "side": "B",
+      "seed": "5074544660266003123",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04lines.map26a",
+      "side": "A",
+      "seed": "8710635734574339532",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04lines.map26a",
+      "side": "B",
+      "seed": "8710635734574339532",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04mesas.map26a",
+      "side": "A",
+      "seed": "1620990689616722015",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04mesas.map26a",
+      "side": "B",
+      "seed": "1620990689616722015",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04mountain-pass.map26a",
+      "side": "A",
+      "seed": "11029207826445454512",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04mountain-pass.map26a",
+      "side": "B",
+      "seed": "11029207826445454512",
+      "v109": 1,
+      "rl160": 0
+    },
+    {
+      "map": "04orchard.map26a",
+      "side": "A",
+      "seed": "13300586372328090583",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04orchard.map26a",
+      "side": "B",
+      "seed": "13300586372328090583",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04passageway.map26a",
+      "side": "A",
+      "seed": "15374807750533122774",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04passageway.map26a",
+      "side": "B",
+      "seed": "15374807750533122774",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04plaza.map26a",
+      "side": "A",
+      "seed": "10658902792953045718",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04plaza.map26a",
+      "side": "B",
+      "seed": "10658902792953045718",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04restricted-area.map26a",
+      "side": "A",
+      "seed": "5545214530815337040",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04restricted-area.map26a",
+      "side": "B",
+      "seed": "5545214530815337040",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04sanctum.map26a",
+      "side": "A",
+      "seed": "560916118650075274",
+      "v109": 1,
+      "rl160": 0
+    },
+    {
+      "map": "04sanctum.map26a",
+      "side": "B",
+      "seed": "560916118650075274",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04spiral-moat.map26a",
+      "side": "A",
+      "seed": "5725287712042469106",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04spiral-moat.map26a",
+      "side": "B",
+      "seed": "5725287712042469106",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04standing-stones.map26a",
+      "side": "A",
+      "seed": "16288332446449669031",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04standing-stones.map26a",
+      "side": "B",
+      "seed": "16288332446449669031",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04sunburst.map26a",
+      "side": "A",
+      "seed": "18401687273192954747",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04sunburst.map26a",
+      "side": "B",
+      "seed": "18401687273192954747",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04terraces.map26a",
+      "side": "A",
+      "seed": "3137448763139864125",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04terraces.map26a",
+      "side": "B",
+      "seed": "3137448763139864125",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04tidepools.map26a",
+      "side": "A",
+      "seed": "12837389446337128614",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04tidepools.map26a",
+      "side": "B",
+      "seed": "12837389446337128614",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04two-kingdoms.map26a",
+      "side": "A",
+      "seed": "17552555910203268182",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04two-kingdoms.map26a",
+      "side": "B",
+      "seed": "17552555910203268182",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04waves.map26a",
+      "side": "A",
+      "seed": "9159526523328124542",
+      "v109": 0,
+      "rl160": 1
+    },
+    {
+      "map": "04waves.map26a",
+      "side": "B",
+      "seed": "9159526523328124542",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04wheel.map26a",
+      "side": "A",
+      "seed": "9831959423166423931",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04wheel.map26a",
+      "side": "B",
+      "seed": "9831959423166423931",
+      "v109": 1,
+      "rl160": 1
+    },
+    {
+      "map": "04wilds.map26a",
+      "side": "A",
+      "seed": "828600167327605794",
+      "v109": 0,
+      "rl160": 0
+    },
+    {
+      "map": "04wilds.map26a",
+      "side": "B",
+      "seed": "828600167327605794",
+      "v109": 0,
+      "rl160": 0
+    }
+  ]
+}

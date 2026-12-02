@@ -1,0 +1,51 @@
+{
+  "kind": "independent Mac release logger check, NOT strength estimate",
+  "source_ref": "c3ceaa4b436d5cb5fd7de243a8cc7bf5a8c892e8",
+  "map": "00ambush100x100 (previously exposed development map)",
+  "side": "A",
+  "fuel_per_turn": 100000,
+  "candidate_wasm_sha256": "a12afa8ab3a278ab457d478cef022c194f72adc6c913d735ef930d1feb01caaa",
+  "opponent_wasm_sha256": "45508c3fdce1b98783557cf145ca6edaed70a3c2356bde66cf87c0f1203d04d4",
+  "summary_sections_equal": {
+    "championTimelines": true,
+    "champions": true,
+    "diagnostics": true,
+    "events": true,
+    "formatVersion": true,
+    "heatmaps": true,
+    "jsonFormatVersion": true,
+    "match": true,
+    "roster": true,
+    "teamTimelines": true,
+    "teams": true
+  },
+  "scores": [
+    {
+      "submittedGems": "1019",
+      "team": "teamA"
+    },
+    {
+      "submittedGems": "715",
+      "team": "teamB"
+    }
+  ],
+  "rounds": 1354,
+  "faults": {
+    "teamA": 0,
+    "teamB": 0
+  },
+  "decisions": 4638,
+  "execution_rows": 4638,
+  "missing_execution": 0,
+  "reassigned": 27,
+  "bodies": 6,
+  "body_index_gaps": 0,
+  "malformed_rows": 0,
+  "stdout_bytes": 1856584,
+  "alpha_max_deviation_from_initial02": 3.469446951953614e-18,
+  "fuel_outs": {
+    "teamA": 140,
+    "teamB": 0
+  },
+  "scope": "Current8-input gate only. Raw500 absent. Checked complete index order, exact hex probabilities/masks and execution associations; no trained improvement claimed."
+}

@@ -1,0 +1,4607 @@
+{
+  "scope": "Stock v111 cross-side replay screen. Compare each physical camp group with the same team spawn when occupied by v111 or its opponent. Fixed horizon R500.",
+  "rule": "Home is nearest spawn in Chebyshev distance with a four-tile margin. First clear by home team is observed or censored. Compare the first repeat interval only when both arms have at least two clears and all observed clears were by the home team.",
+  "limits": "Spawn distance is a geometric proxy, and a paired repeat is conditional on both teams repeating by R500. Camp clears are game outcomes and can reflect pathing, damage, combat, gold, or time spent on other camps. The clear-to-payout interval uses the next same-team native camp gem-collection event, including zero-gem awards. Payout-to-next-clear includes respawn, travel and killing time.",
+  "plan": {
+    "maps": [
+      {
+        "file": "00ambush.map26a",
+        "sha256": "81ac8b6689f275d24e57d586f2451a160484c15144f86afd0c4450e02c39e579",
+        "bytes": 23272,
+        "family": "ambush",
+        "previously_exposed": true,
+        "split": "development"
+      },
+      {
+        "file": "00crater.map26a",
+        "sha256": "dc977a695c82870d186f7bb1fe54b3140a559a27dd2bfc6de9f4b1faf611ebf5",
+        "bytes": 5628,
+        "family": "crater",
+        "previously_exposed": true,
+        "split": "development"
+      },
+      {
+        "file": "00oasis.map26a",
+        "sha256": "0fdcd925bde87ac49ca9a98ff3c87ef5513d3ddc57dab43320ef09d8ba12d26d",
+        "bytes": 1472,
+        "family": "oasis",
+        "previously_exposed": true,
+        "split": "development"
+      },
+      {
+        "file": "01starfish.map26a",
+        "sha256": "1edf115a0a788c010107148f975570961acc8e9fba4a013ad60f5ca2389cbb83",
+        "bytes": 8223,
+        "family": "starfish",
+        "previously_exposed": false,
+        "split": "development"
+      }
+    ],
+    "opponents": {
+      "cpg": "714d6f8d738c134fe8a79b832669484f0a232b7999690d365279b9fa528a3fb2",
+      "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+      "v86h": "1d21ca68da45236f9419de75d23d29867bb96123734f0268a20537b0618fb479",
+      "x3inv": "ea2994a5fc8f31aff371ff2d1a9448df62c2f8bd707cd3929ccf2daed24e30d9"
+    },
+    "stock": "272c25e2bc4db0d1bf353224c3f2866ecedae1f84513e1db539a9a9edfce2b33",
+    "engine": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+    "fuel": 100000,
+    "games": 32
+  },
+  "summary": {
+    "cpg": {
+      "physical_groups": 28,
+      "matched_first_groups": 18,
+      "matched_repeat_groups_with_payout": 5,
+      "clear_to_payout_delay_median_delta": 0,
+      "payout_to_next_clear_delay_median_delta": 13,
+      "matched_first_median_v111_minus_opponent": 0.0,
+      "v111_only_cleared": 4,
+      "opponent_only_cleared": 2,
+      "away_team_first_clears_in_either_arm": 3,
+      "matched_uncontested_repeat_groups": 5,
+      "first_repeat_interval_median_v111_minus_opponent": 14
+    },
+    "nnfinal": {
+      "physical_groups": 28,
+      "matched_first_groups": 22,
+      "matched_repeat_groups_with_payout": 7,
+      "clear_to_payout_delay_median_delta": 0,
+      "payout_to_next_clear_delay_median_delta": -2,
+      "matched_first_median_v111_minus_opponent": 0.0,
+      "v111_only_cleared": 0,
+      "opponent_only_cleared": 1,
+      "away_team_first_clears_in_either_arm": 3,
+      "matched_uncontested_repeat_groups": 8,
+      "first_repeat_interval_median_v111_minus_opponent": -1.5
+    },
+    "v86h": {
+      "physical_groups": 28,
+      "matched_first_groups": 19,
+      "matched_repeat_groups_with_payout": 6,
+      "clear_to_payout_delay_median_delta": 0.5,
+      "payout_to_next_clear_delay_median_delta": 18.5,
+      "matched_first_median_v111_minus_opponent": 0,
+      "v111_only_cleared": 2,
+      "opponent_only_cleared": 2,
+      "away_team_first_clears_in_either_arm": 4,
+      "matched_uncontested_repeat_groups": 6,
+      "first_repeat_interval_median_v111_minus_opponent": 18.5
+    },
+    "x3inv": {
+      "physical_groups": 28,
+      "matched_first_groups": 18,
+      "matched_repeat_groups_with_payout": 3,
+      "clear_to_payout_delay_median_delta": 0,
+      "payout_to_next_clear_delay_median_delta": 8,
+      "matched_first_median_v111_minus_opponent": 0.0,
+      "v111_only_cleared": 4,
+      "opponent_only_cleared": 0,
+      "away_team_first_clears_in_either_arm": 6,
+      "matched_uncontested_repeat_groups": 3,
+      "first_repeat_interval_median_v111_minus_opponent": 8
+    }
+  },
+  "by_map": {
+    "00ambush.map26a": {
+      "physical_groups": 48,
+      "matched_first_groups": 30,
+      "matched_repeat_groups_with_payout": 5,
+      "clear_to_payout_delay_median_delta": 0,
+      "payout_to_next_clear_delay_median_delta": -3,
+      "matched_first_median_v111_minus_opponent": 0.0,
+      "v111_only_cleared": 0,
+      "opponent_only_cleared": 2,
+      "away_team_first_clears_in_either_arm": 8,
+      "matched_uncontested_repeat_groups": 5,
+      "first_repeat_interval_median_v111_minus_opponent": -3
+    },
+    "00crater.map26a": {
+      "physical_groups": 16,
+      "matched_first_groups": 9,
+      "matched_repeat_groups_with_payout": 5,
+      "clear_to_payout_delay_median_delta": 1,
+      "payout_to_next_clear_delay_median_delta": -2,
+      "matched_first_median_v111_minus_opponent": 0,
+      "v111_only_cleared": 5,
+      "opponent_only_cleared": 1,
+      "away_team_first_clears_in_either_arm": 1,
+      "matched_uncontested_repeat_groups": 5,
+      "first_repeat_interval_median_v111_minus_opponent": -1
+    },
+    "00oasis.map26a": {
+      "physical_groups": 32,
+      "matched_first_groups": 27,
+      "matched_repeat_groups_with_payout": 10,
+      "clear_to_payout_delay_median_delta": 0.0,
+      "payout_to_next_clear_delay_median_delta": 34.5,
+      "matched_first_median_v111_minus_opponent": 0,
+      "v111_only_cleared": 3,
+      "opponent_only_cleared": 0,
+      "away_team_first_clears_in_either_arm": 7,
+      "matched_uncontested_repeat_groups": 10,
+      "first_repeat_interval_median_v111_minus_opponent": 34.0
+    },
+    "01starfish.map26a": {
+      "physical_groups": 16,
+      "matched_first_groups": 11,
+      "matched_repeat_groups_with_payout": 1,
+      "clear_to_payout_delay_median_delta": -7,
+      "payout_to_next_clear_delay_median_delta": 7,
+      "matched_first_median_v111_minus_opponent": -1,
+      "v111_only_cleared": 2,
+      "opponent_only_cleared": 2,
+      "away_team_first_clears_in_either_arm": 0,
+      "matched_uncontested_repeat_groups": 2,
+      "first_repeat_interval_median_v111_minus_opponent": 4.0
+    }
+  },
+  "excluded_pairs": [],
+  "groups": [
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 0,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 58,
+          "teamB": 48
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 1,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 58
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 64
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        220,
+        309,
+        391,
+        461
+      ],
+      "home_clears_opponent": [
+        54,
+        122,
+        203,
+        280,
+        350,
+        418,
+        488
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 64,
+          "teamB": 48
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        268
+      ],
+      "home_clears_opponent": [
+        54,
+        141,
+        210,
+        269,
+        365
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 42,
+          "teamB": 51
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        276,
+        366,
+        433
+      ],
+      "home_clears_opponent": [
+        150,
+        355,
+        421
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 51,
+          "teamB": 42
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        261
+      ],
+      "home_clears_opponent": [
+        276,
+        340,
+        463
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 38,
+          "teamB": 61
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        293,
+        451
+      ],
+      "home_clears_opponent": [
+        474
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 38
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        411
+      ],
+      "home_clears_opponent": [
+        306,
+        400
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 8,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 43,
+          "teamB": 61
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 9,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 43
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 10,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 71,
+          "teamB": 37
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        394
+      ],
+      "home_clears_opponent": [
+        199,
+        423
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "cpg",
+      "group": 11,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 37,
+          "teamB": 71
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        316
+      ],
+      "home_clears_opponent": [
+        399
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 0,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 58,
+          "teamB": 48
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 1,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 58
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [
+        481
+      ],
+      "first_clear_teams": [
+        null,
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 64
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        128,
+        227,
+        309,
+        435
+      ],
+      "home_clears_opponent": [
+        54,
+        123,
+        189,
+        372,
+        429
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 64,
+          "teamB": 48
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        136,
+        197
+      ],
+      "home_clears_opponent": [
+        54,
+        195,
+        255,
+        323
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 42,
+          "teamB": 51
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        353,
+        420
+      ],
+      "home_clears_opponent": [
+        225
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 51,
+          "teamB": 42
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        76,
+        134,
+        190,
+        286,
+        474
+      ],
+      "home_clears_opponent": [
+        210,
+        268,
+        327,
+        450
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 38,
+          "teamB": 61
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        289,
+        386
+      ],
+      "home_clears_opponent": [
+        462
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 38
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        371,
+        456
+      ],
+      "home_clears_opponent": [
+        340,
+        440
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 8,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 43,
+          "teamB": 61
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 9,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 43
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 10,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 71,
+          "teamB": 37
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        384,
+        482
+      ],
+      "home_clears_opponent": [
+        390,
+        491
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "nnfinal",
+      "group": 11,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 37,
+          "teamB": 71
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        364
+      ],
+      "home_clears_opponent": [
+        181,
+        319
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 0,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 58,
+          "teamB": 48
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 1,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 58
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 64
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        177,
+        390,
+        457
+      ],
+      "home_clears_opponent": [
+        54,
+        156,
+        222,
+        279
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 64,
+          "teamB": 48
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        196,
+        256,
+        353,
+        451
+      ],
+      "home_clears_opponent": [
+        54,
+        196,
+        264,
+        325,
+        481
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 42,
+          "teamB": 51
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        158,
+        351,
+        428
+      ],
+      "home_clears_opponent": [
+        70,
+        137,
+        193,
+        253,
+        312,
+        394
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 51,
+          "teamB": 42
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        163,
+        228,
+        347,
+        474
+      ],
+      "home_clears_opponent": [
+        72,
+        189,
+        253,
+        310,
+        369
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 38,
+          "teamB": 61
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        482
+      ],
+      "home_clears_opponent": [
+        419
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 38
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [
+        413
+      ],
+      "first_clear_teams": [
+        null,
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 8,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 43,
+          "teamB": 61
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 9,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 43
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 10,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 71,
+          "teamB": 37
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        287,
+        399
+      ],
+      "home_clears_opponent": [
+        341,
+        467
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "v86h",
+      "group": 11,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 37,
+          "teamB": 71
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        368
+      ],
+      "home_clears_opponent": [
+        354,
+        458
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 0,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 58,
+          "teamB": 48
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 1,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 58
+        },
+        "gems": 51,
+        "gold": 180,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 48,
+          "teamB": 64
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        212,
+        277,
+        347,
+        413,
+        479
+      ],
+      "home_clears_opponent": [
+        54,
+        112,
+        230,
+        441
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 64,
+          "teamB": 48
+        },
+        "gems": 0,
+        "gold": 80,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        54,
+        187,
+        271,
+        443
+      ],
+      "home_clears_opponent": [
+        54,
+        146,
+        256,
+        365,
+        490
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 42,
+          "teamB": 51
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        268,
+        334,
+        394,
+        459
+      ],
+      "home_clears_opponent": [
+        185,
+        248,
+        320,
+        379,
+        443
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 51,
+          "teamB": 42
+        },
+        "gems": 0,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        281
+      ],
+      "home_clears_opponent": [
+        218,
+        491
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 38,
+          "teamB": 61
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 38
+        },
+        "gems": 37,
+        "gold": 200,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        415
+      ],
+      "home_clears_opponent": [
+        275,
+        362,
+        447
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 8,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 43,
+          "teamB": 61
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 9,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 61,
+          "teamB": 43
+        },
+        "gems": 14,
+        "gold": 0,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 10,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 71,
+          "teamB": 37
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        350,
+        440
+      ],
+      "home_clears_opponent": [
+        324,
+        408
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00ambush.map26a",
+      "family": "ambush",
+      "opponent": "x3inv",
+      "group": 11,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 37,
+          "teamB": 71
+        },
+        "gems": 33,
+        "gold": 150,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        341,
+        469
+      ],
+      "home_clears_opponent": [
+        460
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "cpg",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 24,
+          "teamB": 50
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        263
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "cpg",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 50,
+          "teamB": 24
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        172,
+        289
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamB",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "cpg",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 20,
+          "teamB": 30
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        31,
+        198,
+        336,
+        461
+      ],
+      "home_clears_opponent": [
+        31,
+        252,
+        410
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        18,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "cpg",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 30,
+          "teamB": 20
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        31,
+        117,
+        255,
+        398
+      ],
+      "home_clears_opponent": [
+        26,
+        98,
+        208,
+        473
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "nnfinal",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 24,
+          "teamB": 50
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "nnfinal",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 50,
+          "teamB": 24
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        270
+      ],
+      "home_clears_opponent": [
+        167
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "nnfinal",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 20,
+          "teamB": 30
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        39,
+        104,
+        185,
+        328,
+        430
+      ],
+      "home_clears_opponent": [
+        39,
+        105,
+        175,
+        249,
+        388,
+        493
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "nnfinal",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 30,
+          "teamB": 20
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        34,
+        103,
+        187,
+        253,
+        392,
+        464
+      ],
+      "home_clears_opponent": [
+        34,
+        105,
+        183,
+        259,
+        358,
+        428
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "v86h",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 24,
+          "teamB": 50
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [
+        302
+      ],
+      "first_clear_teams": [
+        null,
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "v86h",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 50,
+          "teamB": 24
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        318,
+        403
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamB",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "v86h",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 20,
+          "teamB": 30
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        31,
+        163,
+        277,
+        435
+      ],
+      "home_clears_opponent": [
+        31,
+        97,
+        282,
+        353
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        12,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "v86h",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 30,
+          "teamB": 20
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        31,
+        101,
+        287,
+        352,
+        457
+      ],
+      "home_clears_opponent": [
+        26,
+        100,
+        166,
+        287,
+        380,
+        445
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "x3inv",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 24,
+          "teamB": 50
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        243
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "x3inv",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 50,
+          "teamB": 24
+        },
+        "gems": 11,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        201,
+        331
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamB",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "x3inv",
+      "group": 4,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 20,
+          "teamB": 30
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        31,
+        230,
+        332
+      ],
+      "home_clears_opponent": [
+        48,
+        184,
+        364,
+        447
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        7
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00crater.map26a",
+      "family": "crater",
+      "opponent": "x3inv",
+      "group": 5,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 30,
+          "teamB": 20
+        },
+        "gems": 18,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        144,
+        262,
+        427
+      ],
+      "home_clears_opponent": [
+        27,
+        149,
+        259,
+        324
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 8,
+          "teamB": 20
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        156,
+        254,
+        441
+      ],
+      "home_clears_opponent": [
+        29,
+        382
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 20,
+          "teamB": 8
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        157,
+        297,
+        406
+      ],
+      "home_clears_opponent": [
+        28,
+        129,
+        268,
+        363,
+        468
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 10,
+          "teamB": 14
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        27,
+        86,
+        179,
+        269
+      ],
+      "home_clears_opponent": [
+        18,
+        86,
+        192
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 10
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        416
+      ],
+      "home_clears_opponent": [
+        20,
+        172,
+        284
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 4,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 17,
+          "teamB": 12
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        178,
+        448
+      ],
+      "home_clears_opponent": [
+        156,
+        331
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        26,
+        8
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 12,
+          "teamB": 17
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        74,
+        299,
+        417
+      ],
+      "home_clears_opponent": [
+        155,
+        479
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 9,
+          "teamB": 14
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [
+        364,
+        482
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "cpg",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 9
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [
+        379
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamB",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 8,
+          "teamB": 20
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        219,
+        367,
+        449
+      ],
+      "home_clears_opponent": [
+        19,
+        232,
+        334
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 20,
+          "teamB": 8
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        247
+      ],
+      "home_clears_opponent": [
+        19,
+        216,
+        399
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 10,
+          "teamB": 14
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        27,
+        105,
+        245,
+        376
+      ],
+      "home_clears_opponent": [
+        27,
+        125,
+        341,
+        466
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        7
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 10
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        28,
+        266
+      ],
+      "home_clears_opponent": [
+        27
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 4,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 17,
+          "teamB": 12
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        187
+      ],
+      "home_clears_opponent": [
+        174
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 12,
+          "teamB": 17
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        194,
+        286,
+        417
+      ],
+      "home_clears_opponent": [
+        449
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 9,
+          "teamB": 14
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [
+        403
+      ],
+      "home_clears_opponent": [
+        456
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "nnfinal",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 9
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 8,
+          "teamB": 20
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        296,
+        418
+      ],
+      "home_clears_opponent": [
+        58,
+        294,
+        445
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 20,
+          "teamB": 8
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        145,
+        298,
+        407,
+        495
+      ],
+      "home_clears_opponent": [
+        22,
+        214,
+        320,
+        452
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        15,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 10,
+          "teamB": 14
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        27,
+        263
+      ],
+      "home_clears_opponent": [
+        16,
+        306,
+        411
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 10
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        278,
+        422
+      ],
+      "home_clears_opponent": [
+        11,
+        116,
+        344,
+        477
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 4,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 17,
+          "teamB": 12
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        58,
+        296
+      ],
+      "home_clears_opponent": [
+        149,
+        245,
+        424
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 12,
+          "teamB": 17
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        333
+      ],
+      "home_clears_opponent": [
+        446
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 9,
+          "teamB": 14
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "v86h",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 9
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [
+        453
+      ],
+      "home_clears_opponent": [
+        407
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 8,
+          "teamB": 20
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        159,
+        281,
+        401
+      ],
+      "home_clears_opponent": [
+        29,
+        161,
+        273,
+        484
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 20,
+          "teamB": 8
+        },
+        "gems": 22,
+        "gold": 90,
+        "respawn": 60
+      },
+      "home_clears_v111": [
+        19,
+        206,
+        356
+      ],
+      "home_clears_opponent": [
+        28,
+        169,
+        286
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 2,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 10,
+          "teamB": 14
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        27
+      ],
+      "home_clears_opponent": [
+        18,
+        201,
+        392
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 3,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 10
+        },
+        "gems": 0,
+        "gold": 40,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        28,
+        480
+      ],
+      "home_clears_opponent": [
+        174
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 4,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 17,
+          "teamB": 12
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        270
+      ],
+      "home_clears_opponent": [
+        166
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 12,
+          "teamB": 17
+        },
+        "gems": 4,
+        "gold": 60,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        308,
+        425
+      ],
+      "home_clears_opponent": [
+        126
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 6,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 9,
+          "teamB": 14
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [
+        393,
+        499
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        7,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "00oasis.map26a",
+      "family": "oasis",
+      "opponent": "x3inv",
+      "group": 7,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 14,
+          "teamB": 9
+        },
+        "gems": 36,
+        "gold": 200,
+        "respawn": 80
+      },
+      "home_clears_v111": [
+        416
+      ],
+      "home_clears_opponent": [
+        422
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "cpg",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 13,
+          "teamB": 26
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        22,
+        316,
+        434
+      ],
+      "home_clears_opponent": [
+        23,
+        102,
+        192,
+        306,
+        416,
+        485
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "cpg",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 26,
+          "teamB": 13
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        23,
+        105,
+        207,
+        277,
+        378,
+        474
+      ],
+      "home_clears_opponent": [
+        23,
+        105,
+        213,
+        283,
+        367,
+        431
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        13
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "cpg",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 32,
+          "teamB": 42
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [
+        353
+      ],
+      "first_clear_teams": [
+        null,
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "cpg",
+      "group": 6,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 42,
+          "teamB": 32
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [
+        494
+      ],
+      "first_clear_teams": [
+        null,
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "nnfinal",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 13,
+          "teamB": 26
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        22,
+        181,
+        271
+      ],
+      "home_clears_opponent": [
+        23,
+        174,
+        244,
+        357,
+        435
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "nnfinal",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 26,
+          "teamB": 13
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        23,
+        221,
+        296,
+        393
+      ],
+      "home_clears_opponent": [
+        23,
+        131,
+        221,
+        305,
+        395
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "nnfinal",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 32,
+          "teamB": 42
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        133
+      ],
+      "home_clears_opponent": [
+        470
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "nnfinal",
+      "group": 6,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 42,
+          "teamB": 32
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        115,
+        325,
+        470
+      ],
+      "home_clears_opponent": [
+        215
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "v86h",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 13,
+          "teamB": 26
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        22,
+        135,
+        316
+      ],
+      "home_clears_opponent": [
+        22,
+        116,
+        187,
+        276,
+        362,
+        449
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        14
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "v86h",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 26,
+          "teamB": 13
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        23,
+        119,
+        226,
+        376
+      ],
+      "home_clears_opponent": [
+        23,
+        131,
+        196,
+        308,
+        385,
+        479
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        15
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "v86h",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 32,
+          "teamB": 42
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        180,
+        296
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        6,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "v86h",
+      "group": 6,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 42,
+          "teamB": 32
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        434
+      ],
+      "home_clears_opponent": [
+        81,
+        469
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        7
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "x3inv",
+      "group": 0,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 13,
+          "teamB": 26
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        22,
+        236,
+        369
+      ],
+      "home_clears_opponent": [
+        28,
+        136,
+        217,
+        319,
+        433
+      ],
+      "first_clear_teams": [
+        "teamA",
+        "teamA"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "x3inv",
+      "group": 1,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 26,
+          "teamB": 13
+        },
+        "gems": 8,
+        "gold": 140,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        23,
+        139,
+        289
+      ],
+      "home_clears_opponent": [
+        25,
+        137,
+        213,
+        296,
+        384,
+        469
+      ],
+      "first_clear_teams": [
+        "teamB",
+        "teamB"
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        6
+      ],
+      "both_clear_sequences_home_only": false
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "x3inv",
+      "group": 5,
+      "home": "teamA",
+      "map_group": {
+        "home": "teamA",
+        "distances": {
+          "teamA": 32,
+          "teamB": 42
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [
+        393
+      ],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        "teamA",
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    },
+    {
+      "map": "01starfish.map26a",
+      "family": "starfish",
+      "opponent": "x3inv",
+      "group": 6,
+      "home": "teamB",
+      "map_group": {
+        "home": "teamB",
+        "distances": {
+          "teamA": 42,
+          "teamB": 32
+        },
+        "gems": 15,
+        "gold": 100,
+        "respawn": 50
+      },
+      "home_clears_v111": [],
+      "home_clears_opponent": [],
+      "first_clear_teams": [
+        null,
+        null
+      ],
+      "first_clear_to_payout_delay_v111_and_opponent": [
+        null,
+        null
+      ],
+      "both_clear_sequences_home_only": true
+    }
+  ],
+  "territory_by_round500": [
+    {
+      "map": "00ambush.map26a",
+      "opponent": "cpg",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": -39,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "cpg",
+      "side": "B",
+      "outcome": "teamA",
+      "win": false,
+      "gap": {
+        "home": -1,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -36,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": -15,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "v86h",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -37,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "v86h",
+      "side": "B",
+      "outcome": "teamA",
+      "win": false,
+      "gap": {
+        "home": -37,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "x3inv",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -111,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00ambush.map26a",
+      "opponent": "x3inv",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": 74,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "cpg",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": 11,
+        "mid": 41,
+        "away": 0
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "cpg",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": 44,
+        "mid": 36,
+        "away": 21
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -30,
+        "mid": -74,
+        "away": 0
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "outcome": "teamA",
+      "win": false,
+      "gap": {
+        "home": 11,
+        "mid": -82,
+        "away": 0
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "v86h",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": -17,
+        "mid": 108,
+        "away": 21
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "v86h",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": 35,
+        "mid": 77,
+        "away": 0
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "x3inv",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": -24,
+        "mid": 0,
+        "away": -36
+      }
+    },
+    {
+      "map": "00crater.map26a",
+      "opponent": "x3inv",
+      "side": "B",
+      "outcome": "teamA",
+      "win": false,
+      "gap": {
+        "home": 26,
+        "mid": -36,
+        "away": 0
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "cpg",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": 56,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "cpg",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": 82,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": 68,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": -59,
+        "mid": 0,
+        "away": 0
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "v86h",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -65,
+        "mid": 0,
+        "away": -4
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "v86h",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": 40,
+        "mid": 0,
+        "away": -22
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "x3inv",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": 67,
+        "mid": 0,
+        "away": 36
+      }
+    },
+    {
+      "map": "00oasis.map26a",
+      "opponent": "x3inv",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": 10,
+        "mid": 0,
+        "away": -8
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "cpg",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -39,
+        "mid": 12,
+        "away": -8
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "cpg",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": -15,
+        "mid": 163,
+        "away": 0
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "nnfinal",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -25,
+        "mid": -59,
+        "away": -8
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "nnfinal",
+      "side": "B",
+      "outcome": "teamA",
+      "win": false,
+      "gap": {
+        "home": 24,
+        "mid": 36,
+        "away": -8
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "v86h",
+      "side": "A",
+      "outcome": "teamA",
+      "win": true,
+      "gap": {
+        "home": -16,
+        "mid": 51,
+        "away": 0
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "v86h",
+      "side": "B",
+      "outcome": "teamA",
+      "win": false,
+      "gap": {
+        "home": 8,
+        "mid": 75,
+        "away": 0
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "x3inv",
+      "side": "A",
+      "outcome": "teamB",
+      "win": false,
+      "gap": {
+        "home": -17,
+        "mid": 55,
+        "away": -24
+      }
+    },
+    {
+      "map": "01starfish.map26a",
+      "opponent": "x3inv",
+      "side": "B",
+      "outcome": "teamB",
+      "win": true,
+      "gap": {
+        "home": -16,
+        "mid": 183,
+        "away": -8
+      }
+    }
+  ],
+  "territory_gap_medians": {
+    "wins": {
+      "home": 10.5,
+      "mid": 0.0,
+      "away": 0.0
+    },
+    "other_results": {
+      "home": -27.5,
+      "mid": 0.0,
+      "away": 0.0
+    }
+  },
+  "recall_scan_snapshot": {
+    "completed_decodes": 32,
+    "planned_decodes": 32,
+    "loops": [
+      {
+        "map": "00oasis.map26a",
+        "opponent": "v86h",
+        "side": "A",
+        "run": [
+          {
+            "actor": 0,
+            "round": 1209,
+            "cancel_input": 22940,
+            "recall_input": 22941,
+            "position": [
+              12,
+              9
+            ],
+            "gems": 36,
+            "own_score": 181,
+            "hp": 191.41619873046875,
+            "max_hp": 1900.0
+          },
+          {
+            "actor": 0,
+            "round": 1210,
+            "cancel_input": 22963,
+            "recall_input": 22964,
+            "position": [
+              12,
+              9
+            ],
+            "gems": 36,
+            "own_score": 181,
+            "hp": 191.41619873046875,
+            "max_hp": 1900.0
+          },
+          {
+            "actor": 0,
+            "round": 1211,
+            "cancel_input": 22982,
+            "recall_input": 22983,
+            "position": [
+              12,
+              9
+            ],
+            "gems": 36,
+            "own_score": 181,
+            "hp": 191.41619873046875,
+            "max_hp": 1900.0
+          }
+        ],
+        "win_now_score_possible": false
+      }
+    ],
+    "interpretation": "A loop below 1000 banked-plus-carried cannot satisfy v111\u2019s win-now predicate."
+  },
+  "home_distance_margin_sensitivity": {
+    "4": {
+      "overall": {
+        "physical_groups": 112,
+        "matched_first_groups": 77,
+        "matched_repeat_groups_with_payout": 21,
+        "clear_to_payout_delay_median_delta": 0,
+        "payout_to_next_clear_delay_median_delta": 6,
+        "matched_first_median_v111_minus_opponent": 0,
+        "v111_only_cleared": 10,
+        "opponent_only_cleared": 5,
+        "away_team_first_clears_in_either_arm": 16,
+        "matched_uncontested_repeat_groups": 22,
+        "first_repeat_interval_median_v111_minus_opponent": 5.5
+      },
+      "by_map": {
+        "00ambush.map26a": {
+          "physical_groups": 48,
+          "matched_first_groups": 30,
+          "matched_repeat_groups_with_payout": 5,
+          "clear_to_payout_delay_median_delta": 0,
+          "payout_to_next_clear_delay_median_delta": -3,
+          "matched_first_median_v111_minus_opponent": 0.0,
+          "v111_only_cleared": 0,
+          "opponent_only_cleared": 2,
+          "away_team_first_clears_in_either_arm": 8,
+          "matched_uncontested_repeat_groups": 5,
+          "first_repeat_interval_median_v111_minus_opponent": -3
+        },
+        "00crater.map26a": {
+          "physical_groups": 16,
+          "matched_first_groups": 9,
+          "matched_repeat_groups_with_payout": 5,
+          "clear_to_payout_delay_median_delta": 1,
+          "payout_to_next_clear_delay_median_delta": -2,
+          "matched_first_median_v111_minus_opponent": 0,
+          "v111_only_cleared": 5,
+          "opponent_only_cleared": 1,
+          "away_team_first_clears_in_either_arm": 1,
+          "matched_uncontested_repeat_groups": 5,
+          "first_repeat_interval_median_v111_minus_opponent": -1
+        },
+        "00oasis.map26a": {
+          "physical_groups": 32,
+          "matched_first_groups": 27,
+          "matched_repeat_groups_with_payout": 10,
+          "clear_to_payout_delay_median_delta": 0.0,
+          "payout_to_next_clear_delay_median_delta": 34.5,
+          "matched_first_median_v111_minus_opponent": 0,
+          "v111_only_cleared": 3,
+          "opponent_only_cleared": 0,
+          "away_team_first_clears_in_either_arm": 7,
+          "matched_uncontested_repeat_groups": 10,
+          "first_repeat_interval_median_v111_minus_opponent": 34.0
+        },
+        "01starfish.map26a": {
+          "physical_groups": 16,
+          "matched_first_groups": 11,
+          "matched_repeat_groups_with_payout": 1,
+          "clear_to_payout_delay_median_delta": -7,
+          "payout_to_next_clear_delay_median_delta": 7,
+          "matched_first_median_v111_minus_opponent": -1,
+          "v111_only_cleared": 2,
+          "opponent_only_cleared": 2,
+          "away_team_first_clears_in_either_arm": 0,
+          "matched_uncontested_repeat_groups": 2,
+          "first_repeat_interval_median_v111_minus_opponent": 4.0
+        }
+      }
+    },
+    "6": {
+      "overall": {
+        "physical_groups": 88,
+        "matched_first_groups": 58,
+        "matched_repeat_groups_with_payout": 19,
+        "clear_to_payout_delay_median_delta": 0,
+        "payout_to_next_clear_delay_median_delta": 5,
+        "matched_first_median_v111_minus_opponent": 0.0,
+        "v111_only_cleared": 7,
+        "opponent_only_cleared": 5,
+        "away_team_first_clears_in_either_arm": 9,
+        "matched_uncontested_repeat_groups": 20,
+        "first_repeat_interval_median_v111_minus_opponent": 2.5
+      },
+      "by_map": {
+        "00ambush.map26a": {
+          "physical_groups": 48,
+          "matched_first_groups": 30,
+          "matched_repeat_groups_with_payout": 5,
+          "clear_to_payout_delay_median_delta": 0,
+          "payout_to_next_clear_delay_median_delta": -3,
+          "matched_first_median_v111_minus_opponent": 0.0,
+          "v111_only_cleared": 0,
+          "opponent_only_cleared": 2,
+          "away_team_first_clears_in_either_arm": 8,
+          "matched_uncontested_repeat_groups": 5,
+          "first_repeat_interval_median_v111_minus_opponent": -3
+        },
+        "00crater.map26a": {
+          "physical_groups": 16,
+          "matched_first_groups": 9,
+          "matched_repeat_groups_with_payout": 5,
+          "clear_to_payout_delay_median_delta": 1,
+          "payout_to_next_clear_delay_median_delta": -2,
+          "matched_first_median_v111_minus_opponent": 0,
+          "v111_only_cleared": 5,
+          "opponent_only_cleared": 1,
+          "away_team_first_clears_in_either_arm": 1,
+          "matched_uncontested_repeat_groups": 5,
+          "first_repeat_interval_median_v111_minus_opponent": -1
+        },
+        "00oasis.map26a": {
+          "physical_groups": 8,
+          "matched_first_groups": 8,
+          "matched_repeat_groups_with_payout": 8,
+          "clear_to_payout_delay_median_delta": 0.0,
+          "payout_to_next_clear_delay_median_delta": 19.5,
+          "matched_first_median_v111_minus_opponent": -9.0,
+          "v111_only_cleared": 0,
+          "opponent_only_cleared": 0,
+          "away_team_first_clears_in_either_arm": 0,
+          "matched_uncontested_repeat_groups": 8,
+          "first_repeat_interval_median_v111_minus_opponent": 19.5
+        },
+        "01starfish.map26a": {
+          "physical_groups": 16,
+          "matched_first_groups": 11,
+          "matched_repeat_groups_with_payout": 1,
+          "clear_to_payout_delay_median_delta": -7,
+          "payout_to_next_clear_delay_median_delta": 7,
+          "matched_first_median_v111_minus_opponent": -1,
+          "v111_only_cleared": 2,
+          "opponent_only_cleared": 2,
+          "away_team_first_clears_in_either_arm": 0,
+          "matched_uncontested_repeat_groups": 2,
+          "first_repeat_interval_median_v111_minus_opponent": 4.0
+        }
+      }
+    },
+    "8": {
+      "overall": {
+        "physical_groups": 88,
+        "matched_first_groups": 58,
+        "matched_repeat_groups_with_payout": 19,
+        "clear_to_payout_delay_median_delta": 0,
+        "payout_to_next_clear_delay_median_delta": 5,
+        "matched_first_median_v111_minus_opponent": 0.0,
+        "v111_only_cleared": 7,
+        "opponent_only_cleared": 5,
+        "away_team_first_clears_in_either_arm": 9,
+        "matched_uncontested_repeat_groups": 20,
+        "first_repeat_interval_median_v111_minus_opponent": 2.5
+      },
+      "by_map": {
+        "00ambush.map26a": {
+          "physical_groups": 48,
+          "matched_first_groups": 30,
+          "matched_repeat_groups_with_payout": 5,
+          "clear_to_payout_delay_median_delta": 0,
+          "payout_to_next_clear_delay_median_delta": -3,
+          "matched_first_median_v111_minus_opponent": 0.0,
+          "v111_only_cleared": 0,
+          "opponent_only_cleared": 2,
+          "away_team_first_clears_in_either_arm": 8,
+          "matched_uncontested_repeat_groups": 5,
+          "first_repeat_interval_median_v111_minus_opponent": -3
+        },
+        "00crater.map26a": {
+          "physical_groups": 16,
+          "matched_first_groups": 9,
+          "matched_repeat_groups_with_payout": 5,
+          "clear_to_payout_delay_median_delta": 1,
+          "payout_to_next_clear_delay_median_delta": -2,
+          "matched_first_median_v111_minus_opponent": 0,
+          "v111_only_cleared": 5,
+          "opponent_only_cleared": 1,
+          "away_team_first_clears_in_either_arm": 1,
+          "matched_uncontested_repeat_groups": 5,
+          "first_repeat_interval_median_v111_minus_opponent": -1
+        },
+        "00oasis.map26a": {
+          "physical_groups": 8,
+          "matched_first_groups": 8,
+          "matched_repeat_groups_with_payout": 8,
+          "clear_to_payout_delay_median_delta": 0.0,
+          "payout_to_next_clear_delay_median_delta": 19.5,
+          "matched_first_median_v111_minus_opponent": -9.0,
+          "v111_only_cleared": 0,
+          "opponent_only_cleared": 0,
+          "away_team_first_clears_in_either_arm": 0,
+          "matched_uncontested_repeat_groups": 8,
+          "first_repeat_interval_median_v111_minus_opponent": 19.5
+        },
+        "01starfish.map26a": {
+          "physical_groups": 16,
+          "matched_first_groups": 11,
+          "matched_repeat_groups_with_payout": 1,
+          "clear_to_payout_delay_median_delta": -7,
+          "payout_to_next_clear_delay_median_delta": 7,
+          "matched_first_median_v111_minus_opponent": -1,
+          "v111_only_cleared": 2,
+          "opponent_only_cleared": 2,
+          "away_team_first_clears_in_either_arm": 0,
+          "matched_uncontested_repeat_groups": 2,
+          "first_repeat_interval_median_v111_minus_opponent": 4.0
+        }
+      }
+    }
+  }
+}

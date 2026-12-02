@@ -1,0 +1,5265 @@
+{
+  "scope": "Detailed engine statistics with actor-specific gem accounting.",
+  "opportunity": "Start when an actor crosses 30 held gems. Track its first positive deposit or loss for 60 rounds.",
+  "limits": "Timed-out and censored opportunities are explicit. Events do not identify interrupted channels, visibility or interception intent.",
+  "matches_reconciled": 32,
+  "outcomes": {
+    "deposited": 357,
+    "unresolved_at_horizon": 132,
+    "lost_at_death": 27,
+    "censored_by_match_end": 17
+  },
+  "matches": [
+    {
+      "map_sha256": "76b5ce0895130f5f423f3ac6a630c5cf8e1202d4150e6ad4e287c75d21794765",
+      "seed": "4688072832035281268",
+      "teams": {
+        "teamA": {
+          "collected": 1120,
+          "banked": 1057,
+          "large_deposits": 13,
+          "death_gems": 35,
+          "large_death_losses": 0,
+          "held_at_end": 28
+        },
+        "teamB": {
+          "collected": 649,
+          "banked": 589,
+          "large_deposits": 5,
+          "held_at_end": 8,
+          "death_gems": 52,
+          "large_death_losses": 1
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 801,
+          "bag": 90,
+          "end_round": 850,
+          "amount": 90,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1001,
+          "bag": 31,
+          "end_round": 1029,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1120,
+          "bag": 31,
+          "end_round": 1139,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1185,
+          "bag": 30,
+          "end_round": 1191,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1232,
+          "bag": 42,
+          "end_round": 1261,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 576,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1120,
+          "bag": 30,
+          "end_round": 1179,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1208,
+          "bag": 31,
+          "end_round": 1240,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 921,
+          "bag": 34,
+          "end_round": 936,
+          "amount": 34,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1001,
+          "bag": 46,
+          "end_round": 1028,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1208,
+          "bag": 34,
+          "end_round": 1236,
+          "amount": 34,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 921,
+          "bag": 46,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1281,
+          "bag": 62,
+          "end_round": 1305,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 559,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1112,
+          "bag": 31,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 651,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 1112,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 1245,
+          "bag": 46,
+          "end_round": 1280,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1165,
+          "bag": 38,
+          "end_round": 1207,
+          "amount": 38,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "76b5ce0895130f5f423f3ac6a630c5cf8e1202d4150e6ad4e287c75d21794765",
+      "seed": "4688072832035281268",
+      "teams": {
+        "teamA": {
+          "collected": 417,
+          "banked": 325,
+          "large_deposits": 2,
+          "death_gems": 80,
+          "large_death_losses": 1,
+          "held_at_end": 12
+        },
+        "teamB": {
+          "collected": 1147,
+          "banked": 1107,
+          "large_deposits": 17,
+          "death_gems": 24,
+          "large_death_losses": 0,
+          "held_at_end": 16
+        }
+      },
+      "episodes": [
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 691,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1017,
+          "bag": 42,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 933,
+          "bag": 37,
+          "end_round": 970,
+          "amount": 37,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 265,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 835,
+          "bag": 51,
+          "end_round": 880,
+          "amount": 63,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 935,
+          "bag": 34,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1096,
+          "bag": 62,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 353,
+          "bag": 42,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 704,
+          "bag": 31,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1027,
+          "bag": 62,
+          "end_round": 1067,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1114,
+          "bag": 31,
+          "end_round": 1150,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 590,
+          "bag": 65,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 1013,
+          "bag": 34,
+          "end_round": 1064,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 923,
+          "bag": 36,
+          "end_round": 941,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 550,
+          "bag": 32,
+          "end_round": 562,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 744,
+          "bag": 34,
+          "end_round": 794,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 835,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 936,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1114,
+          "bag": 30,
+          "end_round": 1148,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1177,
+          "bag": 38,
+          "end_round": 1213,
+          "amount": 38,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "76b5ce0895130f5f423f3ac6a630c5cf8e1202d4150e6ad4e287c75d21794765",
+      "seed": "4688072832035281268",
+      "teams": {
+        "teamA": {
+          "collected": 1055,
+          "banked": 656,
+          "large_deposits": 6,
+          "death_gems": 341,
+          "large_death_losses": 4,
+          "held_at_end": 58
+        },
+        "teamB": {
+          "collected": 1660,
+          "banked": 1155,
+          "large_deposits": 12,
+          "death_gems": 203,
+          "large_death_losses": 3,
+          "held_at_end": 302
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 608,
+          "bag": 38,
+          "end_round": 635,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 807,
+          "bag": 31,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 986,
+          "bag": 51,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1191,
+          "bag": 61,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 752,
+          "bag": 40,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1256,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 566,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 986,
+          "bag": 47,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 807,
+          "bag": 35,
+          "end_round": 858,
+          "amount": 35,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1240,
+          "bag": 62,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1587,
+          "bag": 38,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 307,
+          "bag": 39,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 858,
+          "bag": 43,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1199,
+          "bag": 62,
+          "end_round": 1240,
+          "amount": 62,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1356,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 508,
+          "bag": 56,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 850,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1174,
+          "bag": 46,
+          "end_round": 1221,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1271,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 632,
+          "bag": 59,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 1055,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 1510,
+          "bag": 62,
+          "end_round": 1566,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 692,
+          "bag": 54,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 425,
+          "bag": 46,
+          "end_round": 475,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 920,
+          "bag": 62,
+          "end_round": 957,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1110,
+          "bag": 74,
+          "end_round": 1165,
+          "amount": 74,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1218,
+          "bag": 62,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "76b5ce0895130f5f423f3ac6a630c5cf8e1202d4150e6ad4e287c75d21794765",
+      "seed": "4688072832035281268",
+      "teams": {
+        "teamA": {
+          "collected": 2958,
+          "banked": 1061,
+          "large_deposits": 15,
+          "death_gems": 956,
+          "large_death_losses": 7,
+          "held_at_end": 941
+        },
+        "teamB": {
+          "collected": 2186,
+          "banked": 707,
+          "large_deposits": 7,
+          "death_gems": 1479,
+          "large_death_losses": 13,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 421,
+          "bag": 53,
+          "end_round": 453,
+          "amount": 53,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 584,
+          "bag": 62,
+          "end_round": 619,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 655,
+          "bag": 57,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 950,
+          "bag": 90,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1084,
+          "bag": 31,
+          "end_round": 1127,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1168,
+          "bag": 134,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1580,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 929,
+          "bag": 30,
+          "end_round": 943,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1084,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1485,
+          "bag": 46,
+          "end_round": 1540,
+          "amount": 46,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1719,
+          "bag": 62,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 1056,
+          "bag": 38,
+          "end_round": 1115,
+          "amount": 38,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 1267,
+          "bag": 46,
+          "end_round": 1304,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 686,
+          "bag": 30,
+          "end_round": 708,
+          "amount": 30,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 812,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1338,
+          "bag": 46,
+          "end_round": 1367,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1648,
+          "bag": 38,
+          "end_round": 1676,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1737,
+          "bag": 38,
+          "end_round": 1764,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 526,
+          "bag": 37,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1143,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1279,
+          "bag": 62,
+          "end_round": 1314,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1380,
+          "bag": 62,
+          "end_round": 1402,
+          "amount": 62,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1522,
+          "bag": 62,
+          "end_round": 1566,
+          "amount": 62,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 1836,
+          "bag": 62,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 755,
+          "bag": 32,
+          "end_round": 804,
+          "amount": 39,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 807,
+          "bag": 119,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1069,
+          "bag": 57,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1402,
+          "bag": 70,
+          "end_round": 1433,
+          "amount": 70,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1566,
+          "bag": 86,
+          "end_round": 1590,
+          "amount": 86,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1628,
+          "bag": 46,
+          "end_round": 1661,
+          "amount": 46,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1741,
+          "bag": 62,
+          "end_round": 1781,
+          "amount": 62,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 530,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 870,
+          "bag": 49,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1103,
+          "bag": 42,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1594,
+          "bag": 62,
+          "end_round": 1622,
+          "amount": 62,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1744,
+          "bag": 38,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 504,
+          "bag": 37,
+          "end_round": 539,
+          "amount": 37,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 708,
+          "bag": 58,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 1429,
+          "bag": 38,
+          "end_round": 1455,
+          "amount": 38,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 594,
+          "bag": 54,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 870,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1210,
+          "bag": 84,
+          "end_round": 1253,
+          "amount": 84,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1342,
+          "bag": 62,
+          "end_round": 1386,
+          "amount": 74,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1473,
+          "bag": 62,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "seed": "2465940060715065943",
+      "teams": {
+        "teamA": {
+          "collected": 1016,
+          "banked": 1001,
+          "large_deposits": 19,
+          "held_at_end": 15,
+          "death_gems": 0,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "death_gems": 0,
+          "large_death_losses": 0,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 490,
+          "bag": 32,
+          "end_round": 502,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 607,
+          "bag": 30,
+          "end_round": 618,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 658,
+          "bag": 30,
+          "end_round": 669,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 899,
+          "bag": 42,
+          "end_round": 912,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 956,
+          "bag": 32,
+          "end_round": 983,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 463,
+          "bag": 32,
+          "end_round": 475,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 930,
+          "bag": 36,
+          "end_round": 941,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 310,
+          "bag": 34,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 630,
+          "bag": 36,
+          "end_round": 642,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 692,
+          "bag": 30,
+          "end_round": 702,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 752,
+          "bag": 57,
+          "end_round": 766,
+          "amount": 57,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 798,
+          "bag": 30,
+          "end_round": 809,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 839,
+          "bag": 30,
+          "end_round": 850,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 877,
+          "bag": 30,
+          "end_round": 888,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 970,
+          "bag": 46,
+          "end_round": 983,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 426,
+          "bag": 44,
+          "end_round": 439,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 853,
+          "bag": 32,
+          "end_round": 883,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 737,
+          "bag": 32,
+          "end_round": 797,
+          "amount": 64,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 1000,
+          "bag": 30,
+          "end_round": 1011,
+          "amount": 30,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "seed": "2465940060715065943",
+      "teams": {
+        "teamA": {
+          "death_gems": 0,
+          "large_death_losses": 0,
+          "held_at_end": 0
+        },
+        "teamB": {
+          "collected": 1116,
+          "banked": 1022,
+          "large_deposits": 20,
+          "held_at_end": 94,
+          "death_gems": 0,
+          "large_death_losses": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 591,
+          "bag": 30,
+          "end_round": 602,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 665,
+          "bag": 42,
+          "end_round": 678,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 709,
+          "bag": 30,
+          "end_round": 720,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 816,
+          "bag": 65,
+          "end_round": 831,
+          "amount": 65,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 862,
+          "bag": 30,
+          "end_round": 873,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 978,
+          "bag": 32,
+          "end_round": 1012,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1064,
+          "bag": 42,
+          "end_round": 1097,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 799,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 603,
+          "bag": 36,
+          "end_round": 615,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 685,
+          "bag": 40,
+          "end_round": 697,
+          "amount": 40,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 741,
+          "bag": 30,
+          "end_round": 752,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 809,
+          "bag": 42,
+          "end_round": 822,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 904,
+          "bag": 65,
+          "end_round": 919,
+          "amount": 65,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 1016,
+          "bag": 30,
+          "end_round": 1027,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 1063,
+          "bag": 32,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 454,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 997,
+          "bag": 30,
+          "end_round": 1008,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1079,
+          "bag": 32,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 897,
+          "bag": 30,
+          "end_round": 907,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 1081,
+          "bag": 30,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 825,
+          "bag": 30,
+          "end_round": 836,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 899,
+          "bag": 41,
+          "end_round": 913,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 990,
+          "bag": 36,
+          "end_round": 1002,
+          "amount": 36,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "seed": "2465940060715065943",
+      "teams": {
+        "teamA": {
+          "collected": 1107,
+          "banked": 1022,
+          "large_deposits": 19,
+          "held_at_end": 62,
+          "death_gems": 23,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 852,
+          "banked": 852,
+          "large_deposits": 15,
+          "held_at_end": 0,
+          "death_gems": 0,
+          "large_death_losses": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 627,
+          "bag": 30,
+          "end_round": 639,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 678,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 820,
+          "bag": 57,
+          "end_round": 834,
+          "amount": 57,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 961,
+          "bag": 32,
+          "end_round": 973,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 999,
+          "bag": 30,
+          "end_round": 1010,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1084,
+          "bag": 30,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 774,
+          "bag": 36,
+          "end_round": 787,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1075,
+          "bag": 30,
+          "end_round": 1091,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 604,
+          "bag": 36,
+          "end_round": 616,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 710,
+          "bag": 46,
+          "end_round": 720,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 853,
+          "bag": 32,
+          "end_round": 903,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 927,
+          "bag": 30,
+          "end_round": 938,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 976,
+          "bag": 30,
+          "end_round": 987,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 655,
+          "bag": 30,
+          "end_round": 665,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 772,
+          "bag": 39,
+          "end_round": 784,
+          "amount": 39,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 827,
+          "bag": 30,
+          "end_round": 838,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 317,
+          "bag": 37,
+          "end_round": 328,
+          "amount": 37,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 458,
+          "bag": 47,
+          "end_round": 471,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 553,
+          "bag": 32,
+          "end_round": 582,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 1008,
+          "bag": 36,
+          "end_round": 1020,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 1072,
+          "bag": 32,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 519,
+          "bag": 30,
+          "end_round": 530,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 771,
+          "bag": 46,
+          "end_round": 784,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 813,
+          "bag": 30,
+          "end_round": 825,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 899,
+          "bag": 32,
+          "end_round": 949,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1001,
+          "bag": 32,
+          "end_round": 1013,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 747,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 679,
+          "bag": 30,
+          "end_round": 690,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 723,
+          "bag": 30,
+          "end_round": 734,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 975,
+          "bag": 30,
+          "end_round": 986,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 1019,
+          "bag": 30,
+          "end_round": 1030,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 1057,
+          "bag": 30,
+          "end_round": 1068,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 703,
+          "bag": 46,
+          "end_round": 716,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 831,
+          "bag": 42,
+          "end_round": 844,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 1039,
+          "bag": 65,
+          "end_round": 1054,
+          "amount": 65,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 895,
+          "bag": 32,
+          "end_round": 929,
+          "amount": 32,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "d97cf04b738393812fb51024582e2a6cfba8a850b19ce031f2c1ad3d7b916acb",
+      "seed": "2465940060715065943",
+      "teams": {
+        "teamA": {
+          "collected": 1024,
+          "banked": 1005,
+          "large_deposits": 19,
+          "held_at_end": 19,
+          "death_gems": 0,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 932,
+          "banked": 892,
+          "large_deposits": 14,
+          "held_at_end": 8,
+          "death_gems": 32,
+          "large_death_losses": 1
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 637,
+          "bag": 32,
+          "end_round": 681,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 733,
+          "bag": 49,
+          "end_round": 747,
+          "amount": 49,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 801,
+          "bag": 30,
+          "end_round": 812,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 903,
+          "bag": 32,
+          "end_round": 915,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 949,
+          "bag": 30,
+          "end_round": 960,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 991,
+          "bag": 30,
+          "end_round": 1002,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1050,
+          "bag": 42,
+          "end_round": 1063,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 861,
+          "bag": 42,
+          "end_round": 874,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 990,
+          "bag": 32,
+          "end_round": 1006,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 500,
+          "bag": 56,
+          "end_round": 514,
+          "amount": 56,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 761,
+          "bag": 30,
+          "end_round": 770,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 946,
+          "bag": 46,
+          "end_round": 963,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 553,
+          "bag": 30,
+          "end_round": 564,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 659,
+          "bag": 30,
+          "end_round": 669,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 919,
+          "bag": 30,
+          "end_round": 929,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 396,
+          "bag": 48,
+          "end_round": 409,
+          "amount": 48,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 523,
+          "bag": 32,
+          "end_round": 565,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 733,
+          "bag": 37,
+          "end_round": 773,
+          "amount": 37,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 808,
+          "bag": 32,
+          "end_round": 849,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 785,
+          "bag": 47,
+          "end_round": 797,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 881,
+          "bag": 30,
+          "end_round": 892,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 928,
+          "bag": 30,
+          "end_round": 939,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 978,
+          "bag": 32,
+          "end_round": 1012,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 437,
+          "bag": 32,
+          "end_round": 473,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 755,
+          "bag": 30,
+          "end_round": 766,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 860,
+          "bag": 54,
+          "end_round": 874,
+          "amount": 54,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 607,
+          "bag": 52,
+          "end_round": 621,
+          "amount": 52,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 650,
+          "bag": 30,
+          "end_round": 662,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 808,
+          "bag": 65,
+          "end_round": 823,
+          "amount": 65,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 886,
+          "bag": 32,
+          "end_round": 913,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 507,
+          "bag": 30,
+          "end_round": 517,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 961,
+          "bag": 30,
+          "end_round": 971,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 678,
+          "bag": 32,
+          "end_round": 692,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 945,
+          "bag": 32,
+          "end_round": 990,
+          "amount": 32,
+          "outcome": "lost_at_death"
+        }
+      ]
+    },
+    {
+      "map_sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "seed": "10572376261260108262",
+      "teams": {
+        "teamA": {
+          "collected": 1104,
+          "banked": 1015,
+          "large_deposits": 6,
+          "held_at_end": 19,
+          "death_gems": 70,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 515,
+          "banked": 322,
+          "large_deposits": 1,
+          "death_gems": 181,
+          "large_death_losses": 1,
+          "held_at_end": 12
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 345,
+          "bag": 37,
+          "end_round": 385,
+          "amount": 52,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 675,
+          "bag": 33,
+          "end_round": 683,
+          "amount": 33,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 972,
+          "bag": 38,
+          "end_round": 998,
+          "amount": 42,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 758,
+          "bag": 33,
+          "end_round": 810,
+          "amount": 33,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 1081,
+          "bag": 33,
+          "end_round": 1135,
+          "amount": 56,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1037,
+          "bag": 63,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1015,
+          "bag": 34,
+          "end_round": 1037,
+          "amount": 34,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 557,
+          "bag": 41,
+          "end_round": 590,
+          "amount": 49,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "seed": "10572376261260108262",
+      "teams": {
+        "teamA": {
+          "collected": 1056,
+          "banked": 1002,
+          "large_deposits": 5,
+          "death_gems": 54,
+          "large_death_losses": 1,
+          "held_at_end": 0
+        },
+        "teamB": {
+          "collected": 391,
+          "banked": 254,
+          "large_deposits": 2,
+          "death_gems": 133,
+          "large_death_losses": 0,
+          "held_at_end": 4
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 419,
+          "bag": 40,
+          "end_round": 449,
+          "amount": 40,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 594,
+          "bag": 34,
+          "end_round": 605,
+          "amount": 54,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 792,
+          "bag": 37,
+          "end_round": 823,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 472,
+          "bag": 44,
+          "end_round": 508,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 888,
+          "bag": 32,
+          "end_round": 932,
+          "amount": 34,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 511,
+          "bag": 31,
+          "end_round": 551,
+          "amount": 48,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 337,
+          "bag": 32,
+          "end_round": 375,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 605,
+          "bag": 68,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "seed": "10572376261260108262",
+      "teams": {
+        "teamA": {
+          "collected": 862,
+          "banked": 631,
+          "large_deposits": 5,
+          "death_gems": 231,
+          "large_death_losses": 1,
+          "held_at_end": 0
+        },
+        "teamB": {
+          "collected": 1220,
+          "banked": 1007,
+          "large_deposits": 4,
+          "death_gems": 213,
+          "large_death_losses": 2,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 579,
+          "bag": 47,
+          "end_round": 590,
+          "amount": 47,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 957,
+          "bag": 40,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1143,
+          "bag": 48,
+          "end_round": 1177,
+          "amount": 48,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1389,
+          "bag": 33,
+          "end_round": 1395,
+          "amount": 33,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 650,
+          "bag": 79,
+          "end_round": 662,
+          "amount": 79,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 1035,
+          "bag": 30,
+          "end_round": 1074,
+          "amount": 34,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 355,
+          "bag": 37,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 590,
+          "bag": 47,
+          "end_round": 650,
+          "amount": 64,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 1125,
+          "bag": 31,
+          "end_round": 1151,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 347,
+          "bag": 30,
+          "end_round": 358,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 1085,
+          "bag": 33,
+          "end_round": 1143,
+          "amount": 48,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 886,
+          "bag": 37,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "191d904740e972d8ab513b323255018701723a8a4d9e1fff732566189ee7b920",
+      "seed": "10572376261260108262",
+      "teams": {
+        "teamA": {
+          "collected": 1084,
+          "banked": 1005,
+          "large_deposits": 4,
+          "death_gems": 64,
+          "large_death_losses": 0,
+          "held_at_end": 15
+        },
+        "teamB": {
+          "collected": 423,
+          "banked": 279,
+          "large_deposits": 1,
+          "death_gems": 144,
+          "large_death_losses": 0,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 378,
+          "bag": 40,
+          "end_round": 422,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 836,
+          "bag": 33,
+          "end_round": 876,
+          "amount": 33,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 960,
+          "bag": 44,
+          "end_round": 984,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 306,
+          "bag": 40,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 462,
+          "bag": 47,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "seed": "126599103671875893",
+      "teams": {
+        "teamA": {
+          "collected": 1071,
+          "banked": 1001,
+          "large_deposits": 5,
+          "death_gems": 58,
+          "large_death_losses": 1,
+          "held_at_end": 12
+        },
+        "teamB": {
+          "collected": 1079,
+          "banked": 952,
+          "large_deposits": 10,
+          "death_gems": 65,
+          "large_death_losses": 1,
+          "held_at_end": 62
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 679,
+          "bag": 58,
+          "end_round": 686,
+          "amount": 58,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 500,
+          "bag": 30,
+          "end_round": 536,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 43,
+          "bag": 50,
+          "end_round": 60,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 163,
+          "bag": 30,
+          "end_round": 178,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 278,
+          "bag": 36,
+          "end_round": 286,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 666,
+          "bag": 37,
+          "end_round": 677,
+          "amount": 37,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 135,
+          "bag": 32,
+          "end_round": 148,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 668,
+          "bag": 58,
+          "end_round": 679,
+          "amount": 58,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 521,
+          "bag": 43,
+          "end_round": 539,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 686,
+          "bag": 58,
+          "end_round": 711,
+          "amount": 58,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 415,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 36,
+          "bag": 50,
+          "end_round": 63,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 246,
+          "bag": 50,
+          "end_round": 279,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 331,
+          "bag": 58,
+          "end_round": 349,
+          "amount": 58,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 471,
+          "bag": 62,
+          "end_round": 504,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 551,
+          "bag": 50,
+          "end_round": 582,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 674,
+          "bag": 62,
+          "end_round": 711,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 805,
+          "bag": 62,
+          "outcome": "censored_by_match_end"
+        }
+      ]
+    },
+    {
+      "map_sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "seed": "126599103671875893",
+      "teams": {
+        "teamA": {
+          "collected": 1148,
+          "banked": 1017,
+          "large_deposits": 11,
+          "death_gems": 20,
+          "large_death_losses": 0,
+          "held_at_end": 111
+        },
+        "teamB": {
+          "collected": 920,
+          "banked": 768,
+          "large_deposits": 4,
+          "death_gems": 111,
+          "large_death_losses": 0,
+          "held_at_end": 41
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 382,
+          "bag": 36,
+          "end_round": 403,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 579,
+          "bag": 31,
+          "end_round": 591,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 339,
+          "bag": 34,
+          "end_round": 385,
+          "amount": 46,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 579,
+          "bag": 34,
+          "end_round": 628,
+          "amount": 34,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 709,
+          "bag": 31,
+          "end_round": 749,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 877,
+          "bag": 33,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 35,
+          "bag": 50,
+          "end_round": 55,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 164,
+          "bag": 50,
+          "end_round": 177,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 294,
+          "bag": 50,
+          "end_round": 319,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 396,
+          "bag": 50,
+          "end_round": 420,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 452,
+          "bag": 58,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 709,
+          "bag": 30,
+          "end_round": 738,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 876,
+          "bag": 62,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 186,
+          "bag": 50,
+          "end_round": 203,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 36,
+          "bag": 50,
+          "end_round": 51,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 647,
+          "bag": 50,
+          "end_round": 662,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 366,
+          "bag": 30,
+          "end_round": 381,
+          "amount": 30,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "seed": "126599103671875893",
+      "teams": {
+        "teamA": {
+          "collected": 1048,
+          "banked": 1007,
+          "large_deposits": 9,
+          "death_gems": 41,
+          "large_death_losses": 0,
+          "held_at_end": 0
+        },
+        "teamB": {
+          "collected": 868,
+          "banked": 700,
+          "large_deposits": 5,
+          "death_gems": 168,
+          "large_death_losses": 2,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 512,
+          "bag": 33,
+          "end_round": 550,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 595,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 484,
+          "bag": 68,
+          "end_round": 504,
+          "amount": 68,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 778,
+          "bag": 37,
+          "end_round": 790,
+          "amount": 37,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 700,
+          "bag": 32,
+          "end_round": 738,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 43,
+          "bag": 50,
+          "end_round": 60,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 276,
+          "bag": 32,
+          "end_round": 319,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 844,
+          "bag": 36,
+          "end_round": 852,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 561,
+          "bag": 32,
+          "end_round": 570,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 545,
+          "bag": 36,
+          "end_round": 595,
+          "amount": 36,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 275,
+          "bag": 50,
+          "end_round": 296,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 372,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 643,
+          "bag": 50,
+          "end_round": 684,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 36,
+          "bag": 50,
+          "end_round": 51,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 372,
+          "bag": 41,
+          "end_round": 404,
+          "amount": 49,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 541,
+          "bag": 32,
+          "end_round": 561,
+          "amount": 32,
+          "outcome": "lost_at_death"
+        }
+      ]
+    },
+    {
+      "map_sha256": "11284b5deab36a11eb579d6cce80a47840ede50fb3a121e819932597bb95718f",
+      "seed": "126599103671875893",
+      "teams": {
+        "teamA": {
+          "collected": 1055,
+          "banked": 1039,
+          "large_deposits": 10,
+          "death_gems": 4,
+          "large_death_losses": 0,
+          "held_at_end": 12
+        },
+        "teamB": {
+          "collected": 977,
+          "banked": 859,
+          "large_deposits": 8,
+          "death_gems": 40,
+          "large_death_losses": 0,
+          "held_at_end": 78
+        }
+      },
+      "episodes": [
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 222,
+          "bag": 36,
+          "end_round": 256,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 358,
+          "bag": 40,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 794,
+          "bag": 58,
+          "end_round": 818,
+          "amount": 58,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 708,
+          "bag": 36,
+          "end_round": 740,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 43,
+          "bag": 50,
+          "end_round": 60,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 658,
+          "bag": 31,
+          "end_round": 671,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 495,
+          "bag": 72,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 658,
+          "bag": 30,
+          "end_round": 684,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 469,
+          "bag": 50,
+          "end_round": 480,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 579,
+          "bag": 65,
+          "end_round": 602,
+          "amount": 65,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 674,
+          "bag": 58,
+          "end_round": 691,
+          "amount": 58,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 799,
+          "bag": 58,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 252,
+          "bag": 50,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 585,
+          "bag": 36,
+          "end_round": 604,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 36,
+          "bag": 50,
+          "end_round": 51,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 166,
+          "bag": 58,
+          "end_round": 178,
+          "amount": 58,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 523,
+          "bag": 33,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 492,
+          "bag": 50,
+          "end_round": 506,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 746,
+          "bag": 50,
+          "end_round": 782,
+          "amount": 58,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "seed": "3648182490450103932",
+      "teams": {
+        "teamA": {
+          "collected": 1051,
+          "banked": 1010,
+          "large_deposits": 8,
+          "held_at_end": 30,
+          "death_gems": 11,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 126,
+          "banked": 84,
+          "large_deposits": 0,
+          "death_gems": 0,
+          "large_death_losses": 0,
+          "held_at_end": 42
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 597,
+          "bag": 47,
+          "end_round": 642,
+          "amount": 55,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 490,
+          "bag": 47,
+          "end_round": 539,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 680,
+          "bag": 47,
+          "end_round": 714,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 456,
+          "bag": 47,
+          "end_round": 485,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 571,
+          "bag": 47,
+          "end_round": 607,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 286,
+          "bag": 44,
+          "end_round": 320,
+          "amount": 44,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 688,
+          "bag": 31,
+          "end_round": 712,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 893,
+          "bag": 47,
+          "end_round": 922,
+          "amount": 47,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "seed": "3648182490450103932",
+      "teams": {
+        "teamA": {
+          "collected": 126,
+          "death_gems": 28,
+          "large_death_losses": 0,
+          "held_at_end": 42,
+          "banked": 56,
+          "large_deposits": 0
+        },
+        "teamB": {
+          "collected": 1022,
+          "banked": 1016,
+          "large_deposits": 8,
+          "held_at_end": 6
+        }
+      },
+      "episodes": [
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 880,
+          "bag": 47,
+          "end_round": 919,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 464,
+          "bag": 47,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 649,
+          "bag": 62,
+          "end_round": 689,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 902,
+          "bag": 47,
+          "end_round": 935,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 554,
+          "bag": 47,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 731,
+          "bag": 51,
+          "end_round": 740,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 500,
+          "bag": 31,
+          "end_round": 548,
+          "amount": 39,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 731,
+          "bag": 55,
+          "end_round": 760,
+          "amount": 55,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "seed": "3648182490450103932",
+      "teams": {
+        "teamA": {
+          "collected": 833,
+          "banked": 799,
+          "large_deposits": 6,
+          "held_at_end": 34,
+          "death_gems": 0,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 1017,
+          "banked": 1017,
+          "large_deposits": 9,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 684,
+          "bag": 31,
+          "end_round": 697,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 366,
+          "bag": 47,
+          "end_round": 398,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 522,
+          "bag": 31,
+          "end_round": 537,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 805,
+          "bag": 47,
+          "end_round": 843,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 598,
+          "bag": 47,
+          "end_round": 625,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 829,
+          "bag": 47,
+          "end_round": 862,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 536,
+          "bag": 47,
+          "end_round": 593,
+          "amount": 55,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 614,
+          "bag": 47,
+          "end_round": 656,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 677,
+          "bag": 47,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 890,
+          "bag": 47,
+          "end_round": 897,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 491,
+          "bag": 47,
+          "end_round": 535,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 857,
+          "bag": 81,
+          "end_round": 890,
+          "amount": 81,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 770,
+          "bag": 49,
+          "end_round": 802,
+          "amount": 49,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 574,
+          "bag": 55,
+          "end_round": 605,
+          "amount": 55,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 857,
+          "bag": 79,
+          "end_round": 889,
+          "amount": 79,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2be7c5f1ec0fb50718565c9b4e60159b0e4768232fa6c4917077e989451f9695",
+      "seed": "3648182490450103932",
+      "teams": {
+        "teamA": {
+          "collected": 1027,
+          "banked": 1008,
+          "large_deposits": 7,
+          "held_at_end": 0,
+          "death_gems": 19,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 1030,
+          "banked": 992,
+          "large_deposits": 6,
+          "death_gems": 2,
+          "large_death_losses": 0,
+          "held_at_end": 36
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1008,
+          "bag": 54,
+          "end_round": 1031,
+          "amount": 54,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1008,
+          "bag": 52,
+          "end_round": 1035,
+          "amount": 52,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 807,
+          "bag": 31,
+          "end_round": 831,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 1008,
+          "bag": 52,
+          "end_round": 1042,
+          "amount": 52,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 643,
+          "bag": 55,
+          "end_round": 673,
+          "amount": 55,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 864,
+          "bag": 35,
+          "end_round": 907,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 1067,
+          "bag": 47,
+          "end_round": 1096,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 869,
+          "bag": 47,
+          "end_round": 925,
+          "amount": 55,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 592,
+          "bag": 31,
+          "end_round": 605,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 676,
+          "bag": 38,
+          "end_round": 693,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 964,
+          "bag": 47,
+          "end_round": 1003,
+          "amount": 47,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 981,
+          "bag": 31,
+          "end_round": 1007,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 628,
+          "bag": 32,
+          "end_round": 679,
+          "amount": 34,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "seed": "999864079912394861",
+      "teams": {
+        "teamA": {
+          "collected": 1035,
+          "banked": 1019,
+          "large_deposits": 8,
+          "held_at_end": 16
+        },
+        "teamB": {
+          "death_gems": 16,
+          "large_death_losses": 0,
+          "collected": 64,
+          "banked": 48,
+          "large_deposits": 0,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 377,
+          "bag": 152,
+          "end_round": 413,
+          "amount": 152,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 457,
+          "bag": 51,
+          "end_round": 486,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 584,
+          "bag": 51,
+          "end_round": 611,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 621,
+          "bag": 38,
+          "end_round": 644,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 520,
+          "bag": 152,
+          "end_round": 561,
+          "amount": 152,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 621,
+          "bag": 38,
+          "end_round": 631,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 621,
+          "bag": 38,
+          "end_round": 663,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 621,
+          "bag": 38,
+          "end_round": 646,
+          "amount": 38,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "seed": "999864079912394861",
+      "teams": {
+        "teamA": {
+          "death_gems": 16,
+          "large_death_losses": 0,
+          "held_at_end": 0,
+          "collected": 48,
+          "banked": 32,
+          "large_deposits": 0
+        },
+        "teamB": {
+          "collected": 1115,
+          "banked": 1040,
+          "large_deposits": 7,
+          "held_at_end": 75
+        }
+      },
+      "episodes": [
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 357,
+          "bag": 76,
+          "end_round": 369,
+          "amount": 76,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 499,
+          "bag": 152,
+          "end_round": 537,
+          "amount": 152,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 403,
+          "bag": 38,
+          "end_round": 433,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 532,
+          "bag": 38,
+          "end_round": 562,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 599,
+          "bag": 51,
+          "end_round": 630,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 675,
+          "bag": 51,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 654,
+          "bag": 152,
+          "end_round": 676,
+          "amount": 152,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 357,
+          "bag": 76,
+          "end_round": 370,
+          "amount": 76,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "seed": "999864079912394861",
+      "teams": {
+        "teamA": {
+          "collected": 617,
+          "banked": 601,
+          "large_deposits": 6,
+          "death_gems": 0,
+          "large_death_losses": 0,
+          "held_at_end": 16
+        },
+        "teamB": {
+          "collected": 1159,
+          "banked": 1007,
+          "large_deposits": 9,
+          "held_at_end": 152
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 552,
+          "bag": 52,
+          "end_round": 562,
+          "amount": 52,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 552,
+          "bag": 50,
+          "end_round": 582,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 448,
+          "bag": 51,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 273,
+          "bag": 51,
+          "end_round": 319,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 552,
+          "bag": 50,
+          "end_round": 562,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 576,
+          "bag": 51,
+          "end_round": 602,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 530,
+          "bag": 38,
+          "end_round": 555,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 617,
+          "bag": 38,
+          "end_round": 641,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 308,
+          "bag": 51,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 458,
+          "bag": 152,
+          "end_round": 499,
+          "amount": 152,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 491,
+          "bag": 32,
+          "end_round": 513,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 138,
+          "bag": 128,
+          "end_round": 176,
+          "amount": 128,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 319,
+          "bag": 152,
+          "end_round": 360,
+          "amount": 152,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 637,
+          "bag": 152,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 533,
+          "bag": 51,
+          "end_round": 561,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 620,
+          "bag": 51,
+          "end_round": 651,
+          "amount": 51,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "98be2c3fb8a499cc2fa797aebdfce7925524aaa63238308cb4068f932012b2c0",
+      "seed": "999864079912394861",
+      "teams": {
+        "teamA": {
+          "collected": 546,
+          "banked": 546,
+          "large_deposits": 5,
+          "held_at_end": 0,
+          "death_gems": 0,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 1090,
+          "banked": 1014,
+          "large_deposits": 9,
+          "held_at_end": 76,
+          "death_gems": 0,
+          "large_death_losses": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 401,
+          "bag": 51,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 279,
+          "bag": 51,
+          "end_round": 306,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 623,
+          "bag": 38,
+          "end_round": 652,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 692,
+          "bag": 51,
+          "end_round": 723,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 588,
+          "bag": 51,
+          "end_round": 615,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 175,
+          "bag": 76,
+          "end_round": 189,
+          "amount": 76,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 509,
+          "bag": 32,
+          "end_round": 531,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 670,
+          "bag": 38,
+          "end_round": 696,
+          "amount": 38,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 592,
+          "bag": 51,
+          "end_round": 624,
+          "amount": 51,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 508,
+          "bag": 51,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 175,
+          "bag": 64,
+          "end_round": 208,
+          "amount": 64,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 618,
+          "bag": 76,
+          "end_round": 632,
+          "amount": 76,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 711,
+          "bag": 76,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 618,
+          "bag": 76,
+          "end_round": 632,
+          "amount": 76,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 711,
+          "bag": 76,
+          "end_round": 723,
+          "amount": 76,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "seed": "2921643378564367997",
+      "teams": {
+        "teamA": {
+          "collected": 1027,
+          "banked": 1011,
+          "large_deposits": 11,
+          "held_at_end": 16,
+          "death_gems": 0,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 73,
+          "banked": 35,
+          "large_deposits": 0,
+          "death_gems": 38,
+          "large_death_losses": 0,
+          "held_at_end": 0
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 536,
+          "bag": 41,
+          "end_round": 567,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 699,
+          "bag": 41,
+          "end_round": 725,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 445,
+          "bag": 61,
+          "end_round": 459,
+          "amount": 61,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 566,
+          "bag": 62,
+          "end_round": 598,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 417,
+          "bag": 50,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 616,
+          "bag": 41,
+          "end_round": 645,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 205,
+          "bag": 31,
+          "end_round": 222,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 241,
+          "bag": 36,
+          "end_round": 284,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 351,
+          "bag": 41,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 652,
+          "bag": 62,
+          "end_round": 685,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 73,
+          "bag": 36,
+          "end_round": 85,
+          "amount": 36,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "seed": "2921643378564367997",
+      "teams": {
+        "teamA": {
+          "collected": 85,
+          "death_gems": 67,
+          "large_death_losses": 0,
+          "held_at_end": 4,
+          "banked": 14,
+          "large_deposits": 0
+        },
+        "teamB": {
+          "collected": 1047,
+          "banked": 1012,
+          "large_deposits": 9,
+          "death_gems": 0,
+          "large_death_losses": 0,
+          "held_at_end": 35
+        }
+      },
+      "episodes": [
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 357,
+          "bag": 41,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 496,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 703,
+          "bag": 41,
+          "end_round": 734,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 770,
+          "bag": 31,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 84,
+          "bag": 36,
+          "end_round": 95,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 274,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 604,
+          "bag": 41,
+          "end_round": 634,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 715,
+          "bag": 62,
+          "end_round": 747,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 770,
+          "bag": 30,
+          "end_round": 779,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 526,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "seed": "2921643378564367997",
+      "teams": {
+        "teamA": {
+          "collected": 1022,
+          "banked": 1008,
+          "large_deposits": 9,
+          "held_at_end": 0,
+          "death_gems": 14,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 982,
+          "banked": 919,
+          "large_deposits": 9,
+          "death_gems": 43,
+          "large_death_losses": 0,
+          "held_at_end": 20
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 410,
+          "bag": 41,
+          "end_round": 457,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 497,
+          "bag": 41,
+          "end_round": 545,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 610,
+          "bag": 41,
+          "end_round": 620,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 771,
+          "bag": 41,
+          "end_round": 797,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 462,
+          "bag": 34,
+          "end_round": 499,
+          "amount": 34,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 695,
+          "bag": 41,
+          "end_round": 724,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 188,
+          "bag": 36,
+          "end_round": 198,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 169,
+          "bag": 34,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 73,
+          "bag": 36,
+          "end_round": 85,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 299,
+          "bag": 33,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 375,
+          "bag": 41,
+          "end_round": 413,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 478,
+          "bag": 33,
+          "end_round": 503,
+          "amount": 33,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 72,
+          "bag": 36,
+          "end_round": 84,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 173,
+          "bag": 54,
+          "end_round": 186,
+          "amount": 54,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 425,
+          "bag": 62,
+          "end_round": 457,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 496,
+          "bag": 41,
+          "end_round": 526,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 579,
+          "bag": 41,
+          "end_round": 609,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 721,
+          "bag": 62,
+          "end_round": 761,
+          "amount": 62,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "2ddd507b959881bfd2907877916cf15b1e113bac41c5816bcdb7251137037b23",
+      "seed": "2921643378564367997",
+      "teams": {
+        "teamA": {
+          "collected": 1055,
+          "banked": 1000,
+          "large_deposits": 10,
+          "death_gems": 14,
+          "large_death_losses": 0,
+          "held_at_end": 41
+        },
+        "teamB": {
+          "collected": 823,
+          "banked": 745,
+          "large_deposits": 7,
+          "held_at_end": 0,
+          "death_gems": 78,
+          "large_death_losses": 1
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 491,
+          "bag": 30,
+          "end_round": 529,
+          "amount": 84,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 221,
+          "bag": 43,
+          "end_round": 232,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 670,
+          "bag": 41,
+          "end_round": 700,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamA",
+          "round": 373,
+          "bag": 30,
+          "end_round": 385,
+          "amount": 30,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 91,
+          "bag": 36,
+          "end_round": 103,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 180,
+          "bag": 36,
+          "end_round": 191,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 392,
+          "bag": 41,
+          "end_round": 405,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 504,
+          "bag": 62,
+          "end_round": 536,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 4,
+          "team": "teamA",
+          "round": 644,
+          "bag": 62,
+          "end_round": 677,
+          "amount": 62,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 5,
+          "team": "teamA",
+          "round": 488,
+          "bag": 39,
+          "end_round": 496,
+          "amount": 39,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 6,
+          "team": "teamB",
+          "round": 572,
+          "bag": 41,
+          "end_round": 583,
+          "amount": 41,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 475,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 7,
+          "team": "teamB",
+          "round": 651,
+          "bag": 50,
+          "end_round": 682,
+          "amount": 50,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 84,
+          "bag": 36,
+          "end_round": 95,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 8,
+          "team": "teamB",
+          "round": 389,
+          "bag": 30,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 9,
+          "team": "teamB",
+          "round": 413,
+          "bag": 31,
+          "end_round": 448,
+          "amount": 31,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 10,
+          "team": "teamB",
+          "round": 275,
+          "bag": 43,
+          "end_round": 288,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 11,
+          "team": "teamB",
+          "round": 222,
+          "bag": 31,
+          "end_round": 281,
+          "amount": 43,
+          "outcome": "deposited"
+        }
+      ]
+    },
+    {
+      "map_sha256": "36f02410ca37decf42f7c7d5a23b4cb9cd872ed29ecddc1bca08e90a9474871a",
+      "seed": "11407217852090522937",
+      "teams": {
+        "teamA": {
+          "collected": 714,
+          "banked": 569,
+          "large_deposits": 7,
+          "held_at_end": 78,
+          "death_gems": 67,
+          "large_death_losses": 2
+        },
+        "teamB": {
+          "collected": 538,
+          "banked": 457,
+          "large_deposits": 3,
+          "death_gems": 77,
+          "large_death_losses": 1,
+          "held_at_end": 4
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 468,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 721,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1137,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1478,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 441,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1055,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1660,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 254,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 741,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 1827,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 685,
+          "bag": 35,
+          "end_round": 721,
+          "amount": 35,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 814,
+          "bag": 43,
+          "end_round": 847,
+          "amount": 43,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 1221,
+          "bag": 32,
+          "end_round": 1266,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 1912,
+          "bag": 44,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "36f02410ca37decf42f7c7d5a23b4cb9cd872ed29ecddc1bca08e90a9474871a",
+      "seed": "11407217852090522937",
+      "teams": {
+        "teamA": {
+          "collected": 624,
+          "banked": 536,
+          "large_deposits": 6,
+          "death_gems": 68,
+          "large_death_losses": 1,
+          "held_at_end": 20
+        },
+        "teamB": {
+          "collected": 680,
+          "banked": 526,
+          "large_deposits": 5,
+          "held_at_end": 52,
+          "death_gems": 102,
+          "large_death_losses": 2
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 702,
+          "bag": 32,
+          "end_round": 729,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 962,
+          "bag": 32,
+          "end_round": 994,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1194,
+          "bag": 32,
+          "end_round": 1221,
+          "amount": 32,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1424,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1988,
+          "bag": 44,
+          "end_round": 2000,
+          "amount": 44,
+          "outcome": "lost_at_death"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1611,
+          "bag": 70,
+          "end_round": 1653,
+          "amount": 70,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 252,
+          "bag": 35,
+          "end_round": 280,
+          "amount": 35,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 459,
+          "bag": 34,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 968,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 1505,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 371,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 2000,
+          "bag": 52,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 614,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1280,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1950,
+          "bag": 32,
+          "end_round": 1988,
+          "amount": 32,
+          "outcome": "lost_at_death"
+        }
+      ]
+    },
+    {
+      "map_sha256": "36f02410ca37decf42f7c7d5a23b4cb9cd872ed29ecddc1bca08e90a9474871a",
+      "seed": "11407217852090522937",
+      "teams": {
+        "teamA": {
+          "collected": 650,
+          "banked": 533,
+          "large_deposits": 6,
+          "held_at_end": 40,
+          "death_gems": 77,
+          "large_death_losses": 1
+        },
+        "teamB": {
+          "collected": 628,
+          "death_gems": 75,
+          "large_death_losses": 0,
+          "banked": 533,
+          "large_deposits": 7,
+          "held_at_end": 20
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 371,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 973,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1574,
+          "bag": 32,
+          "end_round": 1613,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1979,
+          "bag": 36,
+          "outcome": "censored_by_match_end"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 917,
+          "bag": 35,
+          "end_round": 950,
+          "amount": 35,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1242,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 254,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 908,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 524,
+          "bag": 80,
+          "end_round": 565,
+          "amount": 80,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 826,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 1299,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 1711,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 300,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 1041,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 252,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    },
+    {
+      "map_sha256": "36f02410ca37decf42f7c7d5a23b4cb9cd872ed29ecddc1bca08e90a9474871a",
+      "seed": "11407217852090522937",
+      "teams": {
+        "teamA": {
+          "collected": 695,
+          "banked": 523,
+          "large_deposits": 7,
+          "held_at_end": 168,
+          "death_gems": 4,
+          "large_death_losses": 0
+        },
+        "teamB": {
+          "collected": 598,
+          "banked": 481,
+          "large_deposits": 5,
+          "held_at_end": 24,
+          "death_gems": 93,
+          "large_death_losses": 1
+        }
+      },
+      "episodes": [
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 351,
+          "bag": 37,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 673,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1112,
+          "bag": 32,
+          "end_round": 1147,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1617,
+          "bag": 32,
+          "end_round": 1654,
+          "amount": 36,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 0,
+          "team": "teamA",
+          "round": 1881,
+          "bag": 48,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 544,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1147,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 1,
+          "team": "teamA",
+          "round": 1830,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 252,
+          "bag": 35,
+          "end_round": 282,
+          "amount": 35,
+          "outcome": "deposited"
+        },
+        {
+          "actor": 2,
+          "team": "teamA",
+          "round": 1796,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 481,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 934,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 3,
+          "team": "teamB",
+          "round": 1308,
+          "bag": 36,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 371,
+          "bag": 35,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 4,
+          "team": "teamB",
+          "round": 932,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        },
+        {
+          "actor": 5,
+          "team": "teamB",
+          "round": 1780,
+          "bag": 32,
+          "outcome": "unresolved_at_horizon"
+        }
+      ]
+    }
+  ]
+}

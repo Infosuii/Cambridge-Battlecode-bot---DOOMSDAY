@@ -1,0 +1,82 @@
+{
+  "maps": [
+    {
+      "file": "00rushbait-v2.map26a",
+      "sha256": "f4dcc30269aa7d0983e7d244f72c3d2a9a6d7ce918cd00495d465b78b2609157",
+      "bytes": 941,
+      "family": "rushbait",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00ribs.map26a",
+      "sha256": "ac8b03e975303908d08c098cc41f998a0bcfaf90bbcbcc2fda3f22a92c0c9d6f",
+      "bytes": 8790,
+      "family": "ribs",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00collision.map26a",
+      "sha256": "6e3c67956080f8da5a0042e68ea481189cd6f61061a742a8be0354a9ea5c5620",
+      "bytes": 1367,
+      "family": "collision",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "adgato-gemcombat4.map26a",
+      "sha256": "cea78b0dd915a9f98156ac2acb002057397f5f165e279bf5bbbf007ad54695e0",
+      "bytes": 2705,
+      "family": "adgato-gemcombat",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "00pilgrimage.map26a",
+      "sha256": "7d7ddb9c37c77cd8b3721423e155400d936eaa76fa3c62fe24b308d0fd5eb673",
+      "bytes": 10274,
+      "family": "pilgrimage",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "03twisty.map26a",
+      "sha256": "64d42316247a0c23038d70cfb061095795470d1be61844e3c8ef104b64fa2342",
+      "bytes": 35190,
+      "family": "twisty",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "03contours.map26a",
+      "sha256": "65cc21a8265cd1a88b1662bb3e60043b08b8eab13c6e621a417bbd9d25db3cbc",
+      "bytes": 18298,
+      "family": "contours",
+      "previously_exposed": false,
+      "split": "training"
+    },
+    {
+      "file": "03one-gem.map26a",
+      "sha256": "3c3708e21b3bfc1083ed164425240c12836225b1ba33128b8d80bdf37b6634b2",
+      "bytes": 10246,
+      "family": "scarcity",
+      "previously_exposed": false,
+      "split": "training"
+    }
+  ],
+  "engine_build_sha256": "96ce858f548c14560eff737967a691a30eaf0a469afd1f4f400f125e094bd1fd",
+  "fuel_quantum": 100000,
+  "round_cap": 2000,
+  "artifacts": {
+    "control": "1942d1e767ac57db5c97fd8174d00cc94bd96fec09a7027e60f00fc96758d7b9",
+    "alternate": "2be89212467ff2fd54c6d575ce6edd0d66c37b09c863b7a6112c7a52de6a1a29",
+    "v109": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09",
+    "nnfinal": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10",
+    "v92": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343",
+    "x3-economy": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+  },
+  "intervention": "For slot 0, first calm farm turn from rounds 250\u2013899 in range of an unlocked altar with 15\u201380 gems. Try to start a single submission instead of farming.",
+  "placebo": "Exact v109 also plays the first six predetermined map/opponent/side cells to measure perturbation from the probe.",
+  "scope": "Training-map mechanism pilot, not a release or generalization test. Changes the command, which the executor can still override."
+}

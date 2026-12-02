@@ -1,0 +1,1463 @@
+{
+  "scope": "Untuned prior-query baseline tested chronologically on160 subsequent upper-model games; no actor update/strength/gradient-variance claim",
+  "baseline_sha256": "b79c800d18bbdde649ace544faaeadd794adf4a7a0ef2576f4bc97eea8da493a",
+  "frozen_baseline_json_sha256": "c628a5a5b86794ccfa62716483c7d7ec10490815b4d9d5149d6c813ed465d2ba",
+  "baseline_training_games": 128,
+  "future_games": 160,
+  "future_families": 40,
+  "model_mse": 0.8000890926457942,
+  "zero_mse": 1.0,
+  "family_cluster_95_difference": [
+    -0.27257341356715187,
+    -0.12632320457603782
+  ],
+  "validated_against_zero": true,
+  "previously_unseen_family_mse": 0.8265864602290094,
+  "per_game": [
+    {
+      "family": "scarcity",
+      "map": "01starvation.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.18472495675086975,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "scarcity",
+      "map": "01starvation.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.8884049654006958,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "scarcity",
+      "map": "01starvation.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.2515736222267151,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "scarcity",
+      "map": "01starvation.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.4511481523513794,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-pack",
+      "map": "02the-pack.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.1769251823425293,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-pack",
+      "map": "02the-pack.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.7988618016242981,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-pack",
+      "map": "02the-pack.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.554084300994873,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-pack",
+      "map": "02the-pack.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.5535578727722168,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "eight",
+      "map": "00eight.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.5060582756996155,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "eight",
+      "map": "00eight.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 2.489755630493164,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "eight",
+      "map": "00eight.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.5059563517570496,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "eight",
+      "map": "00eight.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.9565736055374146,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "packs",
+      "map": "00packs.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.20812660455703735,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "packs",
+      "map": "00packs.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.835972011089325,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "packs",
+      "map": "00packs.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.23931388556957245,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "packs",
+      "map": "00packs.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.48220670223236084,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gift-wrapping",
+      "map": "02gift-wrapping.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.27563926577568054,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gift-wrapping",
+      "map": "02gift-wrapping.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.8590871095657349,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gift-wrapping",
+      "map": "02gift-wrapping.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.7326284050941467,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gift-wrapping",
+      "map": "02gift-wrapping.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.9328306913375854,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "contours",
+      "map": "03contours.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.68901127576828,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "contours",
+      "map": "03contours.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.7265471816062927,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "contours",
+      "map": "03contours.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.1369558572769165,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "contours",
+      "map": "03contours.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.38088729977607727,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gem-fields",
+      "map": "00gem-fields.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.8002839088439941,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gem-fields",
+      "map": "00gem-fields.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.7905122637748718,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gem-fields",
+      "map": "00gem-fields.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.838978111743927,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gem-fields",
+      "map": "00gem-fields.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.7305331826210022,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-pond",
+      "map": "02the-pond.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.9145914316177368,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "the-pond",
+      "map": "02the-pond.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.5360660552978516,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "the-pond",
+      "map": "02the-pond.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.3806161880493164,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "the-pond",
+      "map": "02the-pond.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.550169050693512,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "the-front",
+      "map": "03the-front.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.19034285843372345,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-front",
+      "map": "03the-front.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.6556336879730225,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-front",
+      "map": "03the-front.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.5921015739440918,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "the-front",
+      "map": "03the-front.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.49709585309028625,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rows",
+      "map": "00rows.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.6790748834609985,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rows",
+      "map": "00rows.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.1624572277069092,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rows",
+      "map": "00rows.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.5176569819450378,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rows",
+      "map": "00rows.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.555188775062561,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "uncharted-lands",
+      "map": "02uncharted-lands.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.178274154663086,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "uncharted-lands",
+      "map": "02uncharted-lands.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.4265507459640503,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "uncharted-lands",
+      "map": "02uncharted-lands.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.9000557065010071,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "uncharted-lands",
+      "map": "02uncharted-lands.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.4666469097137451,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "breadcrumbs",
+      "map": "00breadcrumbs.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.2992836833000183,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "breadcrumbs",
+      "map": "00breadcrumbs.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.32349517941474915,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "breadcrumbs",
+      "map": "00breadcrumbs.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.33804669976234436,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "breadcrumbs",
+      "map": "00breadcrumbs.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.874128520488739,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "fields",
+      "map": "02fields.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.589901328086853,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "fields",
+      "map": "02fields.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.6451907157897949,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "fields",
+      "map": "02fields.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.2526594400405884,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "fields",
+      "map": "02fields.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.5517982244491577,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "crossing",
+      "map": "02crossing.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.34907132387161255,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "crossing",
+      "map": "02crossing.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.8807592391967773,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "crossing",
+      "map": "02crossing.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.36163318157196045,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "crossing",
+      "map": "02crossing.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.3819986879825592,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quarry",
+      "map": "00quarry.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.26692232489585876,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quarry",
+      "map": "00quarry.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.5052391290664673,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quarry",
+      "map": "00quarry.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 2.1851933002471924,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quarry",
+      "map": "00quarry.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.16419477760791779,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "pilgrimage",
+      "map": "00pilgrimage.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.39839351177215576,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "pilgrimage",
+      "map": "00pilgrimage.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.016129970550537,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "pilgrimage",
+      "map": "00pilgrimage.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.7617989778518677,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "pilgrimage",
+      "map": "00pilgrimage.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.3869799077510834,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "ribs",
+      "map": "00ribs.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.3652741611003876,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "ribs",
+      "map": "00ribs.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.2180437594652176,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "ribs",
+      "map": "00ribs.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.6741178035736084,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "ribs",
+      "map": "00ribs.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.1540310382843018,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "harvest",
+      "map": "02harvest.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.259838581085205,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "harvest",
+      "map": "02harvest.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.5089620351791382,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "harvest",
+      "map": "02harvest.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.42768794298171997,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "harvest",
+      "map": "02harvest.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.8613555431365967,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "tangle",
+      "map": "02tangle.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.7561854720115662,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "tangle",
+      "map": "02tangle.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.2436268329620361,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "tangle",
+      "map": "02tangle.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.9167813658714294,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "tangle",
+      "map": "02tangle.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.6017288565635681,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quadrants",
+      "map": "00quadrants.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.4320173263549805,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quadrants",
+      "map": "00quadrants.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.9546356797218323,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quadrants",
+      "map": "00quadrants.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.1303423643112183,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "quadrants",
+      "map": "00quadrants.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.3255884349346161,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "split",
+      "map": "00split.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.3108886480331421,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "split",
+      "map": "00split.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.7758960127830505,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "split",
+      "map": "00split.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.0944889783859253,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "split",
+      "map": "00split.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.3845260441303253,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "fan",
+      "map": "03fan.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 2.032816171646118,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "fan",
+      "map": "03fan.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.33253514766693115,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "fan",
+      "map": "03fan.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.1545926332473755,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "fan",
+      "map": "03fan.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.8069972991943359,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "happy-halloween",
+      "map": "00happy-halloween.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.24743156135082245,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "happy-halloween",
+      "map": "00happy-halloween.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.6185899972915649,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "happy-halloween",
+      "map": "00happy-halloween.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.6008192896842957,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "happy-halloween",
+      "map": "00happy-halloween.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.1084736585617065,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "stampede",
+      "map": "00stampede.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.923758864402771,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "stampede",
+      "map": "00stampede.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 2.110893726348877,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "stampede",
+      "map": "00stampede.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.3251817226409912,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "stampede",
+      "map": "00stampede.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.5236384868621826,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rushbait",
+      "map": "00rushbait-v2.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.3337762951850891,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rushbait",
+      "map": "00rushbait-v2.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.702193558216095,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rushbait",
+      "map": "00rushbait-v2.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.5545160174369812,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "rushbait",
+      "map": "00rushbait-v2.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.9457918405532837,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "collision",
+      "map": "00collision.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.3544169068336487,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "collision",
+      "map": "00collision.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.750113308429718,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "collision",
+      "map": "00collision.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.6373751163482666,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "collision",
+      "map": "00collision.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.4615122079849243,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "galaxy",
+      "map": "00galaxy.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.8844797611236572,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "galaxy",
+      "map": "00galaxy.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.7366653084754944,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "galaxy",
+      "map": "00galaxy.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.4905644655227661,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "galaxy",
+      "map": "00galaxy.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.9185754656791687,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "stalactites",
+      "map": "02stalactites.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.217677354812622,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "stalactites",
+      "map": "02stalactites.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.913094162940979,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "stalactites",
+      "map": "02stalactites.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 2.3001413345336914,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "stalactites",
+      "map": "02stalactites.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.34516599774360657,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "reverse-spiral",
+      "map": "00reverse-spiral.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.2967979907989502,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "reverse-spiral",
+      "map": "00reverse-spiral.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.2608448266983032,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "reverse-spiral",
+      "map": "00reverse-spiral.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.886555552482605,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "reverse-spiral",
+      "map": "00reverse-spiral.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.6062528491020203,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "anvil",
+      "map": "00anvil.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.8845774531364441,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "anvil",
+      "map": "00anvil.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.6083837747573853,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "anvil",
+      "map": "00anvil.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.5480594635009766,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "anvil",
+      "map": "00anvil.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.0734598636627197,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "arenas",
+      "map": "01elk-arena.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.25716596841812134,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "arenas",
+      "map": "01elk-arena.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.2617793083190918,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "arenas",
+      "map": "01elk-arena.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.7428184151649475,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "arenas",
+      "map": "01elk-arena.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.42002150416374207,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "concentrated-wealth",
+      "map": "01concentrated-wealth.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.3457649052143097,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "concentrated-wealth",
+      "map": "01concentrated-wealth.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.4235665798187256,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "concentrated-wealth",
+      "map": "01concentrated-wealth.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.3659973740577698,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "concentrated-wealth",
+      "map": "01concentrated-wealth.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.2129889726638794,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "gemfight",
+      "map": "00gemfight.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.9280714392662048,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gemfight",
+      "map": "00gemfight.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.9312926530838013,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gemfight",
+      "map": "00gemfight.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.2965256869792938,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "gemfight",
+      "map": "00gemfight.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.0939741134643555,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "honeycomb",
+      "map": "03honeycomb.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.7880408763885498,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "honeycomb",
+      "map": "03honeycomb.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.9823610782623291,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "honeycomb",
+      "map": "03honeycomb.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.010804533958435,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "honeycomb",
+      "map": "03honeycomb.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.6163671016693115,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "road-of-riches",
+      "map": "00road-of-riches.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.6087398529052734,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "road-of-riches",
+      "map": "00road-of-riches.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.38029298186302185,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "road-of-riches",
+      "map": "00road-of-riches.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.47123658657073975,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "road-of-riches",
+      "map": "00road-of-riches.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.1492576599121094,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "islands",
+      "map": "01islands.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 1.2313697338104248,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "islands",
+      "map": "01islands.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.4905357360839844,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "islands",
+      "map": "01islands.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.6758173704147339,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "islands",
+      "map": "01islands.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.7399168014526367,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "twisty",
+      "map": "03twisty.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.5096395015716553,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "twisty",
+      "map": "03twisty.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.5212725400924683,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "twisty",
+      "map": "03twisty.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.4362454414367676,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "twisty",
+      "map": "03twisty.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.4306686818599701,
+      "zero_mse": 1.0,
+      "previously_held_family": true
+    },
+    {
+      "family": "boss-battle",
+      "map": "01boss-battle.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.6467496156692505,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "boss-battle",
+      "map": "01boss-battle.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 0.8735405206680298,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "boss-battle",
+      "map": "01boss-battle.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.3931758403778076,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "boss-battle",
+      "map": "01boss-battle.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.6825065016746521,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "adgato-gemcombat",
+      "map": "adgato-gemcombat1.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.37179917097091675,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "adgato-gemcombat",
+      "map": "adgato-gemcombat1.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.1180140972137451,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "adgato-gemcombat",
+      "map": "adgato-gemcombat1.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 1.8264070749282837,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "adgato-gemcombat",
+      "map": "adgato-gemcombat1.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 0.5746676921844482,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "big-world",
+      "map": "01big-world.map26a",
+      "side": "A",
+      "opponent": "v92",
+      "model_mse": 0.6356641054153442,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "big-world",
+      "map": "01big-world.map26a",
+      "side": "B",
+      "opponent": "v92",
+      "model_mse": 1.0787644386291504,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "big-world",
+      "map": "01big-world.map26a",
+      "side": "A",
+      "opponent": "native",
+      "model_mse": 0.5032545924186707,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    },
+    {
+      "family": "big-world",
+      "map": "01big-world.map26a",
+      "side": "B",
+      "opponent": "native",
+      "model_mse": 1.381962776184082,
+      "zero_mse": 1.0,
+      "previously_held_family": false
+    }
+  ],
+  "limitations": [
+    "Future games share mapfamilies withpriortraining except8 heldfamilies, so this is chronological rather than wholly new-map validation.",
+    "Prediction MSE is not the policy-gradient covariance or a strength result.",
+    "No model refit or hyperparameter choice based on these future outcomes; baseline remains frozen."
+  ]
+}

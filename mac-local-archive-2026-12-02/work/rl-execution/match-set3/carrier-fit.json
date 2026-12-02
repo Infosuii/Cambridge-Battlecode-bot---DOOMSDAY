@@ -1,0 +1,117 @@
+{
+  "scope": "Retrospective prediction on replay positions, with simulated loss of observations. Grouped leave-one-map-family-out fits.",
+  "target": "An enemy alive within 5 tiles of the carrier's current tile in 5 rounds.",
+  "caveats": [
+    "Geometric proximity is a sighting proxy. Engine visibility and movement along a future carrier route were not reconstructed.",
+    "Repeated observations within each map are dependent, so summary averages weight families equally.",
+    "Prediction quality does not demonstrate a win or fuel improvement."
+  ],
+  "replay_count": 20,
+  "observations": 1931,
+  "mean_distance_only": 0.22424090182153159,
+  "mean_distance_and_motion": 0.19838431958748226,
+  "families": [
+    {
+      "family": "adgato-gemcombat",
+      "observations": 175,
+      "distance_only": 0.22834479872221955,
+      "distance_and_motion": 0.17878463578734116
+    },
+    {
+      "family": "breadcrumbs",
+      "observations": 167,
+      "distance_only": 0.20100487790827753,
+      "distance_and_motion": 0.19720517280822486
+    },
+    {
+      "family": "collision",
+      "observations": 229,
+      "distance_only": 0.24297759246058376,
+      "distance_and_motion": 0.19564949907184595
+    },
+    {
+      "family": "comb",
+      "observations": 162,
+      "distance_only": 0.308932680278589,
+      "distance_and_motion": 0.25116930101582596
+    },
+    {
+      "family": "crater",
+      "observations": 351,
+      "distance_only": 0.22195164692125513,
+      "distance_and_motion": 0.20956240021358946
+    },
+    {
+      "family": "dunes",
+      "observations": 106,
+      "distance_only": 0.23008165924119836,
+      "distance_and_motion": 0.24030126135904248
+    },
+    {
+      "family": "fields",
+      "observations": 6,
+      "distance_only": 0.23279253003713182,
+      "distance_and_motion": 0.2268851099747012
+    },
+    {
+      "family": "galaxy",
+      "observations": 135,
+      "distance_only": 0.2117901329835662,
+      "distance_and_motion": 0.1824043829417003
+    },
+    {
+      "family": "gift-wrapping",
+      "observations": 36,
+      "distance_only": 0.26857130753829045,
+      "distance_and_motion": 0.2074457192940266
+    },
+    {
+      "family": "great-wall",
+      "observations": 18,
+      "distance_only": 0.1563363350999055,
+      "distance_and_motion": 0.10559044132929189
+    },
+    {
+      "family": "harvest",
+      "observations": 47,
+      "distance_only": 0.21361461529250156,
+      "distance_and_motion": 0.15378676548088346
+    },
+    {
+      "family": "hooks",
+      "observations": 64,
+      "distance_only": 0.23189683946347753,
+      "distance_and_motion": 0.20823312639197689
+    },
+    {
+      "family": "lanes",
+      "observations": 22,
+      "distance_only": 0.18768648720583653,
+      "distance_and_motion": 0.16274098251552593
+    },
+    {
+      "family": "meander",
+      "observations": 77,
+      "distance_only": 0.18907400116182477,
+      "distance_and_motion": 0.19545749458907866
+    },
+    {
+      "family": "pinwheel",
+      "observations": 157,
+      "distance_only": 0.2083610610074112,
+      "distance_and_motion": 0.18442480590967208
+    },
+    {
+      "family": "yellow-brick-road",
+      "observations": 11,
+      "distance_only": 0.2612371710940813,
+      "distance_and_motion": 0.2666753854353701
+    },
+    {
+      "family": "yin-yang",
+      "observations": 168,
+      "distance_only": 0.21744159454988696,
+      "distance_and_motion": 0.2062169488691016
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "opponents": [
+    {
+      "name": "v109",
+      "role": "anchor",
+      "style": "stock",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/active-bot/active_release_restored.wasm",
+      "sha256": "f71bbe3bde4be15088114c189a4df8f1512e134446f03b0489cf400dc0c94b09"
+    },
+    {
+      "name": "v92",
+      "role": "anchor",
+      "style": "v92",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/mac-project/bots/jd-v92-mac/.cambc/build-release/bot-injected.wasm",
+      "sha256": "b260ebe4ecb2a8df4de229f60e980b41160a57726741cf72a653fc377a687343"
+    },
+    {
+      "name": "nnfinal",
+      "role": "anchor",
+      "style": "agent2",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/nnfinal/nnfinal.wasm",
+      "sha256": "317e4ad9687f1be84df34619f906a36691b735997cca0c3b0ad7bdae2ac4dd10"
+    },
+    {
+      "name": "economy",
+      "role": "anchor",
+      "style": "economy",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/x3-economy-reference/x3.wasm",
+      "sha256": "8a32a7435ec733b623236dce3c58e7a34a4cd92d4e1edd30a989d5e30f268ad1"
+    },
+    {
+      "name": "rl160-history",
+      "role": "history",
+      "style": "own-history",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/rl160-clfs-local/bots/submission/.cambc/build-release/bot-injected.wasm",
+      "sha256": "0ebe6c3693b56ebac2d20d0741794345172db9f71b3111213cbdb7bfc8f8fcfc"
+    },
+    {
+      "name": "carrier",
+      "role": "sparring",
+      "style": "carrier-pressure",
+      "wasm": "/Users/rishik/Documents/Codex/2026-11-04/https-github-com-infosuii-neural-networkk/work/rl-execution/race-control/r1-carrier-local/bots/submission/.cambc/build-release/bot-injected.wasm",
+      "sha256": "852ba80e91e96fbb85bf1c3703e2b5d31d3da62135947712bd1e7c1860932cf8",
+      "control_parent": "v109",
+      "max_games": 4,
+      "admission_evidence": "Limited local pilot of R1 carrier patch at c975211a per issue 5 comment 6669081015; Mac rebuild hash."
+    }
+  ]
+}
