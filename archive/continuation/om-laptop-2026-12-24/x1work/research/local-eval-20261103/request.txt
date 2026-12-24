@@ -1,0 +1,112 @@
+Run a **semi-extensive, rigorous LOCAL evaluation of the candidates we are currently considering** for our Cambridge Battlecode bot.
+
+Repository: `https://github.com/Infosuii/neural-networkk-battlecode`
+
+**Priority: maximise useful testing and evidence per agent token. System resources are not constrained.** Use as much CPU, RAM and parallel execution as the machine can safely sustain. Do not artificially limit the number of games to conserve compute, but avoid redundant simulations, pointless repetitions and excessive narration.
+
+### 1. Discover the testing infrastructure
+
+Inspect the current working branch, candidate implementations and relevant project documentation. Identify which candidates are actually under consideration rather than blindly testing every historical bot.
+
+Reuse the repository's established tools, particularly:
+
+- `tools/dz.py` — official local match runner
+- `tools/x1_gate.sh` — cross-opponent and cross-map screening
+- `tools/x1_eval.sh` — anti-overfitting evaluation
+- `tools/bench3.sh` — cached multi-seed benchmarking where compatible
+- `tools/dz_compare.py` — paired performance analysis
+- Other relevant replay, fuel, diagnostic and statistical tools already present
+
+Read each tool's usage before running it. Select the correct harness for each candidate's architecture rather than forcing incompatible bots into the same workflow.
+
+### 2. Prepare a reproducible test campaign
+
+Identify the strongest relevant baselines, including the current leading bot and appropriate historical versions.
+
+For the x3 line, consider the existing x3mf configuration (`X1_MAPFIT=1`), v92, v86h and x1bru. Verify which baselines remain relevant against the latest branch.
+
+Freeze candidate source/configurations and record Git commits, build hashes, opponents, map sets and testing parameters.
+
+Use the official CAMBC engine and reproducible builds. Test both team sides on each map.
+
+### 3. Run semi-extensive local testing
+
+**Stage A — Candidate screening**
+
+Run every candidate through a meaningful local benchmark, using the full 86-map competition pool (172 games per opponent) where supported.
+
+Compare against a common strong baseline. Apply identical map-side conditions across candidates to produce paired comparisons.
+
+Verify that each candidate's changes actually activate and alter behaviour. A feature that never triggers should not be judged ineffective.
+
+**Stage B — Strong-opponent evaluation**
+
+Promote promising candidates into broader testing against multiple strong and strategically different opponents.
+
+Prioritise opponents that expose weaknesses in combat, farming, banking, survival and draft choices.
+
+**Stage C — Generalisation and reliability**
+
+Test the leading candidates on relevant unseen, styled and maze maps, plus any appropriate local duel fixtures.
+
+Check performance across different map classes and opponent styles. Test alternative build seeds where they produce genuinely distinct binaries or behaviours.
+
+Do not repeatedly simulate identical deterministic configurations and count them as independent evidence.
+
+### 4. Analyse results deeply
+
+Collect and compare:
+
+- Win rate and paired win/loss changes
+- Average and median gem advantage
+- Banked gems and gem conversion efficiency
+- Performance around rounds 250 and 500
+- Champion deaths, kills and fight survival
+- Fuel exhaustion, execution faults and runtime stability
+- Worst-performing maps and opponent-specific failures
+- Variance across map types, sides and distinct build seeds
+
+Use paired analysis and appropriate uncertainty estimates. Account for map-level clustering and deterministic outcomes.
+
+Distinguish meaningful improvements from noise. A candidate winning more games against one opponent is not automatically a stronger overall bot.
+
+Inspect replays for surprising results, especially major regressions or improvements.
+
+### 5. Use hardware aggressively and efficiently
+
+Determine suitable concurrency from available hardware. Configure `DZ_MAX_PARALLEL`, `WORKERS` and other harness settings appropriately.
+
+Parallelise independent jobs, reuse cached builds, and save complete logs to disk rather than repeatedly printing them into the agent context.
+
+Aim for high sustained utilisation without causing memory exhaustion, resource contention, corrupted results or unreliable benchmarks.
+
+Recover interrupted runs where supported. Avoid rerunning completed identical match cells.
+
+### 6. Candidate selection
+
+Rank the candidates by overall competitive strength, reliability and generalisation.
+
+For the leading candidates, investigate whether their improvements are complementary and whether combining them deserves a separate controlled test. Do not assume individually positive features will stack positively.
+
+If a candidate performs poorly, identify whether the problem is an ineffective mechanism, bad parameterisation, compatibility issue, fuel cost or unfavourable matchup.
+
+Avoid prematurely rejecting potentially valuable features on one benchmark alone.
+
+### 7. Final deliverables
+
+Produce a concise but evidence-rich report containing:
+
+1. Every candidate tested, with exact source/flags and build hashes.
+2. Tests executed, opponents, maps and game counts.
+3. A ranked comparison table covering all major metrics.
+4. Paired performance improvements against the strongest baseline.
+5. Statistical confidence and important limitations.
+6. The strongest candidate overall and the strongest by scenario.
+7. Specific observed weaknesses, replay evidence and promising combinations.
+8. A clear recommendation: **promote, refine, combine, investigate further or reject**.
+
+Preserve results, logs and reproducibility information in appropriate local experiment directories.
+
+**Execution rules:** Work autonomously. Do not ask routine questions. Do not submit to the online ladder, alter protected branches, merge candidates or replace the selected release bot. This is local evaluation only.
+
+Start by discovering the relevant candidates and testing tools, then execute the campaign. Spend agent tokens on decisions and analysis, not verbose progress reporting. **Use the available hardware freely, and continue testing until the comparisons are informative enough to support a defensible ranking.**
